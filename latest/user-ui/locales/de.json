@@ -761,20 +761,6 @@
     "catalogNumberRequired": "Katalognummer ist erforderlich",
     "facetEmptyHint": "Wählen Sie oben eine Filterkategorie, um die Ergebnisse einzugrenzen.",
     "closeFacetPanel": "Filterbereich schließen",
-    "facetItemTypeSingle": "Einzellose",
-    "facetItemTypeCollections": "Sammlungen",
-    "facets": {
-      "field_collectible_type": "Sammelgebiet",
-      "field_sub_symbol": "Untersymbol",
-      "field_symbols": "Symbole",
-      "field_category": "Kategorien",
-      "field_catalogue_part": "Katalogteil",
-      "field_sale": "Auktionen",
-      "field_destinations": "Destinationen",
-      "field_item_type": "Einzellos / Sammlung",
-      "field_year": "Jahr",
-      "field_grade": "Erhaltung"
-    },
     "myFavorites": "Meine Favoriten",
     "all": "Alle",
     "favorites": "Favoriten",
@@ -811,16 +797,8 @@
       "retail": "Handelswert"
     },
     "dimensions": "Abmessungen",
-    "grade": "Erhaltung",
-    "country": "Land",
-    "year": "Jahr",
-    "caption": "Bildunterschrift",
-    "essay": "Essay",
-    "literature": "Literatur",
     "catalogue": "Katalog:",
     "catalogueValue": "Wert:",
-    "medium": "Medium",
-    "category": "Kategorie",
     "certificates": "Zertifikate",
     "provenance": "Provenienz",
     "references": "Referenzen/Links",
@@ -1098,6 +1076,75 @@
       "submitError": "Die Anfrage konnte nicht gesendet werden. Bitte versuchen Sie es erneut.",
       "tooManyPhotos": "Sie können bis zu {{max}} Fotos anhängen.",
       "photoUnreadable": "Dieses Foto konnte nicht gelesen werden: {{name}}. Versuchen Sie es mit JPEG oder PNG."
+    }
+  },
+  "ffl": {
+    "title": "FFL-Händler",
+    "intro": "Schusswaffen werden an einen lizenzierten Händler (FFL) versandt, der sie Ihnen aushändigt. Hinterlegen Sie hier die Lizenz Ihres Händlers.",
+    "loadError": "Ihre FFL-Händler konnten nicht geladen werden. Bitte versuchen Sie es später erneut.",
+    "empty": "Sie haben noch keinen FFL-Händler hinterlegt.",
+    "state": {
+      "valid": "Gültig",
+      "review": "In Prüfung",
+      "expired": "Abgelaufen",
+      "inactive": "Inaktiv"
+    },
+    "list": {
+      "number": "FFL-Nummer",
+      "expiry": "Gültig bis",
+      "default": "Standard",
+      "makeDefault": "Als Standard festlegen",
+      "remove": "Entfernen",
+      "confirmRemove": "Diesen Händler aus Ihrem Konto entfernen?",
+      "removeRefused": "Dieser Händler wird für eine Sendung verwendet und kann nicht entfernt werden.",
+      "actionError": "Die Änderung konnte nicht gespeichert werden. Bitte versuchen Sie es erneut."
+    },
+    "add": {
+      "title": "Händler hinzufügen",
+      "number": "FFL-Nummer",
+      "numberHelp": "Mit oder ohne Bindestriche, z. B. 1-23-456-78-9A-12345",
+      "numberInvalid": "Geben Sie die 15 Zeichen der FFL-Nummer ein, z. B. 1-23-456-78-9A-12345.",
+      "makeDefault": "Als meinen Standardhändler festlegen",
+      "copy": "Kopie der Lizenz (optional)",
+      "copyHelp": "Eine PDF-, JPG- oder PNG-Datei, höchstens 10 MB.",
+      "copyType": "Die Kopie muss eine PDF-, JPG- oder PNG-Datei sein.",
+      "copySize": "Die Kopie darf höchstens 10 MB groß sein.",
+      "copyError": "Die Kopie der Lizenz konnte nicht gesendet werden. Bitte versuchen Sie es erneut.",
+      "manualNote": "Geben Sie den Lizenzinhaber und die Geschäftsadresse wie auf der Lizenz angegeben ein. Unsere Mitarbeiter werden sie prüfen.",
+      "licensee": "Name des Lizenzinhabers",
+      "street": "Straße und Hausnummer",
+      "premise": "Adresszusatz",
+      "city": "Ort",
+      "state": "Bundesstaat",
+      "zip": "Postleitzahl",
+      "submit": "Händler hinzufügen",
+      "notFound": "Wir konnten diese Lizenznummer nicht finden",
+      "review": "Vielen Dank. Unsere Mitarbeiter werden diese Lizenz prüfen.",
+      "added": "Der Händler wurde Ihrem Konto hinzugefügt.",
+      "error": "Die Lizenz konnte nicht hinzugefügt werden. Bitte versuchen Sie es erneut."
+    },
+    "confirm": {
+      "question": "{{licensee}}, {{city}} {{state}} — ist das Ihr Händler?",
+      "yes": "Bestätigen",
+      "no": "Nicht meiner"
+    },
+    "invoices": {
+      "banner": "Für einige Ihrer Rechnungen steht Ihre FFL-Entscheidung noch aus: Wählen Sie einen Händler oder holen Sie die Schusswaffen im Auktionshaus ab.",
+      "title": "Rechnungen, für die ein FFL-Händler benötigt wird",
+      "invoice": "Rechnung {{number}}",
+      "lot": "Los {{lot}}",
+      "label": "FFL für diese Rechnung",
+      "choose": "Bitte wählen…",
+      "pickup": "Ich hole sie im Auktionshaus ab",
+      "pickupHelp": "Das Auktionshaus übergibt Schusswaffen persönlich, nach einer Zuverlässigkeitsprüfung.",
+      "noValid": "Fügen Sie unten einen gültigen Händler hinzu, damit die Schusswaffen versandt werden können.",
+      "save": "Speichern",
+      "saved": "Ihre Auswahl wurde gespeichert.",
+      "error": "Ihre Auswahl konnte nicht gespeichert werden. Bitte versuchen Sie es erneut.",
+      "locked": "Diese Rechnung wird versandt und kann nicht mehr geändert werden."
+    },
+    "link": {
+      "expired": "Dieser Link ist abgelaufen — melden Sie sich bei Ihrem Konto an"
     }
   }
 }

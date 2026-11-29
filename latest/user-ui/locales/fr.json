@@ -761,20 +761,6 @@
     "catalogNumberRequired": "Le numéro de catalogue est requis",
     "facetEmptyHint": "Sélectionnez une catégorie de filtre ci-dessus pour affiner vos résultats.",
     "closeFacetPanel": "Fermer le panneau de filtres",
-    "facetItemTypeSingle": "Lots individuels",
-    "facetItemTypeCollections": "Collections",
-    "facets": {
-      "field_collectible_type": "Type de collection",
-      "field_sub_symbol": "Sous-symbole",
-      "field_symbols": "Symboles",
-      "field_category": "Catégories",
-      "field_catalogue_part": "Partie du catalogue",
-      "field_sale": "Ventes",
-      "field_destinations": "Destinations",
-      "field_item_type": "Individuel / Collection",
-      "field_year": "Année",
-      "field_grade": "État"
-    },
     "myFavorites": "Mes favoris",
     "all": "Tous",
     "favorites": "Favoris",
@@ -811,16 +797,8 @@
       "retail": "Prix de détail"
     },
     "dimensions": "Dimensions",
-    "grade": "État",
-    "country": "Pays",
-    "year": "Année",
-    "caption": "Légende",
-    "essay": "Essai",
-    "literature": "Littérature",
     "catalogue": "Catalogue :",
     "catalogueValue": "Valeur :",
-    "medium": "Support",
-    "category": "Catégorie",
     "certificates": "Certificats",
     "provenance": "Provenance",
     "references": "Références/Liens",
@@ -1098,6 +1076,75 @@
       "submitError": "La demande n’a pas pu être envoyée. Veuillez réessayer.",
       "tooManyPhotos": "Vous pouvez joindre jusqu’à {{max}} photos.",
       "photoUnreadable": "Cette photo n’a pas pu être lue : {{name}}. Essayez un fichier JPEG ou PNG."
+    }
+  },
+  "ffl": {
+    "title": "Armurier FFL",
+    "intro": "Les armes à feu sont expédiées à un armurier titulaire d’une licence (FFL), qui vous les remet. Ajoutez ici la licence de votre armurier.",
+    "loadError": "Vos armuriers FFL n’ont pas pu être chargés. Veuillez réessayer plus tard.",
+    "empty": "Vous n’avez encore enregistré aucun armurier FFL.",
+    "state": {
+      "valid": "Valide",
+      "review": "En cours de vérification",
+      "expired": "Expirée",
+      "inactive": "Inactive"
+    },
+    "list": {
+      "number": "Numéro FFL",
+      "expiry": "Expire le",
+      "default": "Par défaut",
+      "makeDefault": "Définir par défaut",
+      "remove": "Supprimer",
+      "confirmRemove": "Retirer cet armurier de votre compte ?",
+      "removeRefused": "Cet armurier est utilisé pour une expédition et ne peut pas être supprimé.",
+      "actionError": "La modification n’a pas pu être enregistrée. Veuillez réessayer."
+    },
+    "add": {
+      "title": "Ajouter un armurier",
+      "number": "Numéro FFL",
+      "numberHelp": "Avec ou sans tirets, par ex. 1-23-456-78-9A-12345",
+      "numberInvalid": "Saisissez les 15 caractères du numéro FFL, par ex. 1-23-456-78-9A-12345.",
+      "makeDefault": "En faire mon armurier par défaut",
+      "copy": "Copie de la licence (facultatif)",
+      "copyHelp": "Un fichier PDF, JPG ou PNG, 10 Mo au maximum.",
+      "copyType": "La copie doit être un fichier PDF, JPG ou PNG.",
+      "copySize": "La copie ne doit pas dépasser 10 Mo.",
+      "copyError": "La copie de la licence n’a pas pu être envoyée. Veuillez réessayer.",
+      "manualNote": "Saisissez le titulaire et l’adresse de l’établissement tels qu’ils figurent sur la licence. Notre équipe la vérifiera.",
+      "licensee": "Nom du titulaire",
+      "street": "Adresse",
+      "premise": "Complément d’adresse",
+      "city": "Ville",
+      "state": "État",
+      "zip": "Code postal",
+      "submit": "Ajouter l’armurier",
+      "notFound": "Nous n’avons pas trouvé ce numéro de licence",
+      "review": "Merci. Notre équipe va vérifier cette licence.",
+      "added": "L’armurier a été ajouté à votre compte.",
+      "error": "La licence n’a pas pu être ajoutée. Veuillez réessayer."
+    },
+    "confirm": {
+      "question": "{{licensee}}, {{city}} {{state}} — est-ce votre armurier ?",
+      "yes": "Confirmer",
+      "no": "Ce n’est pas le mien"
+    },
+    "invoices": {
+      "banner": "Certaines de vos factures attendent votre choix FFL : choisissez un armurier, ou venez retirer les armes à la maison de vente.",
+      "title": "Factures nécessitant un armurier FFL",
+      "invoice": "Facture {{number}}",
+      "lot": "Lot {{lot}}",
+      "label": "FFL pour cette facture",
+      "choose": "Choisir…",
+      "pickup": "Je viendrai les retirer à la maison de vente",
+      "pickupHelp": "La maison de vente remet les armes à feu en personne, après une vérification des antécédents.",
+      "noValid": "Ajoutez ci-dessous un armurier valide pour que les armes soient expédiées.",
+      "save": "Enregistrer",
+      "saved": "Votre choix a été enregistré.",
+      "error": "Votre choix n’a pas pu être enregistré. Veuillez réessayer.",
+      "locked": "Cette facture est en cours d’expédition et ne peut plus être modifiée."
+    },
+    "link": {
+      "expired": "Ce lien a expiré — connectez-vous à votre compte"
     }
   }
 }

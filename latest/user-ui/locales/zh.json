@@ -761,20 +761,6 @@
     "catalogNumberRequired": "需要目录编号",
     "facetEmptyHint": "请选择上方的筛选类别以缩小结果范围。",
     "closeFacetPanel": "关闭筛选面板",
-    "facetItemTypeSingle": "单件拍品",
-    "facetItemTypeCollections": "集藏",
-    "facets": {
-      "field_collectible_type": "收藏类型",
-      "field_sub_symbol": "子符号",
-      "field_symbols": "符号",
-      "field_category": "分类",
-      "field_catalogue_part": "目录部分",
-      "field_sale": "拍卖会",
-      "field_destinations": "目的地",
-      "field_item_type": "单件 / 集藏",
-      "field_year": "年份",
-      "field_grade": "品相"
-    },
     "myFavorites": "我的收藏",
     "all": "全部",
     "favorites": "收藏",
@@ -811,16 +797,8 @@
       "retail": "零售价"
     },
     "dimensions": "尺寸",
-    "grade": "品相",
-    "country": "国家",
-    "year": "年份",
-    "caption": "说明",
-    "essay": "评论",
-    "literature": "文献",
     "catalogue": "目录：",
     "catalogueValue": "价值：",
-    "medium": "介质",
-    "category": "类别",
     "certificates": "证书",
     "provenance": "来源",
     "references": "参考/链接",
@@ -1098,6 +1076,75 @@
       "submitError": "咨询发送失败，请重试。",
       "tooManyPhotos": "最多可附加 {{max}} 张照片。",
       "photoUnreadable": "无法读取此照片：{{name}}。请尝试 JPEG 或 PNG 格式。"
+    }
+  },
+  "ffl": {
+    "title": "FFL 经销商",
+    "intro": "枪支将寄送至持牌经销商（FFL），由其转交给您。请在此添加您的经销商执照。",
+    "loadError": "无法加载您的 FFL 经销商，请稍后再试。",
+    "empty": "您尚未登记 FFL 经销商。",
+    "state": {
+      "valid": "有效",
+      "review": "审核中",
+      "expired": "已过期",
+      "inactive": "未启用"
+    },
+    "list": {
+      "number": "FFL 编号",
+      "expiry": "到期日",
+      "default": "默认",
+      "makeDefault": "设为默认",
+      "remove": "移除",
+      "confirmRemove": "要从您的账户中移除此经销商吗？",
+      "removeRefused": "此经销商已用于一批货运，无法移除。",
+      "actionError": "无法保存更改，请重试。"
+    },
+    "add": {
+      "title": "添加经销商",
+      "number": "FFL 编号",
+      "numberHelp": "可带或不带连字符，例如 1-23-456-78-9A-12345",
+      "numberInvalid": "请输入 FFL 编号的 15 个字符，例如 1-23-456-78-9A-12345。",
+      "makeDefault": "设为我的默认经销商",
+      "copy": "执照副本（可选）",
+      "copyHelp": "PDF、JPG 或 PNG 文件，最大 10 MB。",
+      "copyType": "副本必须是 PDF、JPG 或 PNG 文件。",
+      "copySize": "副本不能超过 10 MB。",
+      "copyError": "无法发送执照副本，请重试。",
+      "manualNote": "请按执照上的内容填写持照人和营业地址，我们的工作人员将进行审核。",
+      "licensee": "持照人名称",
+      "street": "街道地址",
+      "premise": "地址第 2 行",
+      "city": "城市",
+      "state": "州",
+      "zip": "邮政编码",
+      "submit": "添加经销商",
+      "notFound": "我们找不到此执照编号",
+      "review": "谢谢。我们的工作人员将审核此执照。",
+      "added": "该经销商已添加到您的账户。",
+      "error": "无法添加该执照，请重试。"
+    },
+    "confirm": {
+      "question": "{{licensee}}，{{city}} {{state}} — 这是您的经销商吗？",
+      "yes": "确认",
+      "no": "不是我的"
+    },
+    "invoices": {
+      "banner": "您的部分发票正在等待您的 FFL 选择：请选择一家经销商，或到拍卖行自取枪支。",
+      "title": "需要 FFL 经销商的发票",
+      "invoice": "发票 {{number}}",
+      "lot": "拍品 {{lot}}",
+      "label": "此发票的 FFL",
+      "choose": "请选择…",
+      "pickup": "我将到拍卖行自取",
+      "pickupHelp": "拍卖行会在背景调查后当面交付枪支。",
+      "noValid": "请在下方添加一家有效的经销商，以便寄送枪支。",
+      "save": "保存",
+      "saved": "您的选择已保存。",
+      "error": "无法保存您的选择，请重试。",
+      "locked": "此发票正在发货，已无法更改。"
+    },
+    "link": {
+      "expired": "此链接已失效 — 请登录您的账户"
     }
   }
 }

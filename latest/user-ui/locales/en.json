@@ -767,20 +767,6 @@
     "catalogNumberRequired": "Catalog Number is required",
     "facetEmptyHint": "Select a filter category above to narrow your results.",
     "closeFacetPanel": "Close filter panel",
-    "facetItemTypeSingle": "Single Items",
-    "facetItemTypeCollections": "Collections",
-    "facets": {
-      "field_collectible_type": "Collectible Type",
-      "field_sub_symbol": "Sub Symbol",
-      "field_symbols": "Symbols",
-      "field_category": "Categories",
-      "field_catalogue_part": "Catalog Part",
-      "field_sale": "Sales",
-      "field_destinations": "Destinations",
-      "field_item_type": "Single / Collection",
-      "field_year": "Year",
-      "field_grade": "Grade"
-    },
     "myFavorites": "My Favorites",
     "all": "All",
     "favorites": "Favorites",
@@ -817,16 +803,8 @@
       "retail": "Retail"
     },
     "dimensions": "Dimensions",
-    "grade": "Grade",
-    "country": "Country",
-    "year": "Year",
-    "caption": "Caption",
-    "essay": "Essay",
-    "literature": "Literature",
     "catalogue": "Catalog",
     "catalogueValue": "Value",
-    "medium": "Medium",
-    "category": "Category",
     "certificates": "Certificates",
     "provenance": "Provenance",
     "references": "References/Links",
@@ -1098,6 +1076,75 @@
       "submitError": "The enquiry could not be sent. Please try again.",
       "tooManyPhotos": "You can attach up to {{max}} photos.",
       "photoUnreadable": "This photo could not be read: {{name}}. Try a JPEG or PNG."
+    }
+  },
+  "ffl": {
+    "title": "FFL dealer",
+    "intro": "Firearms are shipped to a licensed dealer (FFL), who hands them over to you. Add your dealer’s licence here.",
+    "loadError": "Your FFL dealers could not be loaded. Please try again later.",
+    "empty": "You have no FFL dealer on file yet.",
+    "state": {
+      "valid": "Valid",
+      "review": "Under review",
+      "expired": "Expired",
+      "inactive": "Inactive"
+    },
+    "list": {
+      "number": "FFL number",
+      "expiry": "Expires",
+      "default": "Default",
+      "makeDefault": "Make default",
+      "remove": "Remove",
+      "confirmRemove": "Remove this dealer from your account?",
+      "removeRefused": "This dealer is used by a shipment and cannot be removed.",
+      "actionError": "The change could not be saved. Please try again."
+    },
+    "add": {
+      "title": "Add a dealer",
+      "number": "FFL number",
+      "numberHelp": "With or without dashes, e.g. 1-23-456-78-9A-12345",
+      "numberInvalid": "Enter the 15 characters of the FFL number, e.g. 1-23-456-78-9A-12345.",
+      "makeDefault": "Make this my default dealer",
+      "copy": "Copy of the licence (optional)",
+      "copyHelp": "A PDF, JPG or PNG file, 10 MB at most.",
+      "copyType": "The copy must be a PDF, JPG or PNG file.",
+      "copySize": "The copy must be 10 MB at most.",
+      "copyError": "The copy of the licence could not be sent. Please try again.",
+      "manualNote": "Enter the licensee and the premises address as printed on the licence. Our staff will review it.",
+      "licensee": "Licensee name",
+      "street": "Street address",
+      "premise": "Address line 2",
+      "city": "City",
+      "state": "State",
+      "zip": "ZIP code",
+      "submit": "Add dealer",
+      "notFound": "We could not find this licence number",
+      "review": "Thank you. Our staff will review this licence.",
+      "added": "The dealer was added to your account.",
+      "error": "The licence could not be added. Please try again."
+    },
+    "confirm": {
+      "question": "{{licensee}}, {{city}} {{state}} — is this your dealer?",
+      "yes": "Confirm",
+      "no": "Not mine"
+    },
+    "invoices": {
+      "banner": "Some of your invoices are waiting for your FFL decision: choose a dealer, or pick the firearms up at the auction house.",
+      "title": "Invoices that need an FFL dealer",
+      "invoice": "Invoice {{number}}",
+      "lot": "Lot {{lot}}",
+      "label": "FFL for this invoice",
+      "choose": "Choose…",
+      "pickup": "I will pick it up at the auction house",
+      "pickupHelp": "The auction house hands firearms over in person, after a background check.",
+      "noValid": "Add a valid dealer below to have the firearms shipped.",
+      "save": "Save",
+      "saved": "Your choice was saved.",
+      "error": "Your choice could not be saved. Please try again.",
+      "locked": "This invoice is being shipped and can no longer be changed."
+    },
+    "link": {
+      "expired": "This link has expired — log in to your account"
     }
   }
 }

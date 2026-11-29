@@ -761,20 +761,6 @@
     "catalogNumberRequired": "Catalogusnummer is verplicht",
     "facetEmptyHint": "Selecteer hierboven een filtercategorie om de resultaten te verfijnen.",
     "closeFacetPanel": "Filterpaneel sluiten",
-    "facetItemTypeSingle": "Losse kavels",
-    "facetItemTypeCollections": "Collecties",
-    "facets": {
-      "field_collectible_type": "Verzamelgebied",
-      "field_sub_symbol": "Subsymbool",
-      "field_symbols": "Symbolen",
-      "field_category": "Categorieën",
-      "field_catalogue_part": "Catalogusdeel",
-      "field_sale": "Veilingen",
-      "field_destinations": "Bestemmingen",
-      "field_item_type": "Losse kavel / Collectie",
-      "field_year": "Jaar",
-      "field_grade": "Kwaliteit"
-    },
     "myFavorites": "Mijn favorieten",
     "all": "Alle",
     "favorites": "Favorieten",
@@ -811,16 +797,8 @@
       "retail": "Winkelprijs"
     },
     "dimensions": "Afmetingen",
-    "grade": "Kwaliteit",
-    "country": "Land",
-    "year": "Jaar",
-    "caption": "Bijschrift",
-    "essay": "Essay",
-    "literature": "Literatuur",
     "catalogue": "Catalogus",
     "catalogueValue": "Waarde",
-    "medium": "Medium",
-    "category": "Categorie",
     "certificates": "Certificaten",
     "provenance": "Herkomst",
     "references": "Referenties/links",
@@ -1098,6 +1076,75 @@
       "submitError": "De aanvraag kon niet worden verstuurd. Probeer het opnieuw.",
       "tooManyPhotos": "U kunt maximaal {{max}} foto’s toevoegen.",
       "photoUnreadable": "Deze foto kon niet worden gelezen: {{name}}. Probeer een JPEG of PNG."
+    }
+  },
+  "ffl": {
+    "title": "FFL-dealer",
+    "intro": "Vuurwapens worden verzonden naar een erkende dealer (FFL), die ze aan u overhandigt. Voeg hier de licentie van uw dealer toe.",
+    "loadError": "Uw FFL-dealers konden niet worden geladen. Probeert u het later opnieuw.",
+    "empty": "U heeft nog geen FFL-dealer opgegeven.",
+    "state": {
+      "valid": "Geldig",
+      "review": "Wordt gecontroleerd",
+      "expired": "Verlopen",
+      "inactive": "Inactief"
+    },
+    "list": {
+      "number": "FFL-nummer",
+      "expiry": "Verloopt op",
+      "default": "Standaard",
+      "makeDefault": "Als standaard instellen",
+      "remove": "Verwijderen",
+      "confirmRemove": "Deze dealer uit uw account verwijderen?",
+      "removeRefused": "Deze dealer wordt voor een zending gebruikt en kan niet worden verwijderd.",
+      "actionError": "De wijziging kon niet worden opgeslagen. Probeert u het opnieuw."
+    },
+    "add": {
+      "title": "Dealer toevoegen",
+      "number": "FFL-nummer",
+      "numberHelp": "Met of zonder streepjes, bijv. 1-23-456-78-9A-12345",
+      "numberInvalid": "Voer de 15 tekens van het FFL-nummer in, bijv. 1-23-456-78-9A-12345.",
+      "makeDefault": "Maak dit mijn standaarddealer",
+      "copy": "Kopie van de licentie (optioneel)",
+      "copyHelp": "Een PDF-, JPG- of PNG-bestand, maximaal 10 MB.",
+      "copyType": "De kopie moet een PDF-, JPG- of PNG-bestand zijn.",
+      "copySize": "De kopie mag maximaal 10 MB zijn.",
+      "copyError": "De kopie van de licentie kon niet worden verzonden. Probeer het opnieuw.",
+      "manualNote": "Voer de licentiehouder en het vestigingsadres in zoals vermeld op de licentie. Onze medewerkers zullen deze controleren.",
+      "licensee": "Naam licentiehouder",
+      "street": "Straat en huisnummer",
+      "premise": "Adresregel 2",
+      "city": "Plaats",
+      "state": "Staat",
+      "zip": "Postcode",
+      "submit": "Dealer toevoegen",
+      "notFound": "We konden dit licentienummer niet vinden",
+      "review": "Dank u. Onze medewerkers zullen deze licentie controleren.",
+      "added": "De dealer is aan uw account toegevoegd.",
+      "error": "De licentie kon niet worden toegevoegd. Probeert u het opnieuw."
+    },
+    "confirm": {
+      "question": "{{licensee}}, {{city}} {{state}} — is dit uw dealer?",
+      "yes": "Bevestigen",
+      "no": "Niet de mijne"
+    },
+    "invoices": {
+      "banner": "Enkele van uw facturen wachten op uw FFL-keuze: kies een dealer, of haal de vuurwapens op bij het veilinghuis.",
+      "title": "Facturen waarvoor een FFL-dealer nodig is",
+      "invoice": "Factuur {{number}}",
+      "lot": "Kavel {{lot}}",
+      "label": "FFL voor deze factuur",
+      "choose": "Kies…",
+      "pickup": "Ik haal het op bij het veilinghuis",
+      "pickupHelp": "Het veilinghuis overhandigt vuurwapens persoonlijk, na een antecedentenonderzoek.",
+      "noValid": "Voeg hieronder een geldige dealer toe om de vuurwapens te laten verzenden.",
+      "save": "Opslaan",
+      "saved": "Uw keuze is opgeslagen.",
+      "error": "Uw keuze kon niet worden opgeslagen. Probeert u het opnieuw.",
+      "locked": "Deze factuur wordt verzonden en kan niet meer worden gewijzigd."
+    },
+    "link": {
+      "expired": "Deze link is verlopen — log in op uw account"
     }
   }
 }
