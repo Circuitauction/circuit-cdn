@@ -202,6 +202,25 @@
     "successMessage": "Registration successful! You will be redirected to your account page.",
     "confirmEmailNotice": "Registration successful! We sent you an email: please open its link to confirm your email address. Until then you can only see your account; bidding and the partner sites open once it is confirmed."
   },
+  "emailPreferences": {
+    "title": "Your email preferences",
+    "intro": "Choose the emails you want to receive.",
+    "introSite": "Choose the emails you want to receive from {{site}}.",
+    "proposed": "We unticked \"{{type}}\", the type of the email you came from. Click Save to stop receiving it.",
+    "kindOperational": "(outbid notices, payment reminders, shipping notices)",
+    "kindBidConfirmation": "(sent when you place a bid)",
+    "blockAll": "Stop all emails",
+    "blockAllNote": "With this ticked we send you no email at all, invoices included. Only password emails are still sent.",
+    "alwaysSent": "Invoices, statements and password emails are always sent, unless you stop all emails.",
+    "save": "Save",
+    "saving": "Saving…",
+    "saved": "Your preferences are saved.",
+    "saveError": "Your preferences could not be saved. Please try again.",
+    "loading": "Loading…",
+    "loadError": "Your preferences could not be loaded. Please try again later.",
+    "invalidLink": "This link is not valid any more. Use the link of a more recent email.",
+    "close": "Close"
+  },
   "forgotPassword": {
     "title": "Forgot Password",
     "instruction1": "Please enter your email address to receive a password reset link.",
@@ -759,12 +778,9 @@
     "tableOfContents": "Table of Contents",
     "searchGuideTitle": "Search Our Collection",
     "searchGuideMessage": "Use the search filters and facets below to find items. Select categories, adjust filters, or enter keywords to begin your search.",
-    "catalogFilterHelp": "Both Catalog Name and Number must be filled together",
     "catalogName": "Catalog Name",
     "catalogNumber": "Catalog Number",
     "enterCatalogNumber": "e.g., 123A",
-    "catalogNameRequired": "Catalog Name is required",
-    "catalogNumberRequired": "Catalog Number is required",
     "facetEmptyHint": "Select a filter category above to narrow your results.",
     "closeFacetPanel": "Close filter panel",
     "myFavorites": "My Favorites",
@@ -1104,6 +1120,10 @@
       "number": "FFL number",
       "numberHelp": "With or without dashes, e.g. 1-23-456-78-9A-12345",
       "numberInvalid": "Enter the 15 characters of the FFL number, e.g. 1-23-456-78-9A-12345.",
+      "loading": "Loading the dealer’s details…",
+      "detailsNote": "These details come from the licence register and cannot be changed here.",
+      "expired": "This licence has expired.",
+      "lookupError": "The dealer’s details could not be loaded. Please try again.",
       "makeDefault": "Make this my default dealer",
       "copy": "Copy of the licence (optional)",
       "copyHelp": "A PDF, JPG or PNG file, 10 MB at most.",
@@ -1122,11 +1142,6 @@
       "review": "Thank you. Our staff will review this licence.",
       "added": "The dealer was added to your account.",
       "error": "The licence could not be added. Please try again."
-    },
-    "confirm": {
-      "question": "{{licensee}}, {{city}} {{state}} — is this your dealer?",
-      "yes": "Confirm",
-      "no": "Not mine"
     },
     "invoices": {
       "banner": "Some of your invoices are waiting for your FFL decision: choose a dealer, or pick the firearms up at the auction house.",

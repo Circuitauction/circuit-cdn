@@ -202,6 +202,25 @@
     "successMessage": "Inscription réussie ! Vous serez redirigé vers votre page de compte.",
     "confirmEmailNotice": "Inscription réussie ! Nous vous avons envoyé un e-mail : ouvrez son lien pour confirmer votre adresse e-mail. D'ici là, vous ne voyez que votre compte ; les enchères et les sites partenaires s'ouvrent après la confirmation."
   },
+  "emailPreferences": {
+    "title": "Vos préférences e-mail",
+    "intro": "Choisissez les e-mails que vous souhaitez recevoir.",
+    "introSite": "Choisissez les e-mails que vous souhaitez recevoir de {{site}}.",
+    "proposed": "Nous avons décoché « {{type}} », le type de l'e-mail d'où vous venez. Cliquez sur Enregistrer pour ne plus le recevoir.",
+    "kindOperational": "(avis de surenchère, rappels de paiement, avis d'expédition)",
+    "kindBidConfirmation": "(envoyées quand vous placez une enchère)",
+    "blockAll": "Arrêter tous les e-mails",
+    "blockAllNote": "Si cette case est cochée, nous ne vous envoyons plus aucun e-mail, factures comprises. Seuls les e-mails de mot de passe sont encore envoyés.",
+    "alwaysSent": "Les factures, les décomptes et les e-mails de mot de passe sont toujours envoyés, sauf si vous arrêtez tous les e-mails.",
+    "save": "Enregistrer",
+    "saving": "Enregistrement…",
+    "saved": "Vos préférences sont enregistrées.",
+    "saveError": "Vos préférences n'ont pas pu être enregistrées. Veuillez réessayer.",
+    "loading": "Chargement…",
+    "loadError": "Vos préférences n'ont pas pu être chargées. Veuillez réessayer plus tard.",
+    "invalidLink": "Ce lien n'est plus valide. Utilisez le lien d'un e-mail plus récent.",
+    "close": "Fermer"
+  },
   "forgotPassword": {
     "title": "Mot de passe oublié",
     "instruction1": "Veuillez entrer votre adresse e-mail pour recevoir un lien de réinitialisation du mot de passe.",
@@ -753,12 +772,9 @@
     "tableOfContents": "Table des matières",
     "searchGuideTitle": "Rechercher dans notre collection",
     "searchGuideMessage": "Utilisez les filtres de recherche et facettes ci-dessous pour trouver des articles. Sélectionnez des catégories, ajustez les filtres ou saisissez des mots-clés pour commencer votre recherche.",
-    "catalogFilterHelp": "Le nom et le numéro de catalogue doivent être remplis ensemble",
     "catalogName": "Nom du catalogue",
     "catalogNumber": "Numéro de catalogue",
     "enterCatalogNumber": "par ex., 123A",
-    "catalogNameRequired": "Le nom du catalogue est requis",
-    "catalogNumberRequired": "Le numéro de catalogue est requis",
     "facetEmptyHint": "Sélectionnez une catégorie de filtre ci-dessus pour affiner vos résultats.",
     "closeFacetPanel": "Fermer le panneau de filtres",
     "myFavorites": "Mes favoris",
@@ -1104,6 +1120,10 @@
       "number": "Numéro FFL",
       "numberHelp": "Avec ou sans tirets, par ex. 1-23-456-78-9A-12345",
       "numberInvalid": "Saisissez les 15 caractères du numéro FFL, par ex. 1-23-456-78-9A-12345.",
+      "loading": "Chargement des informations de l’armurier…",
+      "detailsNote": "Ces informations proviennent du registre des licences et ne peuvent pas être modifiées ici.",
+      "expired": "Cette licence a expiré.",
+      "lookupError": "Les informations de l’armurier n’ont pas pu être chargées. Veuillez réessayer.",
       "makeDefault": "En faire mon armurier par défaut",
       "copy": "Copie de la licence (facultatif)",
       "copyHelp": "Un fichier PDF, JPG ou PNG, 10 Mo au maximum.",
@@ -1122,11 +1142,6 @@
       "review": "Merci. Notre équipe va vérifier cette licence.",
       "added": "L’armurier a été ajouté à votre compte.",
       "error": "La licence n’a pas pu être ajoutée. Veuillez réessayer."
-    },
-    "confirm": {
-      "question": "{{licensee}}, {{city}} {{state}} — est-ce votre armurier ?",
-      "yes": "Confirmer",
-      "no": "Ce n’est pas le mien"
     },
     "invoices": {
       "banner": "Certaines de vos factures attendent votre choix FFL : choisissez un armurier, ou venez retirer les armes à la maison de vente.",

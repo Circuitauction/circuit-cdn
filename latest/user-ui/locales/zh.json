@@ -202,6 +202,25 @@
     "successMessage": "注册成功！系统将自动跳转至您的账户页面。",
     "confirmEmailNotice": "注册成功！我们已向您发送了一封电子邮件：请打开其中的链接以确认您的电子邮件地址。在此之前您只能查看自己的账户；确认后即可出价并使用合作网站。"
   },
+  "emailPreferences": {
+    "title": "您的邮件偏好设置",
+    "intro": "请选择您希望接收的邮件。",
+    "introSite": "请选择您希望从 {{site}} 接收的邮件。",
+    "proposed": "我们已取消勾选“{{type}}”,即您点击来源邮件的类型。点击“保存”即可停止接收。",
+    "kindOperational": "(出价被超过通知、付款提醒、发货通知)",
+    "kindBidConfirmation": "(在您出价时发送)",
+    "blockAll": "停止所有邮件",
+    "blockAllNote": "勾选后,我们将不再向您发送任何邮件,包括发票。仅密码邮件仍会发送。",
+    "alwaysSent": "除非您停止所有邮件,否则发票、结算单和密码邮件始终发送。",
+    "save": "保存",
+    "saving": "正在保存…",
+    "saved": "您的偏好设置已保存。",
+    "saveError": "无法保存您的偏好设置,请重试。",
+    "loading": "正在加载…",
+    "loadError": "无法加载您的偏好设置,请稍后重试。",
+    "invalidLink": "此链接已失效。请使用较新邮件中的链接。",
+    "close": "关闭"
+  },
   "forgotPassword": {
     "title": "忘记密码",
     "instruction1": "请输入您的电子邮箱地址以接收密码重置链接。",
@@ -753,12 +772,9 @@
     "tableOfContents": "目录",
     "searchGuideTitle": "搜索我们的收藏",
     "searchGuideMessage": "使用下方的搜索筛选和分面来查找物品。选择类别、调整筛选或输入关键词以开始搜索。",
-    "catalogFilterHelp": "目录名称和目录编号必须一起填写",
     "catalogName": "目录名称",
     "catalogNumber": "目录编号",
     "enterCatalogNumber": "例如，123A",
-    "catalogNameRequired": "需要目录名称",
-    "catalogNumberRequired": "需要目录编号",
     "facetEmptyHint": "请选择上方的筛选类别以缩小结果范围。",
     "closeFacetPanel": "关闭筛选面板",
     "myFavorites": "我的收藏",
@@ -1104,6 +1120,10 @@
       "number": "FFL 编号",
       "numberHelp": "可带或不带连字符，例如 1-23-456-78-9A-12345",
       "numberInvalid": "请输入 FFL 编号的 15 个字符，例如 1-23-456-78-9A-12345。",
+      "loading": "正在加载经销商信息…",
+      "detailsNote": "这些信息来自执照登记册，无法在此修改。",
+      "expired": "此执照已过期。",
+      "lookupError": "无法加载经销商信息，请重试。",
       "makeDefault": "设为我的默认经销商",
       "copy": "执照副本（可选）",
       "copyHelp": "PDF、JPG 或 PNG 文件，最大 10 MB。",
@@ -1122,11 +1142,6 @@
       "review": "谢谢。我们的工作人员将审核此执照。",
       "added": "该经销商已添加到您的账户。",
       "error": "无法添加该执照，请重试。"
-    },
-    "confirm": {
-      "question": "{{licensee}}，{{city}} {{state}} — 这是您的经销商吗？",
-      "yes": "确认",
-      "no": "不是我的"
     },
     "invoices": {
       "banner": "您的部分发票正在等待您的 FFL 选择：请选择一家经销商，或到拍卖行自取枪支。",

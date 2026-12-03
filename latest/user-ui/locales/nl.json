@@ -202,6 +202,25 @@
     "successMessage": "Registratie succesvol! U wordt doorgestuurd naar uw accountpagina.",
     "confirmEmailNotice": "Registratie gelukt! We hebben u een e-mail gestuurd: open de link erin om uw e-mailadres te bevestigen. Tot dan ziet u alleen uw account; bieden en de partnersites worden geopend na de bevestiging."
   },
+  "emailPreferences": {
+    "title": "Uw e-mailvoorkeuren",
+    "intro": "Kies de e-mails die u wilt ontvangen.",
+    "introSite": "Kies de e-mails die u van {{site}} wilt ontvangen.",
+    "proposed": "We hebben \"{{type}}\" uitgevinkt, het type van de e-mail waar u vandaan komt. Klik op Opslaan om het niet meer te ontvangen.",
+    "kindOperational": "(overboden-meldingen, betalingsherinneringen, verzendmeldingen)",
+    "kindBidConfirmation": "(verzonden wanneer u een bod plaatst)",
+    "blockAll": "Alle e-mails stoppen",
+    "blockAllNote": "Met dit vinkje sturen we u helemaal geen e-mail meer, ook geen facturen. Alleen wachtwoord-e-mails worden nog verzonden.",
+    "alwaysSent": "Facturen, afrekeningen en wachtwoord-e-mails worden altijd verzonden, tenzij u alle e-mails stopt.",
+    "save": "Opslaan",
+    "saving": "Opslaan…",
+    "saved": "Uw voorkeuren zijn opgeslagen.",
+    "saveError": "Uw voorkeuren konden niet worden opgeslagen. Probeer het opnieuw.",
+    "loading": "Laden…",
+    "loadError": "Uw voorkeuren konden niet worden geladen. Probeer het later opnieuw.",
+    "invalidLink": "Deze link is niet meer geldig. Gebruik de link van een recentere e-mail.",
+    "close": "Sluiten"
+  },
   "forgotPassword": {
     "title": "Wachtwoord vergeten",
     "instruction1": "Voer uw e-mailadres in om een link te ontvangen om uw wachtwoord opnieuw in te stellen.",
@@ -753,12 +772,9 @@
     "tableOfContents": "Inhoudsopgave",
     "searchGuideTitle": "Doorzoek onze collectie",
     "searchGuideMessage": "Gebruik de zoekfilters en facetten hieronder om kavels te vinden. Selecteer categorieën, pas filters aan of voer trefwoorden in om te beginnen met zoeken.",
-    "catalogFilterHelp": "Catalogusnaam en -nummer moeten samen worden ingevuld",
     "catalogName": "Catalogusnaam",
     "catalogNumber": "Catalogusnummer",
     "enterCatalogNumber": "bijv. 123A",
-    "catalogNameRequired": "Catalogusnaam is verplicht",
-    "catalogNumberRequired": "Catalogusnummer is verplicht",
     "facetEmptyHint": "Selecteer hierboven een filtercategorie om de resultaten te verfijnen.",
     "closeFacetPanel": "Filterpaneel sluiten",
     "myFavorites": "Mijn favorieten",
@@ -1104,6 +1120,10 @@
       "number": "FFL-nummer",
       "numberHelp": "Met of zonder streepjes, bijv. 1-23-456-78-9A-12345",
       "numberInvalid": "Voer de 15 tekens van het FFL-nummer in, bijv. 1-23-456-78-9A-12345.",
+      "loading": "De gegevens van de handelaar worden geladen…",
+      "detailsNote": "Deze gegevens komen uit het licentieregister en kunnen hier niet worden gewijzigd.",
+      "expired": "Deze licentie is verlopen.",
+      "lookupError": "De gegevens van de handelaar konden niet worden geladen. Probeer het opnieuw.",
       "makeDefault": "Maak dit mijn standaarddealer",
       "copy": "Kopie van de licentie (optioneel)",
       "copyHelp": "Een PDF-, JPG- of PNG-bestand, maximaal 10 MB.",
@@ -1122,11 +1142,6 @@
       "review": "Dank u. Onze medewerkers zullen deze licentie controleren.",
       "added": "De dealer is aan uw account toegevoegd.",
       "error": "De licentie kon niet worden toegevoegd. Probeert u het opnieuw."
-    },
-    "confirm": {
-      "question": "{{licensee}}, {{city}} {{state}} — is dit uw dealer?",
-      "yes": "Bevestigen",
-      "no": "Niet de mijne"
     },
     "invoices": {
       "banner": "Enkele van uw facturen wachten op uw FFL-keuze: kies een dealer, of haal de vuurwapens op bij het veilinghuis.",
