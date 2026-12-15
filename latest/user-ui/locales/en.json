@@ -134,6 +134,7 @@
     "wayPaypalNote": "PayPal: the PayPal fee ({{fee}}) is included in the total.",
     "payWithPaypal": "Pay with PayPal",
     "paypalPaidNotice": "Thank you. Your PayPal payment will show on this invoice in a moment.",
+    "paypalWaitingNote": "* Unpaid status will change once we receive a PayPal confirmation, usually within a few seconds.",
     "wayTotalDue": "Total due: {{amount}}",
     "wayConfirm": "Confirm",
     "wayCancel": "Cancel",

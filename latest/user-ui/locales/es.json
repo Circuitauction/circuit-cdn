@@ -134,6 +134,7 @@
     "wayPaypalNote": "PayPal: la comisión de PayPal ({{fee}}) está incluida en el total.",
     "payWithPaypal": "Pagar con PayPal",
     "paypalPaidNotice": "Gracias. Su pago con PayPal aparecerá en esta factura en un momento.",
+    "paypalWaitingNote": "* El estado «Pendiente de pago» cambiará cuando recibamos la confirmación de PayPal, normalmente en unos segundos.",
     "wayTotalDue": "Importe pendiente: {{amount}}",
     "wayConfirm": "Confirmar",
     "wayCancel": "Cancelar",

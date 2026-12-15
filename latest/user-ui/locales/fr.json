@@ -134,6 +134,7 @@
     "wayPaypalNote": "PayPal : les frais PayPal ({{fee}}) sont inclus dans le total.",
     "payWithPaypal": "Payer avec PayPal",
     "paypalPaidNotice": "Merci. Votre paiement PayPal apparaîtra sur cette facture dans un instant.",
+    "paypalWaitingNote": "* Le statut « Impayé » changera dès réception de la confirmation de PayPal, généralement en quelques secondes.",
     "wayTotalDue": "Montant dû : {{amount}}",
     "wayConfirm": "Confirmer",
     "wayCancel": "Annuler",

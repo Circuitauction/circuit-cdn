@@ -134,6 +134,7 @@
     "wayPaypalNote": "PayPal: комиссия PayPal ({{fee}}) включена в итоговую сумму.",
     "payWithPaypal": "Оплатить через PayPal",
     "paypalPaidNotice": "Спасибо. Ваш платёж через PayPal скоро появится в этом счёте.",
+    "paypalWaitingNote": "* Статус «Не оплачено» изменится, как только мы получим подтверждение от PayPal, обычно в течение нескольких секунд.",
     "wayTotalDue": "К оплате: {{amount}}",
     "wayConfirm": "Подтвердить",
     "wayCancel": "Отмена",

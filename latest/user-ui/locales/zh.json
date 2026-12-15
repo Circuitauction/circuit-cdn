@@ -134,6 +134,7 @@
     "wayPaypalNote": "PayPal：PayPal 手续费（{{fee}}）已计入总额。",
     "payWithPaypal": "使用 PayPal 付款",
     "paypalPaidNotice": "谢谢。您的 PayPal 付款稍后将显示在此发票上。",
+    "paypalWaitingNote": "* 收到 PayPal 确认后，“未付款”状态将会更新，通常只需几秒钟。",
     "wayTotalDue": "应付金额：{{amount}}",
     "wayConfirm": "确认",
     "wayCancel": "取消",

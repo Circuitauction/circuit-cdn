@@ -134,6 +134,7 @@
     "wayPaypalNote": "PayPal: de PayPal-kosten ({{fee}}) zijn in het totaal inbegrepen.",
     "payWithPaypal": "Betalen met PayPal",
     "paypalPaidNotice": "Dank u. Uw PayPal-betaling verschijnt zo dadelijk op deze factuur.",
+    "paypalWaitingNote": "* De status 'Onbetaald' verandert zodra we de bevestiging van PayPal ontvangen, meestal binnen enkele seconden.",
     "wayTotalDue": "Te betalen: {{amount}}",
     "wayConfirm": "Bevestigen",
     "wayCancel": "Annuleren",

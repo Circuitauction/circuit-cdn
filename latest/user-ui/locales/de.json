@@ -134,6 +134,7 @@
     "wayPaypalNote": "PayPal: Die PayPal-Gebühr ({{fee}}) ist im Gesamtbetrag enthalten.",
     "payWithPaypal": "Mit PayPal bezahlen",
     "paypalPaidNotice": "Vielen Dank. Ihre PayPal-Zahlung erscheint in Kürze auf dieser Rechnung.",
+    "paypalWaitingNote": "* Der Status „Unbezahlt“ ändert sich, sobald wir die Bestätigung von PayPal erhalten, in der Regel innerhalb weniger Sekunden.",
     "wayTotalDue": "Offener Betrag: {{amount}}",
     "wayConfirm": "Bestätigen",
     "wayCancel": "Abbrechen",
