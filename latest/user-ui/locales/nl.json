@@ -68,7 +68,8 @@
       "sent_via_post_mail": "Verzonden",
       "received": "Ontvangen"
     },
-    "hideTransactions": "Transacties verbergen"
+    "hideTransactions": "Transacties verbergen",
+    "pdfUpdating": "PDF wordt bijgewerkt…"
   },
   "payment": {
     "default": "Standaard",
@@ -128,6 +129,11 @@
     "payByCardInstead": "Toch met kaart betalen",
     "wayOtherNote": "U hebt gekozen om per cheque of contant te betalen.",
     "wayWireNote": "Bankoverschrijving: de overschrijvingskosten ({{fee}}) zijn in het totaal inbegrepen.",
+    "payByPaypal": "Betalen met PayPal",
+    "paypalFeeConfirm": "Betalen met PayPal: PayPal-kosten van {{fee}} worden aan deze factuur toegevoegd. PayPal opent in een nieuw venster voor het nieuwe totaal.",
+    "wayPaypalNote": "PayPal: de PayPal-kosten ({{fee}}) zijn in het totaal inbegrepen.",
+    "payWithPaypal": "Betalen met PayPal",
+    "paypalPaidNotice": "Dank u. Uw PayPal-betaling verschijnt zo dadelijk op deze factuur.",
     "wayTotalDue": "Te betalen: {{amount}}",
     "wayConfirm": "Bevestigen",
     "wayCancel": "Annuleren",
@@ -253,7 +259,8 @@
     "tabs": {
       "personalInfo": "Persoonlijke informatie",
       "changePassword": "Wachtwoord wijzigen",
-      "addresses": "Adressen"
+      "addresses": "Adressen",
+      "emailPreferences": "E-mailvoorkeuren"
     },
     "namePrefix": "Aanhef",
     "selectTitle": "Selecteer uw aanhef",
@@ -319,7 +326,9 @@
       "errorMessage": "Er lijkt een probleem te zijn met uw abonnementsstatus. Neem contact op met ons kantoor om dit op te lossen.",
       "contactOffice": "Contact opnemen met kantoor",
       "statusActiveNoDate": "Uw {{type}}-abonnement is actief."
-    }
+    },
+    "consentTitle": "Toestemming",
+    "saveConsent": "Toestemming opslaan"
   },
   "addressForm": {
     "firstName": "Voornaam",
@@ -1084,6 +1093,10 @@
     "name": "Naam",
     "email": "E-mail",
     "phone": "Telefoon",
+    "intent": "Ik wil",
+    "intentChoose": "Maak een keuze",
+    "intentSell": "Verkopen",
+    "intentConsign": "Inbrengen voor de veiling",
     "description": "Wat wilt u verkopen?",
     "descriptionPlaceholder": "Wat het is, hoeveel stuks, de staat ervan en wat u weet over de herkomst.",
     "estimatedValue": "Geschatte waarde",
@@ -1102,6 +1115,7 @@
     "errors": {
       "missingFields": "Vul uw naam, uw e-mail en wat u wilt verkopen in.",
       "captchaRequired": "Voltooi de captcha voordat u verstuurt.",
+      "intentRequired": "Geef aan of u wilt verkopen of inbrengen voor de veiling.",
       "submitError": "De aanvraag kon niet worden verstuurd. Probeer het opnieuw.",
       "tooManyPhotos": "U kunt maximaal {{max}} foto’s toevoegen.",
       "photoUnreadable": "Deze foto kon niet worden gelezen: {{name}}. Probeer een JPEG of PNG."

@@ -68,7 +68,8 @@
       "sent_via_post_mail": "Versendet",
       "received": "Zugestellt"
     },
-    "hideTransactions": "Transaktionen ausblenden"
+    "hideTransactions": "Transaktionen ausblenden",
+    "pdfUpdating": "PDF wird aktualisiert…"
   },
   "payment": {
     "default": "Standard",
@@ -128,6 +129,11 @@
     "payByCardInstead": "Stattdessen mit Karte zahlen",
     "wayOtherNote": "Sie haben die Zahlung per Scheck oder bar gewählt.",
     "wayWireNote": "Banküberweisung: Die Überweisungsgebühr ({{fee}}) ist im Gesamtbetrag enthalten.",
+    "payByPaypal": "Mit PayPal bezahlen",
+    "paypalFeeConfirm": "Zahlung mit PayPal: Eine PayPal-Gebühr von {{fee}} wird dieser Rechnung hinzugefügt. PayPal öffnet sich in einem neuen Fenster mit dem neuen Betrag.",
+    "wayPaypalNote": "PayPal: Die PayPal-Gebühr ({{fee}}) ist im Gesamtbetrag enthalten.",
+    "payWithPaypal": "Mit PayPal bezahlen",
+    "paypalPaidNotice": "Vielen Dank. Ihre PayPal-Zahlung erscheint in Kürze auf dieser Rechnung.",
     "wayTotalDue": "Offener Betrag: {{amount}}",
     "wayConfirm": "Bestätigen",
     "wayCancel": "Abbrechen",
@@ -253,7 +259,8 @@
     "tabs": {
       "personalInfo": "Persönliche Informationen",
       "changePassword": "Passwort ändern",
-      "addresses": "Adressen"
+      "addresses": "Adressen",
+      "emailPreferences": "E-Mail-Einstellungen"
     },
     "namePrefix": "Anrede",
     "selectTitle": "Wählen Sie Ihre Anrede",
@@ -319,7 +326,9 @@
       "errorMessage": "Es scheint ein Problem mit Ihrem Abonnementstatus zu geben. Bitte kontaktieren Sie unser Büro, um dies zu klären.",
       "contactOffice": "Büro kontaktieren",
       "statusActiveNoDate": "Ihr {{type}}-Abonnement ist aktiv."
-    }
+    },
+    "consentTitle": "Einwilligung",
+    "saveConsent": "Einwilligung speichern"
   },
   "addressForm": {
     "firstName": "Vorname",
@@ -1084,6 +1093,10 @@
     "name": "Name",
     "email": "E-Mail",
     "phone": "Telefon",
+    "intent": "Ich möchte",
+    "intentChoose": "Bitte wählen",
+    "intentSell": "Verkaufen",
+    "intentConsign": "Einliefern",
     "description": "Was möchten Sie verkaufen?",
     "descriptionPlaceholder": "Was es ist, wie viele Stücke, ihr Zustand und was Sie über ihre Herkunft wissen.",
     "estimatedValue": "Geschätzter Wert",
@@ -1102,6 +1115,7 @@
     "errors": {
       "missingFields": "Bitte geben Sie Ihren Namen, Ihre E-Mail und an, was Sie verkaufen möchten.",
       "captchaRequired": "Bitte lösen Sie das Captcha vor dem Senden.",
+      "intentRequired": "Bitte wählen Sie, ob Sie verkaufen oder einliefern möchten.",
       "submitError": "Die Anfrage konnte nicht gesendet werden. Bitte versuchen Sie es erneut.",
       "tooManyPhotos": "Sie können bis zu {{max}} Fotos anhängen.",
       "photoUnreadable": "Dieses Foto konnte nicht gelesen werden: {{name}}. Versuchen Sie es mit JPEG oder PNG."

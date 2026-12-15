@@ -68,7 +68,8 @@
       "sent_via_post_mail": "Enviado",
       "received": "Recibido"
     },
-    "hideTransactions": "Ocultar transacciones"
+    "hideTransactions": "Ocultar transacciones",
+    "pdfUpdating": "Actualizando el PDF…"
   },
   "payment": {
     "default": "Predeterminada",
@@ -128,6 +129,11 @@
     "payByCardInstead": "Pagar con tarjeta en su lugar",
     "wayOtherNote": "Ha elegido pagar con cheque o en efectivo.",
     "wayWireNote": "Transferencia bancaria: la comisión por transferencia ({{fee}}) está incluida en el total.",
+    "payByPaypal": "Pagar con PayPal",
+    "paypalFeeConfirm": "Pago con PayPal: se añadirá a esta factura una comisión de PayPal de {{fee}}. PayPal se abre en una ventana nueva con el nuevo total.",
+    "wayPaypalNote": "PayPal: la comisión de PayPal ({{fee}}) está incluida en el total.",
+    "payWithPaypal": "Pagar con PayPal",
+    "paypalPaidNotice": "Gracias. Su pago con PayPal aparecerá en esta factura en un momento.",
     "wayTotalDue": "Importe pendiente: {{amount}}",
     "wayConfirm": "Confirmar",
     "wayCancel": "Cancelar",
@@ -253,7 +259,8 @@
     "tabs": {
       "personalInfo": "Datos personales",
       "changePassword": "Cambiar contraseña",
-      "addresses": "Direcciones"
+      "addresses": "Direcciones",
+      "emailPreferences": "Preferencias de correo"
     },
     "namePrefix": "Tratamiento",
     "selectTitle": "Seleccione su tratamiento",
@@ -319,7 +326,9 @@
       "errorMessage": "Parece que hay un problema con el estado de su suscripción. Póngase en contacto con nuestra oficina para resolverlo.",
       "contactOffice": "Contactar con la oficina",
       "statusActiveNoDate": "Su suscripción {{type}} está activa."
-    }
+    },
+    "consentTitle": "Consentimiento",
+    "saveConsent": "Guardar consentimiento"
   },
   "addressForm": {
     "firstName": "Nombre",
@@ -1084,6 +1093,10 @@
     "name": "Nombre",
     "email": "Correo electrónico",
     "phone": "Teléfono",
+    "intent": "Me gustaría",
+    "intentChoose": "Seleccione",
+    "intentSell": "Vender",
+    "intentConsign": "Consignar",
     "description": "¿Qué le gustaría vender?",
     "descriptionPlaceholder": "Qué es, cuántas piezas, su estado de conservación y todo lo que sepa sobre su procedencia.",
     "estimatedValue": "Valor estimado",
@@ -1102,6 +1115,7 @@
     "errors": {
       "missingFields": "Indique su nombre, su correo electrónico y lo que le gustaría vender.",
       "captchaRequired": "Complete el captcha antes de enviar.",
+      "intentRequired": "Indique si desea vender o consignar.",
       "submitError": "No se ha podido enviar la consulta. Inténtelo de nuevo.",
       "tooManyPhotos": "Puede adjuntar hasta {{max}} fotos.",
       "photoUnreadable": "No se ha podido leer esta foto: {{name}}. Pruebe con un archivo JPEG o PNG."

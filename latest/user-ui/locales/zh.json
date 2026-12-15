@@ -68,7 +68,8 @@
       "sent_via_post_mail": "已寄出",
       "received": "已签收"
     },
-    "hideTransactions": "隐藏交易"
+    "hideTransactions": "隐藏交易",
+    "pdfUpdating": "正在更新 PDF…"
   },
   "payment": {
     "default": "默认",
@@ -128,6 +129,11 @@
     "payByCardInstead": "改用信用卡付款",
     "wayOtherNote": "您已选择以支票或现金付款。",
     "wayWireNote": "银行电汇：电汇手续费（{{fee}}）已计入总额。",
+    "payByPaypal": "通过 PayPal 付款",
+    "paypalFeeConfirm": "通过 PayPal 付款：此发票将加收 {{fee}} 的 PayPal 手续费。PayPal 将在新窗口中打开并显示新的总额。",
+    "wayPaypalNote": "PayPal：PayPal 手续费（{{fee}}）已计入总额。",
+    "payWithPaypal": "使用 PayPal 付款",
+    "paypalPaidNotice": "谢谢。您的 PayPal 付款稍后将显示在此发票上。",
     "wayTotalDue": "应付金额：{{amount}}",
     "wayConfirm": "确认",
     "wayCancel": "取消",
@@ -253,7 +259,8 @@
     "tabs": {
       "personalInfo": "个人信息",
       "changePassword": "更改密码",
-      "addresses": "地址"
+      "addresses": "地址",
+      "emailPreferences": "电子邮件偏好"
     },
     "namePrefix": "Title",
     "selectTitle": "请选择称谓",
@@ -319,7 +326,9 @@
       "errorMessage": "您的订阅状态似乎存在问题。请联系我们的办公室解决此问题。",
       "contactOffice": "联系办公室",
       "statusActiveNoDate": "您的{{type}}订阅已激活。"
-    }
+    },
+    "consentTitle": "同意",
+    "saveConsent": "保存同意设置"
   },
   "addressForm": {
     "firstName": "名字",
@@ -1084,6 +1093,10 @@
     "name": "姓名",
     "email": "电子邮箱",
     "phone": "电话",
+    "intent": "我想",
+    "intentChoose": "请选择",
+    "intentSell": "出售",
+    "intentConsign": "委托拍卖",
     "description": "您想出售什么？",
     "descriptionPlaceholder": "是什么、有多少件、品相如何，以及您了解的来源信息。",
     "estimatedValue": "估计价值",
@@ -1102,6 +1115,7 @@
     "errors": {
       "missingFields": "请填写姓名、电子邮箱以及您想出售的物品。",
       "captchaRequired": "发送前请完成验证码。",
+      "intentRequired": "请选择出售或委托拍卖。",
       "submitError": "咨询发送失败，请重试。",
       "tooManyPhotos": "最多可附加 {{max}} 张照片。",
       "photoUnreadable": "无法读取此照片：{{name}}。请尝试 JPEG 或 PNG 格式。"

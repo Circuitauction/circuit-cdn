@@ -15,7 +15,7 @@
  * Inert outside localhost / *.ddev.site, in case the file is ever served.
  */
 (function () {
-  'use strict';
+  
 
   var host = window.location.hostname;
   if (!(host === 'localhost' || host === '127.0.0.1' || /\.ddev\.site$/.test(host))) {
@@ -38,7 +38,7 @@
       'backoffice-kelleher-us', 'backoffice-demo', 'backoffice-joelshafer',
       'backoffice-cls', 'backoffice-hk-eu',
     ],
-    'backoffice2.ddev.site': ['bo-americana', 'backoffice-hk-eu'],
+    'backoffice2.ddev.site': ['backoffice-americana', 'backoffice-hk-eu'],
     'backoffice3.ddev.site': [],
   };
 
@@ -159,8 +159,11 @@
     },
     { group: 'Catalogue', key: 'live-sale-links', label: 'Live sale links' },
     {
-      group: 'Catalogue', key: 'sell-enquiry', label: 'Sell with us',
-      fields: [{ attr: 'data-photos', type: 'bool', on: 'true', label: 'Allow photos' }],
+      group: 'Catalogue', key: 'sell-enquiry', label: 'Sell with us (sale inquiry form)',
+      fields: [
+        { attr: 'data-photos', type: 'bool', on: 'true', label: 'Allow photos' },
+        { attr: 'data-intent', type: 'bool', on: 'true', label: 'Ask "sell or consign" (required)' },
+      ],
     },
 
     {
@@ -517,7 +520,7 @@
       row('Language', select(LANGUAGES, state.language, function (v) { state.language = v; refreshEmbed(); })),
       h('label', { 'class': 'cb' }, [
         h('input', { type: 'checkbox', checked: state.debug, onchange: function (e) { state.debug = e.target.checked; refreshEmbed(); } }),
-        'Debug (circuit-setup debug="1")',
+        'Debug (circuit-setup debug="1": admin cache button, failed-requests window)',
       ]),
       row('Terms URL', h('input', { type: 'text', placeholder: '/terms', value: state.termsUrl || '',
         oninput: function (e) { state.termsUrl = e.target.value.trim(); refreshEmbed(); } })),

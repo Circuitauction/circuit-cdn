@@ -68,7 +68,8 @@
       "sent_via_post_mail": "Out of the door",
       "received": "Received"
     },
-    "hideTransactions": "Hide Transactions"
+    "hideTransactions": "Hide Transactions",
+    "pdfUpdating": "Updating the PDF…"
   },
   "payment": {
     "default": "Default",
@@ -128,6 +129,11 @@
     "payByCardInstead": "Pay by card instead",
     "wayOtherNote": "You chose to pay by cheque or cash.",
     "wayWireNote": "Wire transfer: the wire fee ({{fee}}) is included in the total.",
+    "payByPaypal": "Pay by PayPal",
+    "paypalFeeConfirm": "Pay by PayPal: a PayPal fee of {{fee}} will be added to this invoice. PayPal opens in a new window for the new total.",
+    "wayPaypalNote": "PayPal: the PayPal fee ({{fee}}) is included in the total.",
+    "payWithPaypal": "Pay with PayPal",
+    "paypalPaidNotice": "Thank you. Your PayPal payment will show on this invoice in a moment.",
     "wayTotalDue": "Total due: {{amount}}",
     "wayConfirm": "Confirm",
     "wayCancel": "Cancel",
@@ -253,7 +259,8 @@
     "tabs": {
       "personalInfo": "Personal Information",
       "changePassword": "Change Password",
-      "addresses": "Addresses"
+      "addresses": "Addresses",
+      "emailPreferences": "Email Preferences"
     },
     "namePrefix": "Title",
     "selectTitle": "Select your title",
@@ -319,7 +326,9 @@
       "errorMessage": "There appears to be an issue with your subscription status. Please contact our office to resolve this.",
       "contactOffice": "Contact Office",
       "statusActiveNoDate": "Your {{type}} subscription is active."
-    }
+    },
+    "consentTitle": "Consent",
+    "saveConsent": "Save consent"
   },
   "addressForm": {
     "firstName": "First Name",
@@ -1084,25 +1093,30 @@
     "name": "Name",
     "email": "Email",
     "phone": "Phone",
+    "intent": "I would like to",
+    "intentChoose": "Please choose",
+    "intentSell": "Sell",
+    "intentConsign": "Consign",
     "description": "What would you like to sell?",
     "descriptionPlaceholder": "What it is, how many pieces, their condition, and anything you know about where they come from.",
     "estimatedValue": "Estimated value",
     "estimatedValueHelp": "Optional. A rough figure is enough.",
     "photos": "Photos",
-    "photosHelp": "Optional. Up to {{max}} photos; they are made smaller before sending.",
+    "photosHelp": "Optional. Share up to {{max}} photos of your collection.",
     "addPhotos": "Add photos",
     "removePhoto": "Remove photo {{number}}",
     "preparingPhotos": "Preparing photos…",
     "photoCount": "{{count}} of {{max}} photos",
-    "submit": "Send enquiry",
+    "submit": "Send inquiry",
     "submitting": "Sending…",
-    "sentTitle": "Enquiry sent",
-    "sentText": "Thank you. We have received your enquiry and will contact you soon.",
-    "sendAnother": "Send another enquiry",
+    "sentTitle": "Inquiry sent",
+    "sentText": "Thank you. We have received your inquiry and will contact you soon.",
+    "sendAnother": "Send another inquiry",
     "errors": {
       "missingFields": "Please fill in your name, your email and what you would like to sell.",
       "captchaRequired": "Please complete the captcha before sending.",
-      "submitError": "The enquiry could not be sent. Please try again.",
+      "intentRequired": "Please choose whether you want to sell or consign.",
+      "submitError": "The inquiry could not be sent. Please try again.",
       "tooManyPhotos": "You can attach up to {{max}} photos.",
       "photoUnreadable": "This photo could not be read: {{name}}. Try a JPEG or PNG."
     }

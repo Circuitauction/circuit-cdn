@@ -68,7 +68,8 @@
       "sent_via_post_mail": "Отправлено",
       "received": "Получено"
     },
-    "hideTransactions": "Скрыть транзакции"
+    "hideTransactions": "Скрыть транзакции",
+    "pdfUpdating": "PDF обновляется…"
   },
   "payment": {
     "default": "По умолчанию",
@@ -128,6 +129,11 @@
     "payByCardInstead": "Оплатить картой",
     "wayOtherNote": "Вы выбрали оплату чеком или наличными.",
     "wayWireNote": "Банковский перевод: комиссия за перевод ({{fee}}) включена в итоговую сумму.",
+    "payByPaypal": "Оплатить через PayPal",
+    "paypalFeeConfirm": "Оплата через PayPal: к этому счёту будет добавлена комиссия PayPal в размере {{fee}}. PayPal откроется в новом окне с новой суммой.",
+    "wayPaypalNote": "PayPal: комиссия PayPal ({{fee}}) включена в итоговую сумму.",
+    "payWithPaypal": "Оплатить через PayPal",
+    "paypalPaidNotice": "Спасибо. Ваш платёж через PayPal скоро появится в этом счёте.",
     "wayTotalDue": "К оплате: {{amount}}",
     "wayConfirm": "Подтвердить",
     "wayCancel": "Отмена",
@@ -253,7 +259,8 @@
     "tabs": {
       "personalInfo": "Личная информация",
       "changePassword": "Изменить пароль",
-      "addresses": "Адреса"
+      "addresses": "Адреса",
+      "emailPreferences": "Настройки рассылки"
     },
     "namePrefix": "Обращение",
     "selectTitle": "Выберите ваше обращение",
@@ -319,7 +326,9 @@
       "errorMessage": "Похоже, возникла проблема со статусом вашей подписки. Пожалуйста, свяжитесь с нашим офисом для её решения.",
       "contactOffice": "Связаться с офисом",
       "statusActiveNoDate": "Ваша подписка {{type}} активна."
-    }
+    },
+    "consentTitle": "Согласие",
+    "saveConsent": "Сохранить согласие"
   },
   "addressForm": {
     "firstName": "Имя",
@@ -1084,6 +1093,10 @@
     "name": "Имя",
     "email": "Эл. почта",
     "phone": "Телефон",
+    "intent": "Я хочу",
+    "intentChoose": "Выберите",
+    "intentSell": "Продать",
+    "intentConsign": "Передать на аукцион",
     "description": "Что вы хотите продать?",
     "descriptionPlaceholder": "Что это, сколько предметов, их состояние и всё, что вы знаете об их происхождении.",
     "estimatedValue": "Оценочная стоимость",
@@ -1102,6 +1115,7 @@
     "errors": {
       "missingFields": "Укажите имя, эл. почту и что вы хотите продать.",
       "captchaRequired": "Пройдите капчу перед отправкой.",
+      "intentRequired": "Укажите, хотите ли вы продать или передать на аукцион.",
       "submitError": "Не удалось отправить запрос. Попробуйте ещё раз.",
       "tooManyPhotos": "Можно приложить не более {{max}} фотографий.",
       "photoUnreadable": "Не удалось прочитать фотографию: {{name}}. Попробуйте JPEG или PNG."
