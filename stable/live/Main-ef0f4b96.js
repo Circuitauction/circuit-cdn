@@ -33399,525 +33399,525 @@ var _Gizra$circuit_bid$Translate$translateCountry = function (country) {
 	var _p0 = country;
 	switch (_p0.ctor) {
 		case 'AC':
-			return {english: 'Ascension Island', dutch: 'Ascension Island', german: 'Ascension', hebrew: 'האי אסנשן', russian: 'Остров Вознесения', chinese: '阿森松岛', french: 'Île de l\'Ascension'};
+			return {english: 'Ascension Island', dutch: 'Ascension Island', german: 'Ascension', hebrew: 'האי אסנשן', russian: 'Остров Вознесения', chinese: '阿森松岛', french: 'Île de l\'Ascension', spanish: 'Isla de la Ascensión'};
 		case 'AD':
-			return {english: 'Andorra', dutch: 'Andorra', german: 'Andorra', hebrew: 'אנדורה', russian: 'Андорра', chinese: '安道尔', french: 'Andorre'};
+			return {english: 'Andorra', dutch: 'Andorra', german: 'Andorra', hebrew: 'אנדורה', russian: 'Андорра', chinese: '安道尔', french: 'Andorre', spanish: 'Andorra'};
 		case 'AE':
-			return {english: 'United Arab Emirates', dutch: 'United Arab Emirates', german: 'Vereinigte Arabische Emirate', hebrew: 'איחוד האמירויות הערביות', russian: 'Объединенные Арабские Эмираты', chinese: '阿拉伯联合酋长国', french: 'Émirats arabes unis'};
+			return {english: 'United Arab Emirates', dutch: 'United Arab Emirates', german: 'Vereinigte Arabische Emirate', hebrew: 'איחוד האמירויות הערביות', russian: 'Объединенные Арабские Эмираты', chinese: '阿拉伯联合酋长国', french: 'Émirats arabes unis', spanish: 'Emiratos Árabes Unidos'};
 		case 'AF':
-			return {english: 'Afghanistan', dutch: 'Afghanistan', german: 'Afghanistan', hebrew: 'אפגניסטן', russian: 'Афганистан', chinese: '阿富汗', french: 'Afghanistan'};
+			return {english: 'Afghanistan', dutch: 'Afghanistan', german: 'Afghanistan', hebrew: 'אפגניסטן', russian: 'Афганистан', chinese: '阿富汗', french: 'Afghanistan', spanish: 'Afganistán'};
 		case 'AG':
-			return {english: 'Antigua & Barbuda', dutch: 'Antigua & Barbuda', german: 'Antigua und Barbuda', hebrew: 'אנטיגואה וברבודה', russian: 'Антигуа и Барбуда', chinese: '安提瓜和巴布达', french: 'Antigua-et-Barbuda'};
+			return {english: 'Antigua & Barbuda', dutch: 'Antigua & Barbuda', german: 'Antigua und Barbuda', hebrew: 'אנטיגואה וברבודה', russian: 'Антигуа и Барбуда', chinese: '安提瓜和巴布达', french: 'Antigua-et-Barbuda', spanish: 'Antigua y Barbuda'};
 		case 'AI':
-			return {english: 'Anguilla', dutch: 'Anguilla', german: 'Anguilla', hebrew: 'אנגילה', russian: 'Ангилья', chinese: '安圭拉', french: 'Anguilla'};
+			return {english: 'Anguilla', dutch: 'Anguilla', german: 'Anguilla', hebrew: 'אנגילה', russian: 'Ангилья', chinese: '安圭拉', french: 'Anguilla', spanish: 'Anguila'};
 		case 'AL':
-			return {english: 'Albania', dutch: 'Albanië', german: 'Albanien', hebrew: 'אלבניה', russian: 'Албания', chinese: '阿尔巴尼亚', french: 'Albanie'};
+			return {english: 'Albania', dutch: 'Albanië', german: 'Albanien', hebrew: 'אלבניה', russian: 'Албания', chinese: '阿尔巴尼亚', french: 'Albanie', spanish: 'Albania'};
 		case 'AM':
-			return {english: 'Armenia', dutch: 'Armenië', german: 'Armenien', hebrew: 'ארמניה', russian: 'Армения', chinese: '亚美尼亚', french: 'Arménie'};
+			return {english: 'Armenia', dutch: 'Armenië', german: 'Armenien', hebrew: 'ארמניה', russian: 'Армения', chinese: '亚美尼亚', french: 'Arménie', spanish: 'Armenia'};
 		case 'AO':
-			return {english: 'Angola', dutch: 'Angola', german: 'Angola', hebrew: 'אנגולה', russian: 'Ангола', chinese: '安哥拉', french: 'Angola'};
+			return {english: 'Angola', dutch: 'Angola', german: 'Angola', hebrew: 'אנגולה', russian: 'Ангола', chinese: '安哥拉', french: 'Angola', spanish: 'Angola'};
 		case 'AQ':
-			return {english: 'Antarctica', dutch: 'Antarctica', german: 'Antarktis', hebrew: 'אנטארקטיקה', russian: 'Антарктика', chinese: '南极洲', french: 'Antarctique'};
+			return {english: 'Antarctica', dutch: 'Antarctica', german: 'Antarktis', hebrew: 'אנטארקטיקה', russian: 'Антарктика', chinese: '南极洲', french: 'Antarctique', spanish: 'Antártida'};
 		case 'AR':
-			return {english: 'Argentina', dutch: 'Argentinië', german: 'Argentinien', hebrew: 'ארגנטינה', russian: 'Аргентина', chinese: '阿根廷', french: 'Argentine'};
+			return {english: 'Argentina', dutch: 'Argentinië', german: 'Argentinien', hebrew: 'ארגנטינה', russian: 'Аргентина', chinese: '阿根廷', french: 'Argentine', spanish: 'Argentina'};
 		case 'AS':
-			return {english: 'American Samoa', dutch: 'American Samoa', german: 'Amerikanisch-Samoa', hebrew: 'סמואה האמריקנית', russian: 'Американское Самоа', chinese: '美属萨摩亚', french: 'Samoa américaines'};
+			return {english: 'American Samoa', dutch: 'American Samoa', german: 'Amerikanisch-Samoa', hebrew: 'סמואה האמריקנית', russian: 'Американское Самоа', chinese: '美属萨摩亚', french: 'Samoa américaines', spanish: 'Samoa Americana'};
 		case 'AT':
-			return {english: 'Austria', dutch: 'Oostenrijk', german: 'Österreich', hebrew: 'אוסטריה', russian: 'Австрия', chinese: '奥地利', french: 'Autriche'};
+			return {english: 'Austria', dutch: 'Oostenrijk', german: 'Österreich', hebrew: 'אוסטריה', russian: 'Австрия', chinese: '奥地利', french: 'Autriche', spanish: 'Austria'};
 		case 'AU':
-			return {english: 'Australia', dutch: 'Australië', german: 'Australien', hebrew: 'אוסטרליה', russian: 'Австралия', chinese: '澳大利亚', french: 'Australie'};
+			return {english: 'Australia', dutch: 'Australië', german: 'Australien', hebrew: 'אוסטרליה', russian: 'Австралия', chinese: '澳大利亚', french: 'Australie', spanish: 'Australia'};
 		case 'AW':
-			return {english: 'Aruba', dutch: 'Aruba', german: 'Aruba', hebrew: 'ארובה', russian: 'Аруба', chinese: '阿鲁巴', french: 'Aruba'};
+			return {english: 'Aruba', dutch: 'Aruba', german: 'Aruba', hebrew: 'ארובה', russian: 'Аруба', chinese: '阿鲁巴', french: 'Aruba', spanish: 'Aruba'};
 		case 'AX':
-			return {english: 'Åland Islands', dutch: 'Åland Islands', german: 'Ålandinseln', hebrew: 'איי אולנד', russian: 'Аландские острова', chinese: '奥兰群岛', french: 'Îles Åland'};
+			return {english: 'Åland Islands', dutch: 'Åland Islands', german: 'Ålandinseln', hebrew: 'איי אולנד', russian: 'Аландские острова', chinese: '奥兰群岛', french: 'Îles Åland', spanish: 'Islas Aland'};
 		case 'AZ':
-			return {english: 'Azerbaijan', dutch: 'Azerbeidzjan', german: 'Aserbaidschan', hebrew: 'אזרבייג׳ן', russian: 'Азербайджан', chinese: '阿塞拜疆', french: 'Azerbaïdjan'};
+			return {english: 'Azerbaijan', dutch: 'Azerbeidzjan', german: 'Aserbaidschan', hebrew: 'אזרבייג׳ן', russian: 'Азербайджан', chinese: '阿塞拜疆', french: 'Azerbaïdjan', spanish: 'Azerbaiyán'};
 		case 'BA':
-			return {english: 'Bosnia & Herzegovina', dutch: 'Bosnia & Herzegovina', german: 'Bosnien und Herzegowina', hebrew: 'בוסניה והרצגובינה', russian: 'Босния и Герцеговина', chinese: '波斯尼亚和黑塞哥维那', french: 'Bosnie-Herzégovine'};
+			return {english: 'Bosnia & Herzegovina', dutch: 'Bosnia & Herzegovina', german: 'Bosnien und Herzegowina', hebrew: 'בוסניה והרצגובינה', russian: 'Босния и Герцеговина', chinese: '波斯尼亚和黑塞哥维那', french: 'Bosnie-Herzégovine', spanish: 'Bosnia y Herzegovina'};
 		case 'BB':
-			return {english: 'Barbados', dutch: 'Barbados', german: 'Barbados', hebrew: 'ברבדוס', russian: 'Барбадос', chinese: '巴巴多斯', french: 'Barbade'};
+			return {english: 'Barbados', dutch: 'Barbados', german: 'Barbados', hebrew: 'ברבדוס', russian: 'Барбадос', chinese: '巴巴多斯', french: 'Barbade', spanish: 'Barbados'};
 		case 'BD':
-			return {english: 'Bangladesh', dutch: 'Bangladesh', german: 'Bangladesch', hebrew: 'בנגלדש', russian: 'Бангладеш', chinese: '孟加拉国', french: 'Bangladesh'};
+			return {english: 'Bangladesh', dutch: 'Bangladesh', german: 'Bangladesch', hebrew: 'בנגלדש', russian: 'Бангладеш', chinese: '孟加拉国', french: 'Bangladesh', spanish: 'Bangladés'};
 		case 'BE':
-			return {english: 'Belgium', dutch: 'België', german: 'Belgien', hebrew: 'בלגיה', russian: 'Бельгия', chinese: '比利时', french: 'Belgique'};
+			return {english: 'Belgium', dutch: 'België', german: 'Belgien', hebrew: 'בלגיה', russian: 'Бельгия', chinese: '比利时', french: 'Belgique', spanish: 'Bélgica'};
 		case 'BF':
-			return {english: 'Burkina Faso', dutch: 'Burkina Faso', german: 'Burkina Faso', hebrew: 'בורקינה פאסו', russian: 'Буркина-Фасо', chinese: '布基纳法索', french: 'Burkina Faso'};
+			return {english: 'Burkina Faso', dutch: 'Burkina Faso', german: 'Burkina Faso', hebrew: 'בורקינה פאסו', russian: 'Буркина-Фасо', chinese: '布基纳法索', french: 'Burkina Faso', spanish: 'Burkina Faso'};
 		case 'BG':
-			return {english: 'Bulgaria', dutch: 'Bulgarije', german: 'Bulgarien', hebrew: 'בולגריה', russian: 'Болгария', chinese: '保加利亚', french: 'Bulgarie'};
+			return {english: 'Bulgaria', dutch: 'Bulgarije', german: 'Bulgarien', hebrew: 'בולגריה', russian: 'Болгария', chinese: '保加利亚', french: 'Bulgarie', spanish: 'Bulgaria'};
 		case 'BH':
-			return {english: 'Bahrain', dutch: 'Bahrein', german: 'Bahrain', hebrew: 'בחריין', russian: 'Бахрейн', chinese: '巴林', french: 'Bahreïn'};
+			return {english: 'Bahrain', dutch: 'Bahrein', german: 'Bahrain', hebrew: 'בחריין', russian: 'Бахрейн', chinese: '巴林', french: 'Bahreïn', spanish: 'Baréin'};
 		case 'BI':
-			return {english: 'Burundi', dutch: 'Burundi', german: 'Burundi', hebrew: 'בורונדי', russian: 'Бурунди', chinese: '布隆迪', french: 'Burundi'};
+			return {english: 'Burundi', dutch: 'Burundi', german: 'Burundi', hebrew: 'בורונדי', russian: 'Бурунди', chinese: '布隆迪', french: 'Burundi', spanish: 'Burundi'};
 		case 'BJ':
-			return {english: 'Benin', dutch: 'Benin', german: 'Benin', hebrew: 'בנין', russian: 'Бенин', chinese: '贝宁', french: 'Bénin'};
+			return {english: 'Benin', dutch: 'Benin', german: 'Benin', hebrew: 'בנין', russian: 'Бенин', chinese: '贝宁', french: 'Bénin', spanish: 'Benín'};
 		case 'BL':
-			return {english: 'St. Barthélemy', dutch: 'St. Barthélemy', german: 'St. Barthélemy', hebrew: 'סנט ברתולומיאו', russian: 'Сент-Бартелеми', chinese: '圣巴泰勒米', french: 'Saint-Barthélemy'};
+			return {english: 'St. Barthélemy', dutch: 'St. Barthélemy', german: 'St. Barthélemy', hebrew: 'סנט ברתולומיאו', russian: 'Сент-Бартелеми', chinese: '圣巴泰勒米', french: 'Saint-Barthélemy', spanish: 'San Bartolomé'};
 		case 'BM':
-			return {english: 'Bermuda', dutch: 'Bermuda', german: 'Bermuda', hebrew: 'ברמודה', russian: 'Бермуды', chinese: '百慕大', french: 'Bermudes'};
+			return {english: 'Bermuda', dutch: 'Bermuda', german: 'Bermuda', hebrew: 'ברמודה', russian: 'Бермуды', chinese: '百慕大', french: 'Bermudes', spanish: 'Bermudas'};
 		case 'BN':
-			return {english: 'Brunei', dutch: 'Brunei', german: 'Brunei Darussalam', hebrew: 'ברוניי', russian: 'Бруней', chinese: '文莱', french: 'Brunei'};
+			return {english: 'Brunei', dutch: 'Brunei', german: 'Brunei Darussalam', hebrew: 'ברוניי', russian: 'Бруней', chinese: '文莱', french: 'Brunei', spanish: 'Brunéi'};
 		case 'BO':
-			return {english: 'Bolivia', dutch: 'Bolivia', german: 'Bolivien', hebrew: 'בוליביה', russian: 'Боливия', chinese: '玻利维亚', french: 'Bolivie'};
+			return {english: 'Bolivia', dutch: 'Bolivia', german: 'Bolivien', hebrew: 'בוליביה', russian: 'Боливия', chinese: '玻利维亚', french: 'Bolivie', spanish: 'Bolivia'};
 		case 'BQ':
-			return {english: 'Caribbean Netherlands', dutch: 'Caribbean Netherlands', german: 'Bonaire, Sint Eustatius und Saba', hebrew: 'האיים הקריביים ההולנדיים', russian: 'Карибские Нидерланды', chinese: '荷兰加勒比区', french: 'Pays-Bas caribéens'};
+			return {english: 'Caribbean Netherlands', dutch: 'Caribbean Netherlands', german: 'Bonaire, Sint Eustatius und Saba', hebrew: 'האיים הקריביים ההולנדיים', russian: 'Карибские Нидерланды', chinese: '荷兰加勒比区', french: 'Pays-Bas caribéens', spanish: 'Caribe neerlandés'};
 		case 'BR':
-			return {english: 'Brazil', dutch: 'Brazilië', german: 'Brasilien', hebrew: 'ברזיל', russian: 'Бразилия', chinese: '巴西', french: 'Brésil'};
+			return {english: 'Brazil', dutch: 'Brazilië', german: 'Brasilien', hebrew: 'ברזיל', russian: 'Бразилия', chinese: '巴西', french: 'Brésil', spanish: 'Brasil'};
 		case 'BS':
-			return {english: 'Bahamas', dutch: 'Bahama\'s', german: 'Bahamas', hebrew: 'איי בהאמה', russian: 'Багамы', chinese: '巴哈马', french: 'Bahamas'};
+			return {english: 'Bahamas', dutch: 'Bahama\'s', german: 'Bahamas', hebrew: 'איי בהאמה', russian: 'Багамы', chinese: '巴哈马', french: 'Bahamas', spanish: 'Bahamas'};
 		case 'BT':
-			return {english: 'Bhutan', dutch: 'Bhutan', german: 'Bhutan', hebrew: 'בהוטן', russian: 'Бутан', chinese: '不丹', french: 'Bhoutan'};
+			return {english: 'Bhutan', dutch: 'Bhutan', german: 'Bhutan', hebrew: 'בהוטן', russian: 'Бутан', chinese: '不丹', french: 'Bhoutan', spanish: 'Bután'};
 		case 'BV':
-			return {english: 'Bouvet Island', dutch: 'Bouvet', german: 'Bouvetinsel', hebrew: 'איי בובה', russian: 'Остров Буве', chinese: '布韦岛', french: 'Île Bouvet'};
+			return {english: 'Bouvet Island', dutch: 'Bouvet', german: 'Bouvetinsel', hebrew: 'איי בובה', russian: 'Остров Буве', chinese: '布韦岛', french: 'Île Bouvet', spanish: 'Isla Bouvet'};
 		case 'BW':
-			return {english: 'Botswana', dutch: 'Botswana', german: 'Botsuana', hebrew: 'בוצוואנה', russian: 'Ботсвана', chinese: '博茨瓦纳', french: 'Botswana'};
+			return {english: 'Botswana', dutch: 'Botswana', german: 'Botsuana', hebrew: 'בוצוואנה', russian: 'Ботсвана', chinese: '博茨瓦纳', french: 'Botswana', spanish: 'Botsuana'};
 		case 'BY':
-			return {english: 'Belarus', dutch: 'Wit-Rusland', german: 'Belarus', hebrew: 'בלארוס', russian: 'Беларусь', chinese: '白俄罗斯', french: 'Biélorussie'};
+			return {english: 'Belarus', dutch: 'Wit-Rusland', german: 'Belarus', hebrew: 'בלארוס', russian: 'Беларусь', chinese: '白俄罗斯', french: 'Biélorussie', spanish: 'Bielorrusia'};
 		case 'BZ':
-			return {english: 'Belize', dutch: 'Belize', german: 'Belize', hebrew: 'בליז', russian: 'Белиз', chinese: '伯利兹', french: 'Belize'};
+			return {english: 'Belize', dutch: 'Belize', german: 'Belize', hebrew: 'בליז', russian: 'Белиз', chinese: '伯利兹', french: 'Belize', spanish: 'Belice'};
 		case 'CA':
-			return {english: 'Canada', dutch: 'Canada', german: 'Kanada', hebrew: 'קנדה', russian: 'Канада', chinese: '加拿大', french: 'Canada'};
+			return {english: 'Canada', dutch: 'Canada', german: 'Kanada', hebrew: 'קנדה', russian: 'Канада', chinese: '加拿大', french: 'Canada', spanish: 'Canadá'};
 		case 'CC':
-			return {english: 'Cocos (Keeling) Islands', dutch: 'Cocoseilanden', german: 'Kokosinseln', hebrew: 'איי קוקוס (קילינג)', russian: 'Кокосовые (Килинг) острова', chinese: '科科斯（基林）群岛', french: 'Îles Cocos (Keeling)'};
+			return {english: 'Cocos (Keeling) Islands', dutch: 'Cocoseilanden', german: 'Kokosinseln', hebrew: 'איי קוקוס (קילינג)', russian: 'Кокосовые (Килинг) острова', chinese: '科科斯（基林）群岛', french: 'Îles Cocos (Keeling)', spanish: 'Islas Cocos'};
 		case 'CD':
-			return {english: 'Congo - Kinshasa', dutch: 'Congo - Kinshasa', german: 'Kongo-Kinshasa', hebrew: 'קונגו - קינשאסה', russian: 'Конго - Киншаса', chinese: '刚果（金）', french: 'Congo - Kinshasa'};
+			return {english: 'Congo - Kinshasa', dutch: 'Congo - Kinshasa', german: 'Kongo-Kinshasa', hebrew: 'קונגו - קינשאסה', russian: 'Конго - Киншаса', chinese: '刚果（金）', french: 'Congo - Kinshasa', spanish: 'República Democrática del Congo'};
 		case 'CF':
-			return {english: 'Central African Republic', dutch: 'Central African Republic', german: 'Zentralafrikanische Republik', hebrew: 'הרפובליקה של מרכז אפריקה', russian: 'Центральноафриканская Республика', chinese: '中非共和国', french: 'République centrafricaine'};
+			return {english: 'Central African Republic', dutch: 'Central African Republic', german: 'Zentralafrikanische Republik', hebrew: 'הרפובליקה של מרכז אפריקה', russian: 'Центральноафриканская Республика', chinese: '中非共和国', french: 'République centrafricaine', spanish: 'República Centroafricana'};
 		case 'CG':
-			return {english: 'Congo - Brazzaville', dutch: 'Congo - Brazzaville', german: 'Kongo-Brazzaville', hebrew: 'קונגו - ברזאויל', russian: 'Конго - Браззавиль', chinese: '刚果（布）', french: 'Congo - Brazzaville'};
+			return {english: 'Congo - Brazzaville', dutch: 'Congo - Brazzaville', german: 'Kongo-Brazzaville', hebrew: 'קונגו - ברזאויל', russian: 'Конго - Браззавиль', chinese: '刚果（布）', french: 'Congo - Brazzaville', spanish: 'Congo'};
 		case 'CH':
-			return {english: 'Switzerland', dutch: 'Zwitserland', german: 'Schweiz', hebrew: 'שווייץ', russian: 'Швейцария', chinese: '瑞士', french: 'Suisse'};
+			return {english: 'Switzerland', dutch: 'Zwitserland', german: 'Schweiz', hebrew: 'שווייץ', russian: 'Швейцария', chinese: '瑞士', french: 'Suisse', spanish: 'Suiza'};
 		case 'CI':
-			return {english: 'Côte d’Ivoire', dutch: 'Ivoorkust', german: 'Elfenbeinküste', hebrew: 'חוף השנהב', russian: 'Кот-д\'Ивуар', chinese: '科特迪瓦', french: 'Côte d\'Ivoire'};
+			return {english: 'Côte d’Ivoire', dutch: 'Ivoorkust', german: 'Elfenbeinküste', hebrew: 'חוף השנהב', russian: 'Кот-д\'Ивуар', chinese: '科特迪瓦', french: 'Côte d\'Ivoire', spanish: 'Côte d’Ivoire'};
 		case 'CK':
-			return {english: 'Cook Islands', dutch: 'Cookeilanden', german: 'Cookinseln', hebrew: 'איי קוק', russian: 'Острова Кука', chinese: '库克群岛', french: 'Îles Cook'};
+			return {english: 'Cook Islands', dutch: 'Cookeilanden', german: 'Cookinseln', hebrew: 'איי קוק', russian: 'Острова Кука', chinese: '库克群岛', french: 'Îles Cook', spanish: 'Islas Cook'};
 		case 'CV':
-			return {english: 'Cape Verde', dutch: 'Kaapverdië', german: 'Cabo Verde', hebrew: 'כף ורדה', russian: 'Кабо-Верде', chinese: '佛得角', french: 'Cap-Vert'};
+			return {english: 'Cape Verde', dutch: 'Kaapverdië', german: 'Cabo Verde', hebrew: 'כף ורדה', russian: 'Кабо-Верде', chinese: '佛得角', french: 'Cap-Vert', spanish: 'Cabo Verde'};
 		case 'CW':
-			return {english: 'Curaçao', dutch: 'Curaçao', german: 'Curaçao', hebrew: 'קוראסאו', russian: 'Кюрасао', chinese: '库拉索', french: 'Curaçao'};
+			return {english: 'Curaçao', dutch: 'Curaçao', german: 'Curaçao', hebrew: 'קוראסאו', russian: 'Кюрасао', chinese: '库拉索', french: 'Curaçao', spanish: 'Curazao'};
 		case 'CX':
-			return {english: 'Christmas Island', dutch: 'Christmas Island', german: 'Weihnachtsinsel', hebrew: 'האי כריסטמס', russian: 'Остров Рождества', chinese: '圣诞岛', french: 'Île Christmas'};
+			return {english: 'Christmas Island', dutch: 'Christmas Island', german: 'Weihnachtsinsel', hebrew: 'האי כריסטמס', russian: 'Остров Рождества', chinese: '圣诞岛', french: 'Île Christmas', spanish: 'Isla de Navidad'};
 		case 'CY':
-			return {english: 'Cyprus', dutch: 'Cyprus', german: 'Zypern', hebrew: 'קפריסין', russian: 'Кипр', chinese: '塞浦路斯', french: 'Chypre'};
+			return {english: 'Cyprus', dutch: 'Cyprus', german: 'Zypern', hebrew: 'קפריסין', russian: 'Кипр', chinese: '塞浦路斯', french: 'Chypre', spanish: 'Chipre'};
 		case 'CZ':
-			return {english: 'Czechia', dutch: 'Tsjechië', german: 'Tschechien', hebrew: 'צ’כיה', russian: 'Чехия', chinese: '捷克', french: 'Tchéquie'};
+			return {english: 'Czechia', dutch: 'Tsjechië', german: 'Tschechien', hebrew: 'צ’כיה', russian: 'Чехия', chinese: '捷克', french: 'Tchéquie', spanish: 'Chequia'};
 		case 'DE':
-			return {english: 'Germany', dutch: 'Duitsland', german: 'Deutschland', hebrew: 'גרמניה', russian: 'Германия', chinese: '德国', french: 'Allemagne'};
+			return {english: 'Germany', dutch: 'Duitsland', german: 'Deutschland', hebrew: 'גרמניה', russian: 'Германия', chinese: '德国', french: 'Allemagne', spanish: 'Alemania'};
 		case 'DG':
-			return {english: 'Diego Garcia', dutch: 'Diego Garcia', german: 'Diego Garcia', hebrew: 'דייגו גרסיה', russian: 'Диего-Гарсия', chinese: '迭戈加西亚', french: 'Diego Garcia'};
+			return {english: 'Diego Garcia', dutch: 'Diego Garcia', german: 'Diego Garcia', hebrew: 'דייגו גרסיה', russian: 'Диего-Гарсия', chinese: '迭戈加西亚', french: 'Diego Garcia', spanish: 'Diego García'};
 		case 'CL':
-			return {english: 'Chile', dutch: 'Chili', german: 'Chile', hebrew: 'צ’ילה', russian: 'Чили', chinese: '智利', french: 'Chili'};
+			return {english: 'Chile', dutch: 'Chili', german: 'Chile', hebrew: 'צ’ילה', russian: 'Чили', chinese: '智利', french: 'Chili', spanish: 'Chile'};
 		case 'CM':
-			return {english: 'Cameroon', dutch: 'Kameroen', german: 'Kamerun', hebrew: 'קמרון', russian: 'Камерун', chinese: '喀麦隆', french: 'Cameroun'};
+			return {english: 'Cameroon', dutch: 'Kameroen', german: 'Kamerun', hebrew: 'קמרון', russian: 'Камерун', chinese: '喀麦隆', french: 'Cameroun', spanish: 'Camerún'};
 		case 'CN':
-			return {english: 'China', dutch: 'China', german: 'China', hebrew: 'סין', russian: 'Китай', chinese: '中国', french: 'Chine'};
+			return {english: 'China', dutch: 'China', german: 'China', hebrew: 'סין', russian: 'Китай', chinese: '中国', french: 'Chine', spanish: 'China'};
 		case 'CO':
-			return {english: 'Colombia', dutch: 'Colombia', german: 'Kolumbien', hebrew: 'קולומביה', russian: 'Колумбия', chinese: '哥伦比亚', french: 'Colombie'};
+			return {english: 'Colombia', dutch: 'Colombia', german: 'Kolumbien', hebrew: 'קולומביה', russian: 'Колумбия', chinese: '哥伦比亚', french: 'Colombie', spanish: 'Colombia'};
 		case 'CP':
-			return {english: 'Clipperton Island', dutch: 'Clipperton Island', german: 'Clipperton-Insel', hebrew: 'האי קליפרטון', russian: 'Остров Клиппертон', chinese: '克利珀顿岛', french: 'Île Clipperton'};
+			return {english: 'Clipperton Island', dutch: 'Clipperton Island', german: 'Clipperton-Insel', hebrew: 'האי קליפרטון', russian: 'Остров Клиппертон', chinese: '克利珀顿岛', french: 'Île Clipperton', spanish: 'Isla Clipperton'};
 		case 'CR':
-			return {english: 'Costa Rica', dutch: 'Costa Rica', german: 'Costa Rica', hebrew: 'קוסטה ריקה', russian: 'Коста-Рика', chinese: '哥斯达黎加', french: 'Costa Rica'};
+			return {english: 'Costa Rica', dutch: 'Costa Rica', german: 'Costa Rica', hebrew: 'קוסטה ריקה', russian: 'Коста-Рика', chinese: '哥斯达黎加', french: 'Costa Rica', spanish: 'Costa Rica'};
 		case 'CU':
-			return {english: 'Cuba', dutch: 'Cuba', german: 'Kuba', hebrew: 'קובה', russian: 'Куба', chinese: '古巴', french: 'Cuba'};
+			return {english: 'Cuba', dutch: 'Cuba', german: 'Kuba', hebrew: 'קובה', russian: 'Куба', chinese: '古巴', french: 'Cuba', spanish: 'Cuba'};
 		case 'DJ':
-			return {english: 'Djibouti', dutch: 'Djibouti', german: 'Dschibuti', hebrew: 'ג׳יבוטי', russian: 'Джибути', chinese: '吉布提', french: 'Djibouti'};
+			return {english: 'Djibouti', dutch: 'Djibouti', german: 'Dschibuti', hebrew: 'ג׳יבוטי', russian: 'Джибути', chinese: '吉布提', french: 'Djibouti', spanish: 'Yibuti'};
 		case 'DK':
-			return {english: 'Denmark', dutch: 'Denemarken', german: 'Dänemark', hebrew: 'דנמרק', russian: 'Дания', chinese: '丹麦', french: 'Danemark'};
+			return {english: 'Denmark', dutch: 'Denemarken', german: 'Dänemark', hebrew: 'דנמרק', russian: 'Дания', chinese: '丹麦', french: 'Danemark', spanish: 'Dinamarca'};
 		case 'DM':
-			return {english: 'Dominica', dutch: 'Dominica', german: 'Dominica', hebrew: 'דומיניקה', russian: 'Доминика', chinese: '多米尼克', french: 'Dominique'};
+			return {english: 'Dominica', dutch: 'Dominica', german: 'Dominica', hebrew: 'דומיניקה', russian: 'Доминика', chinese: '多米尼克', french: 'Dominique', spanish: 'Dominica'};
 		case 'DO':
-			return {english: 'Dominican Republic', dutch: 'Dominican Republic', german: 'Dominikanische Republik', hebrew: 'הרפובליקה הדומיניקנית', russian: 'Доминиканская Республика', chinese: '多米尼加共和国', french: 'République dominicaine'};
+			return {english: 'Dominican Republic', dutch: 'Dominican Republic', german: 'Dominikanische Republik', hebrew: 'הרפובליקה הדומיניקנית', russian: 'Доминиканская Республика', chinese: '多米尼加共和国', french: 'République dominicaine', spanish: 'República Dominicana'};
 		case 'DZ':
-			return {english: 'Algeria', dutch: 'Algerije', german: 'Algerien', hebrew: 'אלג׳יריה', russian: 'Алжир', chinese: '阿尔及利亚', french: 'Algérie'};
+			return {english: 'Algeria', dutch: 'Algerije', german: 'Algerien', hebrew: 'אלג׳יריה', russian: 'Алжир', chinese: '阿尔及利亚', french: 'Algérie', spanish: 'Argelia'};
 		case 'EA':
-			return {english: 'Ceuta & Melilla', dutch: 'Ceuta & Melilla', german: 'Ceuta und Melilla', hebrew: 'סאוטה ומלייה', russian: 'Сеута и Мелилья', chinese: '休达与梅利利亚', french: 'Ceuta et Melilla'};
+			return {english: 'Ceuta & Melilla', dutch: 'Ceuta & Melilla', german: 'Ceuta und Melilla', hebrew: 'סאוטה ומלייה', russian: 'Сеута и Мелилья', chinese: '休达与梅利利亚', french: 'Ceuta et Melilla', spanish: 'Ceuta y Melilla'};
 		case 'EC':
-			return {english: 'Ecuador', dutch: 'Ecuador', german: 'Ecuador', hebrew: 'אקוודור', russian: 'Эквадор', chinese: '厄瓜多尔', french: 'Équateur'};
+			return {english: 'Ecuador', dutch: 'Ecuador', german: 'Ecuador', hebrew: 'אקוודור', russian: 'Эквадор', chinese: '厄瓜多尔', french: 'Équateur', spanish: 'Ecuador'};
 		case 'EE':
-			return {english: 'Estonia', dutch: 'Estland', german: 'Estland', hebrew: 'אסטוניה', russian: 'Эстония', chinese: '爱沙尼亚', french: 'Estonie'};
+			return {english: 'Estonia', dutch: 'Estland', german: 'Estland', hebrew: 'אסטוניה', russian: 'Эстония', chinese: '爱沙尼亚', french: 'Estonie', spanish: 'Estonia'};
 		case 'EG':
-			return {english: 'Egypt', dutch: 'Egypte', german: 'Ägypten', hebrew: 'מצרים', russian: 'Египет', chinese: '埃及', french: 'Égypte'};
+			return {english: 'Egypt', dutch: 'Egypte', german: 'Ägypten', hebrew: 'מצרים', russian: 'Египет', chinese: '埃及', french: 'Égypte', spanish: 'Egipto'};
 		case 'EH':
-			return {english: 'Western Sahara', dutch: 'Western Sahara', german: 'Westsahara', hebrew: 'סהרה המערבית', russian: 'Западная Сахара', chinese: '西撒哈拉', french: 'Sahara occidental'};
+			return {english: 'Western Sahara', dutch: 'Western Sahara', german: 'Westsahara', hebrew: 'סהרה המערבית', russian: 'Западная Сахара', chinese: '西撒哈拉', french: 'Sahara occidental', spanish: 'Sáhara Occidental'};
 		case 'ER':
-			return {english: 'Eritrea', dutch: 'Eritrea', german: 'Eritrea', hebrew: 'אריתריאה', russian: 'Эритрея', chinese: '厄立特里亚', french: 'Érythrée'};
+			return {english: 'Eritrea', dutch: 'Eritrea', german: 'Eritrea', hebrew: 'אריתריאה', russian: 'Эритрея', chinese: '厄立特里亚', french: 'Érythrée', spanish: 'Eritrea'};
 		case 'ES':
-			return {english: 'Spain', dutch: 'Spanje', german: 'Spanien', hebrew: 'ספרד', russian: 'Испания', chinese: '西班牙', french: 'Espagne'};
+			return {english: 'Spain', dutch: 'Spanje', german: 'Spanien', hebrew: 'ספרד', russian: 'Испания', chinese: '西班牙', french: 'Espagne', spanish: 'España'};
 		case 'ET':
-			return {english: 'Ethiopia', dutch: 'Ethiopië', german: 'Äthiopien', hebrew: 'אתיופיה', russian: 'Эфиопия', chinese: '埃塞俄比亚', french: 'Éthiopie'};
+			return {english: 'Ethiopia', dutch: 'Ethiopië', german: 'Äthiopien', hebrew: 'אתיופיה', russian: 'Эфиопия', chinese: '埃塞俄比亚', french: 'Éthiopie', spanish: 'Etiopía'};
 		case 'EU':
-			return {english: 'European Union', dutch: 'European Union', german: 'Europäische Union', hebrew: 'האיחוד האירופי', russian: 'Европейский союз', chinese: '欧洲联盟', french: 'Union européenne'};
+			return {english: 'European Union', dutch: 'European Union', german: 'Europäische Union', hebrew: 'האיחוד האירופי', russian: 'Европейский союз', chinese: '欧洲联盟', french: 'Union européenne', spanish: 'Unión Europea'};
 		case 'EZ':
-			return {english: 'Eurozone', dutch: 'Eurozone', german: 'EZ', hebrew: 'EZ', russian: 'Еврозона', chinese: '欧元区', french: 'Zone euro'};
+			return {english: 'Eurozone', dutch: 'Eurozone', german: 'EZ', hebrew: 'EZ', russian: 'Еврозона', chinese: '欧元区', french: 'Zone euro', spanish: 'zona del euro'};
 		case 'FI':
-			return {english: 'Finland', dutch: 'Finland', german: 'Finnland', hebrew: 'פינלנד', russian: 'Финляндия', chinese: '芬兰', french: 'Finlande'};
+			return {english: 'Finland', dutch: 'Finland', german: 'Finnland', hebrew: 'פינלנד', russian: 'Финляндия', chinese: '芬兰', french: 'Finlande', spanish: 'Finlandia'};
 		case 'FJ':
-			return {english: 'Fiji', dutch: 'Fiji', german: 'Fidschi', hebrew: 'פיג׳י', russian: 'Фиджи', chinese: '斐济', french: 'Fidji'};
+			return {english: 'Fiji', dutch: 'Fiji', german: 'Fidschi', hebrew: 'פיג׳י', russian: 'Фиджи', chinese: '斐济', french: 'Fidji', spanish: 'Fiyi'};
 		case 'FK':
-			return {english: 'Falkland Islands', dutch: 'Falkland Islands', german: 'Falklandinseln', hebrew: 'איי פוקלנד', russian: 'Фолклендские острова', chinese: '福克兰群岛', french: 'Îles Malouines'};
+			return {english: 'Falkland Islands', dutch: 'Falkland Islands', german: 'Falklandinseln', hebrew: 'איי פוקלנד', russian: 'Фолклендские острова', chinese: '福克兰群岛', french: 'Îles Malouines', spanish: 'Islas Malvinas'};
 		case 'FM':
-			return {english: 'Micronesia', dutch: 'Micronesië', german: 'Mikronesien', hebrew: 'מיקרונזיה', russian: 'Микронезия', chinese: '密克罗尼西亚', french: 'Micronésie'};
+			return {english: 'Micronesia', dutch: 'Micronesië', german: 'Mikronesien', hebrew: 'מיקרונזיה', russian: 'Микронезия', chinese: '密克罗尼西亚', french: 'Micronésie', spanish: 'Micronesia'};
 		case 'FO':
-			return {english: 'Faroe Islands', dutch: 'Faeröer', german: 'Färöer', hebrew: 'איי פארו', russian: 'Фарерские острова', chinese: '法罗群岛', french: 'Îles Féroé'};
+			return {english: 'Faroe Islands', dutch: 'Faeröer', german: 'Färöer', hebrew: 'איי פארו', russian: 'Фарерские острова', chinese: '法罗群岛', french: 'Îles Féroé', spanish: 'Islas Feroe'};
 		case 'FR':
-			return {english: 'France', dutch: 'Frankrijk', german: 'Frankreich', hebrew: 'צרפת', russian: 'Франция', chinese: '法国', french: 'France'};
+			return {english: 'France', dutch: 'Frankrijk', german: 'Frankreich', hebrew: 'צרפת', russian: 'Франция', chinese: '法国', french: 'France', spanish: 'Francia'};
 		case 'GA':
-			return {english: 'Gabon', dutch: 'Gabon', german: 'Gabun', hebrew: 'גבון', russian: 'Габон', chinese: '加蓬', french: 'Gabon'};
+			return {english: 'Gabon', dutch: 'Gabon', german: 'Gabun', hebrew: 'גבון', russian: 'Габон', chinese: '加蓬', french: 'Gabon', spanish: 'Gabón'};
 		case 'GB':
-			return {english: 'United Kingdom', dutch: 'Verenigd Koninkrijk', german: 'Vereinigtes Königreich', hebrew: 'הממלכה המאוחדת', russian: 'Великобритания', chinese: '英国', french: 'Royaume-Uni'};
+			return {english: 'United Kingdom', dutch: 'Verenigd Koninkrijk', german: 'Vereinigtes Königreich', hebrew: 'הממלכה המאוחדת', russian: 'Великобритания', chinese: '英国', french: 'Royaume-Uni', spanish: 'Reino Unido'};
 		case 'GD':
-			return {english: 'Grenada', dutch: 'Grenada', german: 'Grenada', hebrew: 'גרנדה', russian: 'Гренада', chinese: '格林纳达', french: 'Grenade'};
+			return {english: 'Grenada', dutch: 'Grenada', german: 'Grenada', hebrew: 'גרנדה', russian: 'Гренада', chinese: '格林纳达', french: 'Grenade', spanish: 'Granada'};
 		case 'GE':
-			return {english: 'Georgia', dutch: 'Georgië', german: 'Georgien', hebrew: 'גאורגיה', russian: 'Грузия', chinese: '格鲁吉亚', french: 'Géorgie'};
+			return {english: 'Georgia', dutch: 'Georgië', german: 'Georgien', hebrew: 'גאורגיה', russian: 'Грузия', chinese: '格鲁吉亚', french: 'Géorgie', spanish: 'Georgia'};
 		case 'GF':
-			return {english: 'French Guiana', dutch: 'Frans-Guyana', german: 'Französisch-Guayana', hebrew: 'גיאנה הצרפתית', russian: 'Французская Гвиана', chinese: '法属圭亚那', french: 'Guyane française'};
+			return {english: 'French Guiana', dutch: 'Frans-Guyana', german: 'Französisch-Guayana', hebrew: 'גיאנה הצרפתית', russian: 'Французская Гвиана', chinese: '法属圭亚那', french: 'Guyane française', spanish: 'Guayana Francesa'};
 		case 'GG':
-			return {english: 'Guernsey', dutch: 'Guernsey', german: 'Guernsey', hebrew: 'גרנסי', russian: 'Гернси', chinese: '根西岛', french: 'Guernesey'};
+			return {english: 'Guernsey', dutch: 'Guernsey', german: 'Guernsey', hebrew: 'גרנסי', russian: 'Гернси', chinese: '根西岛', french: 'Guernesey', spanish: 'Guernesey'};
 		case 'GH':
-			return {english: 'Ghana', dutch: 'Ghana', german: 'Ghana', hebrew: 'גאנה', russian: 'Гана', chinese: '加纳', french: 'Ghana'};
+			return {english: 'Ghana', dutch: 'Ghana', german: 'Ghana', hebrew: 'גאנה', russian: 'Гана', chinese: '加纳', french: 'Ghana', spanish: 'Ghana'};
 		case 'GI':
-			return {english: 'Gibraltar', dutch: 'Gibraltar', german: 'Gibraltar', hebrew: 'גיברלטר', russian: 'Гибралтар', chinese: '直布罗陀', french: 'Gibraltar'};
+			return {english: 'Gibraltar', dutch: 'Gibraltar', german: 'Gibraltar', hebrew: 'גיברלטר', russian: 'Гибралтар', chinese: '直布罗陀', french: 'Gibraltar', spanish: 'Gibraltar'};
 		case 'GL':
-			return {english: 'Greenland', dutch: 'Groenland', german: 'Grönland', hebrew: 'גרינלנד', russian: 'Гренландия', chinese: '格陵兰', french: 'Groenland'};
+			return {english: 'Greenland', dutch: 'Groenland', german: 'Grönland', hebrew: 'גרינלנד', russian: 'Гренландия', chinese: '格陵兰', french: 'Groenland', spanish: 'Groenlandia'};
 		case 'GM':
-			return {english: 'Gambia', dutch: 'Gambia', german: 'Gambia', hebrew: 'גמביה', russian: 'Гамбия', chinese: '冈比亚', french: 'Gambie'};
+			return {english: 'Gambia', dutch: 'Gambia', german: 'Gambia', hebrew: 'גמביה', russian: 'Гамбия', chinese: '冈比亚', french: 'Gambie', spanish: 'Gambia'};
 		case 'GN':
-			return {english: 'Guinea', dutch: 'Guinee', german: 'Guinea', hebrew: 'גינאה', russian: 'Гвинея', chinese: '几内亚', french: 'Guinée'};
+			return {english: 'Guinea', dutch: 'Guinee', german: 'Guinea', hebrew: 'גינאה', russian: 'Гвинея', chinese: '几内亚', french: 'Guinée', spanish: 'Guinea'};
 		case 'GP':
-			return {english: 'Guadeloupe', dutch: 'Guadeloupe', german: 'Guadeloupe', hebrew: 'גוואדלופ', russian: 'Гваделупа', chinese: '瓜德罗普', french: 'Guadeloupe'};
+			return {english: 'Guadeloupe', dutch: 'Guadeloupe', german: 'Guadeloupe', hebrew: 'גוואדלופ', russian: 'Гваделупа', chinese: '瓜德罗普', french: 'Guadeloupe', spanish: 'Guadalupe'};
 		case 'GQ':
-			return {english: 'Equatorial Guinea', dutch: 'Equatoriaal-Guinea', german: 'Äquatorialguinea', hebrew: 'גינאה המשוונית', russian: 'Экваториальная Гвинея', chinese: '赤道几内亚', french: 'Guinée équatoriale'};
+			return {english: 'Equatorial Guinea', dutch: 'Equatoriaal-Guinea', german: 'Äquatorialguinea', hebrew: 'גינאה המשוונית', russian: 'Экваториальная Гвинея', chinese: '赤道几内亚', french: 'Guinée équatoriale', spanish: 'Guinea Ecuatorial'};
 		case 'GR':
-			return {english: 'Greece', dutch: 'Griekenland', german: 'Griechenland', hebrew: 'יוון', russian: 'Греция', chinese: '希腊', french: 'Grèce'};
+			return {english: 'Greece', dutch: 'Griekenland', german: 'Griechenland', hebrew: 'יוון', russian: 'Греция', chinese: '希腊', french: 'Grèce', spanish: 'Grecia'};
 		case 'GS':
-			return {english: 'South Georgia & South Sandwich Islands', dutch: 'Zuid-Georgië en de Zuidelijke Sandwicheilanden', german: 'Südgeorgien und die Südlichen Sandwichinseln', hebrew: 'ג׳ורג׳יה הדרומית ואיי סנדוויץ׳ הדרומיים', russian: 'Южная Георгия и Южные Сандвичевы острова', chinese: '南乔治亚和南桑威奇群岛', french: 'Géorgie du Sud et les îles Sandwich du Sud'};
+			return {english: 'South Georgia & South Sandwich Islands', dutch: 'Zuid-Georgië en de Zuidelijke Sandwicheilanden', german: 'Südgeorgien und die Südlichen Sandwichinseln', hebrew: 'ג׳ורג׳יה הדרומית ואיי סנדוויץ׳ הדרומיים', russian: 'Южная Георгия и Южные Сандвичевы острова', chinese: '南乔治亚和南桑威奇群岛', french: 'Géorgie du Sud et les îles Sandwich du Sud', spanish: 'Islas Georgia del Sur y Sandwich del Sur'};
 		case 'GT':
-			return {english: 'Guatemala', dutch: 'Guatemala', german: 'Guatemala', hebrew: 'גואטמלה', russian: 'Гватемала', chinese: '危地马拉', french: 'Guatemala'};
+			return {english: 'Guatemala', dutch: 'Guatemala', german: 'Guatemala', hebrew: 'גואטמלה', russian: 'Гватемала', chinese: '危地马拉', french: 'Guatemala', spanish: 'Guatemala'};
 		case 'GU':
-			return {english: 'Guam', dutch: 'Guam', german: 'Guam', hebrew: 'גואם', russian: 'Гуам', chinese: '关岛', french: 'Guam'};
+			return {english: 'Guam', dutch: 'Guam', german: 'Guam', hebrew: 'גואם', russian: 'Гуам', chinese: '关岛', french: 'Guam', spanish: 'Guam'};
 		case 'GW':
-			return {english: 'Guinea-Bissau', dutch: 'Guinee-Bissau', german: 'Guinea-Bissau', hebrew: 'גינאה ביסאו', russian: 'Гвинея-Бисау', chinese: '几内亚比绍', french: 'Guinée-Bissau'};
+			return {english: 'Guinea-Bissau', dutch: 'Guinee-Bissau', german: 'Guinea-Bissau', hebrew: 'גינאה ביסאו', russian: 'Гвинея-Бисау', chinese: '几内亚比绍', french: 'Guinée-Bissau', spanish: 'Guinea-Bisáu'};
 		case 'GY':
-			return {english: 'Guyana', dutch: 'Guyana', german: 'Guyana', hebrew: 'גיאנה', russian: 'Гайана', chinese: '圭亚那', french: 'Guyane'};
+			return {english: 'Guyana', dutch: 'Guyana', german: 'Guyana', hebrew: 'גיאנה', russian: 'Гайана', chinese: '圭亚那', french: 'Guyane', spanish: 'Guyana'};
 		case 'HK':
-			return {english: 'Hong Kong SAR China', dutch: 'Hong Kong', german: 'Sonderverwaltungszone Hongkong', hebrew: 'הונג קונג (מחוז מנהלי מיוחד של סין)', russian: 'Гонконг (САР)', chinese: '香港特别行政区', french: 'Hong Kong'};
+			return {english: 'Hong Kong SAR China', dutch: 'Hong Kong', german: 'Sonderverwaltungszone Hongkong', hebrew: 'הונג קונג (מחוז מנהלי מיוחד של סין)', russian: 'Гонконг (САР)', chinese: '香港特别行政区', french: 'Hong Kong', spanish: 'RAE de Hong Kong (China)'};
 		case 'HM':
-			return {english: 'Heard & McDonald Islands', dutch: 'Heard & McDonald Islands', german: 'Heard und McDonaldinseln', hebrew: 'איי הרד ומקדונלד', russian: 'Острова Херд и Макдональд', chinese: '赫德与麦克唐纳群岛', french: 'Îles Heard et MacDonald'};
+			return {english: 'Heard & McDonald Islands', dutch: 'Heard & McDonald Islands', german: 'Heard und McDonaldinseln', hebrew: 'איי הרד ומקדונלד', russian: 'Острова Херд и Макдональд', chinese: '赫德与麦克唐纳群岛', french: 'Îles Heard et MacDonald', spanish: 'Islas Heard y McDonald'};
 		case 'HN':
-			return {english: 'Honduras', dutch: 'Honduras', german: 'Honduras', hebrew: 'הונדורס', russian: 'Гондурас', chinese: '洪都拉斯', french: 'Honduras'};
+			return {english: 'Honduras', dutch: 'Honduras', german: 'Honduras', hebrew: 'הונדורס', russian: 'Гондурас', chinese: '洪都拉斯', french: 'Honduras', spanish: 'Honduras'};
 		case 'HR':
-			return {english: 'Croatia', dutch: 'Kroatië', german: 'Kroatien', hebrew: 'קרואטיה', russian: 'Хорватия', chinese: '克罗地亚', french: 'Croatie'};
+			return {english: 'Croatia', dutch: 'Kroatië', german: 'Kroatien', hebrew: 'קרואטיה', russian: 'Хорватия', chinese: '克罗地亚', french: 'Croatie', spanish: 'Croacia'};
 		case 'HT':
-			return {english: 'Haiti', dutch: 'Haïti', german: 'Haiti', hebrew: 'האיטי', russian: 'Гаити', chinese: '海地', french: 'Haïti'};
+			return {english: 'Haiti', dutch: 'Haïti', german: 'Haiti', hebrew: 'האיטי', russian: 'Гаити', chinese: '海地', french: 'Haïti', spanish: 'Haití'};
 		case 'HU':
-			return {english: 'Hungary', dutch: 'Hongarije', german: 'Ungarn', hebrew: 'הונגריה', russian: 'Венгрия', chinese: '匈牙利', french: 'Hongrie'};
+			return {english: 'Hungary', dutch: 'Hongarije', german: 'Ungarn', hebrew: 'הונגריה', russian: 'Венгрия', chinese: '匈牙利', french: 'Hongrie', spanish: 'Hungría'};
 		case 'IC':
-			return {english: 'Canary Islands', dutch: 'Canary Islands', german: 'Kanarische Inseln', hebrew: 'האיים הקנריים', russian: 'Канарские острова', chinese: '加那利群岛', french: 'Îles Canaries'};
+			return {english: 'Canary Islands', dutch: 'Canary Islands', german: 'Kanarische Inseln', hebrew: 'האיים הקנריים', russian: 'Канарские острова', chinese: '加那利群岛', french: 'Îles Canaries', spanish: 'Canarias'};
 		case 'ID':
-			return {english: 'Indonesia', dutch: 'Indonesië', german: 'Indonesien', hebrew: 'אינדונזיה', russian: 'Индонезия', chinese: '印度尼西亚', french: 'Indonésie'};
+			return {english: 'Indonesia', dutch: 'Indonesië', german: 'Indonesien', hebrew: 'אינדונזיה', russian: 'Индонезия', chinese: '印度尼西亚', french: 'Indonésie', spanish: 'Indonesia'};
 		case 'IE':
-			return {english: 'Ireland', dutch: 'Ierland', german: 'Irland', hebrew: 'אירלנד', russian: 'Ирландия', chinese: '爱尔兰', french: 'Irlande'};
+			return {english: 'Ireland', dutch: 'Ierland', german: 'Irland', hebrew: 'אירלנד', russian: 'Ирландия', chinese: '爱尔兰', french: 'Irlande', spanish: 'Irlanda'};
 		case 'IL':
-			return {english: 'Israel', dutch: 'Israël', german: 'Israel', hebrew: 'ישראל', russian: 'Израиль', chinese: '以色列', french: 'Israël'};
+			return {english: 'Israel', dutch: 'Israël', german: 'Israel', hebrew: 'ישראל', russian: 'Израиль', chinese: '以色列', french: 'Israël', spanish: 'Israel'};
 		case 'IM':
-			return {english: 'Isle of Man', dutch: 'Man', german: 'Isle of Man', hebrew: 'האי מאן', russian: 'Остров Мэн', chinese: '马恩岛', french: 'Île de Man'};
+			return {english: 'Isle of Man', dutch: 'Man', german: 'Isle of Man', hebrew: 'האי מאן', russian: 'Остров Мэн', chinese: '马恩岛', french: 'Île de Man', spanish: 'Isla de Man'};
 		case 'IN':
-			return {english: 'India', dutch: 'India', german: 'Indien', hebrew: 'הודו', russian: 'Индия', chinese: '印度', french: 'Inde'};
+			return {english: 'India', dutch: 'India', german: 'Indien', hebrew: 'הודו', russian: 'Индия', chinese: '印度', french: 'Inde', spanish: 'India'};
 		case 'IO':
-			return {english: 'British Indian Ocean Territory', dutch: 'British Indian Ocean Territory', german: 'Britisches Territorium im Indischen Ozean', hebrew: 'הטריטוריה הבריטית באוקיינוס ההודי', russian: 'Британская территория Индийского океана', chinese: '英属印度洋领地', french: 'Territoire britannique de l\'océan Indien'};
+			return {english: 'British Indian Ocean Territory', dutch: 'British Indian Ocean Territory', german: 'Britisches Territorium im Indischen Ozean', hebrew: 'הטריטוריה הבריטית באוקיינוס ההודי', russian: 'Британская территория Индийского океана', chinese: '英属印度洋领地', french: 'Territoire britannique de l\'océan Indien', spanish: 'Territorio Británico del Océano Índico'};
 		case 'IQ':
-			return {english: 'Iraq', dutch: 'Irak', german: 'Irak', hebrew: 'עיראק', russian: 'Ирак', chinese: '伊拉克', french: 'Irak'};
+			return {english: 'Iraq', dutch: 'Irak', german: 'Irak', hebrew: 'עיראק', russian: 'Ирак', chinese: '伊拉克', french: 'Irak', spanish: 'Irak'};
 		case 'IR':
-			return {english: 'Iran', dutch: 'Iran', german: 'Iran', hebrew: 'איראן', russian: 'Иран', chinese: '伊朗', french: 'Iran'};
+			return {english: 'Iran', dutch: 'Iran', german: 'Iran', hebrew: 'איראן', russian: 'Иран', chinese: '伊朗', french: 'Iran', spanish: 'Irán'};
 		case 'IS':
-			return {english: 'Iceland', dutch: 'IJsland', german: 'Island', hebrew: 'איסלנד', russian: 'Исландия', chinese: '冰岛', french: 'Islande'};
+			return {english: 'Iceland', dutch: 'IJsland', german: 'Island', hebrew: 'איסלנד', russian: 'Исландия', chinese: '冰岛', french: 'Islande', spanish: 'Islandia'};
 		case 'IT':
-			return {english: 'Italy', dutch: 'Italië', german: 'Italien', hebrew: 'איטליה', russian: 'Италия', chinese: '意大利', french: 'Italie'};
+			return {english: 'Italy', dutch: 'Italië', german: 'Italien', hebrew: 'איטליה', russian: 'Италия', chinese: '意大利', french: 'Italie', spanish: 'Italia'};
 		case 'JE':
-			return {english: 'Jersey', dutch: 'Jersey', german: 'Jersey', hebrew: 'ג׳רסי', russian: 'Джерси', chinese: '泽西', french: 'Jersey'};
+			return {english: 'Jersey', dutch: 'Jersey', german: 'Jersey', hebrew: 'ג׳רסי', russian: 'Джерси', chinese: '泽西', french: 'Jersey', spanish: 'Jersey'};
 		case 'JM':
-			return {english: 'Jamaica', dutch: 'Jamaica', german: 'Jamaika', hebrew: 'ג׳מייקה', russian: 'Ямайка', chinese: '牙买加', french: 'Jamaïque'};
+			return {english: 'Jamaica', dutch: 'Jamaica', german: 'Jamaika', hebrew: 'ג׳מייקה', russian: 'Ямайка', chinese: '牙买加', french: 'Jamaïque', spanish: 'Jamaica'};
 		case 'JO':
-			return {english: 'Jordan', dutch: 'Jordanië', german: 'Jordanien', hebrew: 'ירדן', russian: 'Иордания', chinese: '约旦', french: 'Jordanie'};
+			return {english: 'Jordan', dutch: 'Jordanië', german: 'Jordanien', hebrew: 'ירדן', russian: 'Иордания', chinese: '约旦', french: 'Jordanie', spanish: 'Jordania'};
 		case 'JP':
-			return {english: 'Japan', dutch: 'Japan', german: 'Japan', hebrew: 'יפן', russian: 'Япония', chinese: '日本', french: 'Japon'};
+			return {english: 'Japan', dutch: 'Japan', german: 'Japan', hebrew: 'יפן', russian: 'Япония', chinese: '日本', french: 'Japon', spanish: 'Japón'};
 		case 'KE':
-			return {english: 'Kenya', dutch: 'Kenia', german: 'Kenia', hebrew: 'קניה', russian: 'Кения', chinese: '肯尼亚', french: 'Kenya'};
+			return {english: 'Kenya', dutch: 'Kenia', german: 'Kenia', hebrew: 'קניה', russian: 'Кения', chinese: '肯尼亚', french: 'Kenya', spanish: 'Kenia'};
 		case 'KG':
-			return {english: 'Kyrgyzstan', dutch: 'Kirgizië', german: 'Kirgisistan', hebrew: 'קירגיזסטן', russian: 'Киргизия', chinese: '吉尔吉斯斯坦', french: 'Kirghizistan'};
+			return {english: 'Kyrgyzstan', dutch: 'Kirgizië', german: 'Kirgisistan', hebrew: 'קירגיזסטן', russian: 'Киргизия', chinese: '吉尔吉斯斯坦', french: 'Kirghizistan', spanish: 'Kirguistán'};
 		case 'KH':
-			return {english: 'Cambodia', dutch: 'Cambodja', german: 'Kambodscha', hebrew: 'קמבודיה', russian: 'Камбоджа', chinese: '柬埔寨', french: 'Cambodge'};
+			return {english: 'Cambodia', dutch: 'Cambodja', german: 'Kambodscha', hebrew: 'קמבודיה', russian: 'Камбоджа', chinese: '柬埔寨', french: 'Cambodge', spanish: 'Camboya'};
 		case 'KI':
-			return {english: 'Kiribati', dutch: 'Kiribati', german: 'Kiribati', hebrew: 'קיריבאטי', russian: 'Кирибати', chinese: '基里巴斯', french: 'Kiribati'};
+			return {english: 'Kiribati', dutch: 'Kiribati', german: 'Kiribati', hebrew: 'קיריבאטי', russian: 'Кирибати', chinese: '基里巴斯', french: 'Kiribati', spanish: 'Kiribati'};
 		case 'KM':
-			return {english: 'Comoros', dutch: 'Comoren', german: 'Komoren', hebrew: 'קומורו', russian: 'Коморы', chinese: '科摩罗', french: 'Comores'};
+			return {english: 'Comoros', dutch: 'Comoren', german: 'Komoren', hebrew: 'קומורו', russian: 'Коморы', chinese: '科摩罗', french: 'Comores', spanish: 'Comoras'};
 		case 'KN':
-			return {english: 'St. Kitts & Nevis', dutch: 'St. Kitts & Nevis', german: 'St. Kitts und Nevis', hebrew: 'סנט קיטס ונוויס', russian: 'Сент-Китс и Невис', chinese: '圣基茨和尼维斯', french: 'Saint-Christophe-et-Niévès'};
+			return {english: 'St. Kitts & Nevis', dutch: 'St. Kitts & Nevis', german: 'St. Kitts und Nevis', hebrew: 'סנט קיטס ונוויס', russian: 'Сент-Китс и Невис', chinese: '圣基茨和尼维斯', french: 'Saint-Christophe-et-Niévès', spanish: 'San Cristóbal y Nieves'};
 		case 'KP':
-			return {english: 'North Korea', dutch: 'Noord-Korea', german: 'Nordkorea', hebrew: 'קוריאה הצפונית', russian: 'Северная Корея', chinese: '朝鲜', french: 'Corée du Nord'};
+			return {english: 'North Korea', dutch: 'Noord-Korea', german: 'Nordkorea', hebrew: 'קוריאה הצפונית', russian: 'Северная Корея', chinese: '朝鲜', french: 'Corée du Nord', spanish: 'Corea del Norte'};
 		case 'KR':
-			return {english: 'South Korea', dutch: 'Zuid-Korea', german: 'Südkorea', hebrew: 'קוריאה הדרומית', russian: 'Южная Корея', chinese: '韩国', french: 'Corée du Sud'};
+			return {english: 'South Korea', dutch: 'Zuid-Korea', german: 'Südkorea', hebrew: 'קוריאה הדרומית', russian: 'Южная Корея', chinese: '韩国', french: 'Corée du Sud', spanish: 'Corea del Sur'};
 		case 'KW':
-			return {english: 'Kuwait', dutch: 'Koeweit', german: 'Kuwait', hebrew: 'כווית', russian: 'Кувейт', chinese: '科威特', french: 'Koweït'};
+			return {english: 'Kuwait', dutch: 'Koeweit', german: 'Kuwait', hebrew: 'כווית', russian: 'Кувейт', chinese: '科威特', french: 'Koweït', spanish: 'Kuwait'};
 		case 'KY':
-			return {english: 'Cayman Islands', dutch: 'Cayman Islands', german: 'Kaimaninseln', hebrew: 'איי קיימן', russian: 'Каймановы острова', chinese: '开曼群岛', french: 'Îles Caïmans'};
+			return {english: 'Cayman Islands', dutch: 'Cayman Islands', german: 'Kaimaninseln', hebrew: 'איי קיימן', russian: 'Каймановы острова', chinese: '开曼群岛', french: 'Îles Caïmans', spanish: 'Islas Caimán'};
 		case 'KZ':
-			return {english: 'Kazakhstan', dutch: 'Kazachstan', german: 'Kasachstan', hebrew: 'קזחסטן', russian: 'Казахстан', chinese: '哈萨克斯坦', french: 'Kazakhstan'};
+			return {english: 'Kazakhstan', dutch: 'Kazachstan', german: 'Kasachstan', hebrew: 'קזחסטן', russian: 'Казахстан', chinese: '哈萨克斯坦', french: 'Kazakhstan', spanish: 'Kazajistán'};
 		case 'LA':
-			return {english: 'Laos', dutch: 'Laos', german: 'Laos', hebrew: 'לאוס', russian: 'Лаос', chinese: '老挝', french: 'Laos'};
+			return {english: 'Laos', dutch: 'Laos', german: 'Laos', hebrew: 'לאוס', russian: 'Лаос', chinese: '老挝', french: 'Laos', spanish: 'Laos'};
 		case 'LB':
-			return {english: 'Lebanon', dutch: 'Libanon', german: 'Libanon', hebrew: 'לבנון', russian: 'Ливан', chinese: '黎巴嫩', french: 'Liban'};
+			return {english: 'Lebanon', dutch: 'Libanon', german: 'Libanon', hebrew: 'לבנון', russian: 'Ливан', chinese: '黎巴嫩', french: 'Liban', spanish: 'Líbano'};
 		case 'LC':
-			return {english: 'St. Lucia', dutch: 'Saint Lucia', german: 'St. Lucia', hebrew: 'סנט לוסיה', russian: 'Сент-Люсия', chinese: '圣卢西亚', french: 'Sainte-Lucie'};
+			return {english: 'St. Lucia', dutch: 'Saint Lucia', german: 'St. Lucia', hebrew: 'סנט לוסיה', russian: 'Сент-Люсия', chinese: '圣卢西亚', french: 'Sainte-Lucie', spanish: 'Santa Lucía'};
 		case 'LI':
-			return {english: 'Liechtenstein', dutch: 'Liechtenstein', german: 'Liechtenstein', hebrew: 'ליכטנשטיין', russian: 'Лихтенштейн', chinese: '列支敦士登', french: 'Liechtenstein'};
+			return {english: 'Liechtenstein', dutch: 'Liechtenstein', german: 'Liechtenstein', hebrew: 'ליכטנשטיין', russian: 'Лихтенштейн', chinese: '列支敦士登', french: 'Liechtenstein', spanish: 'Liechtenstein'};
 		case 'LK':
-			return {english: 'Sri Lanka', dutch: 'Sri Lanka', german: 'Sri Lanka', hebrew: 'סרי לנקה', russian: 'Шри-Ланка', chinese: '斯里兰卡', french: 'Sri Lanka'};
+			return {english: 'Sri Lanka', dutch: 'Sri Lanka', german: 'Sri Lanka', hebrew: 'סרי לנקה', russian: 'Шри-Ланка', chinese: '斯里兰卡', french: 'Sri Lanka', spanish: 'Sri Lanka'};
 		case 'LR':
-			return {english: 'Liberia', dutch: 'Liberia', german: 'Liberia', hebrew: 'ליבריה', russian: 'Либерия', chinese: '利比里亚', french: 'Libéria'};
+			return {english: 'Liberia', dutch: 'Liberia', german: 'Liberia', hebrew: 'ליבריה', russian: 'Либерия', chinese: '利比里亚', french: 'Libéria', spanish: 'Liberia'};
 		case 'LS':
-			return {english: 'Lesotho', dutch: 'Lesotho', german: 'Lesotho', hebrew: 'לסוטו', russian: 'Лесото', chinese: '莱索托', french: 'Lesotho'};
+			return {english: 'Lesotho', dutch: 'Lesotho', german: 'Lesotho', hebrew: 'לסוטו', russian: 'Лесото', chinese: '莱索托', french: 'Lesotho', spanish: 'Lesoto'};
 		case 'LT':
-			return {english: 'Lithuania', dutch: 'Lithuania', german: 'Litauen', hebrew: 'ליטא', russian: 'Литва', chinese: '立陶宛', french: 'Lituanie'};
+			return {english: 'Lithuania', dutch: 'Lithuania', german: 'Litauen', hebrew: 'ליטא', russian: 'Литва', chinese: '立陶宛', french: 'Lituanie', spanish: 'Lituania'};
 		case 'LU':
-			return {english: 'Luxembourg', dutch: 'Luxemburg', german: 'Luxemburg', hebrew: 'לוקסמבורג', russian: 'Люксембург', chinese: '卢森堡', french: 'Luxembourg'};
+			return {english: 'Luxembourg', dutch: 'Luxemburg', german: 'Luxemburg', hebrew: 'לוקסמבורג', russian: 'Люксембург', chinese: '卢森堡', french: 'Luxembourg', spanish: 'Luxemburgo'};
 		case 'LV':
-			return {english: 'Latvia', dutch: 'Letland', german: 'Lettland', hebrew: 'לטביה', russian: 'Латвия', chinese: '拉脱维亚', french: 'Lettonie'};
+			return {english: 'Latvia', dutch: 'Letland', german: 'Lettland', hebrew: 'לטביה', russian: 'Латвия', chinese: '拉脱维亚', french: 'Lettonie', spanish: 'Letonia'};
 		case 'LY':
-			return {english: 'Libya', dutch: 'Libië', german: 'Libyen', hebrew: 'לוב', russian: 'Ливия', chinese: '利比亚', french: 'Libye'};
+			return {english: 'Libya', dutch: 'Libië', german: 'Libyen', hebrew: 'לוב', russian: 'Ливия', chinese: '利比亚', french: 'Libye', spanish: 'Libia'};
 		case 'MA':
-			return {english: 'Morocco', dutch: 'Marokko', german: 'Marokko', hebrew: 'מרוקו', russian: 'Марокко', chinese: '摩洛哥', french: 'Maroc'};
+			return {english: 'Morocco', dutch: 'Marokko', german: 'Marokko', hebrew: 'מרוקו', russian: 'Марокко', chinese: '摩洛哥', french: 'Maroc', spanish: 'Marruecos'};
 		case 'MC':
-			return {english: 'Monaco', dutch: 'Monaco', german: 'Monaco', hebrew: 'מונקו', russian: 'Монако', chinese: '摩纳哥', french: 'Monaco'};
+			return {english: 'Monaco', dutch: 'Monaco', german: 'Monaco', hebrew: 'מונקו', russian: 'Монако', chinese: '摩纳哥', french: 'Monaco', spanish: 'Mónaco'};
 		case 'MD':
-			return {english: 'Moldova', dutch: 'Moldavië', german: 'Republik Moldau', hebrew: 'מולדובה', russian: 'Молдова', chinese: '摩尔多瓦', french: 'Moldavie'};
+			return {english: 'Moldova', dutch: 'Moldavië', german: 'Republik Moldau', hebrew: 'מולדובה', russian: 'Молдова', chinese: '摩尔多瓦', french: 'Moldavie', spanish: 'Moldavia'};
 		case 'ME':
-			return {english: 'Montenegro', dutch: 'Montenegro', german: 'Montenegro', hebrew: 'מונטנגרו', russian: 'Черногория', chinese: '黑山', french: 'Monténégro'};
+			return {english: 'Montenegro', dutch: 'Montenegro', german: 'Montenegro', hebrew: 'מונטנגרו', russian: 'Черногория', chinese: '黑山', french: 'Monténégro', spanish: 'Montenegro'};
 		case 'MF':
-			return {english: 'St. Martin', dutch: 'St. Martin', german: 'St. Martin', hebrew: 'סן מרטן', russian: 'Сен-Мартен', chinese: '圣马丁', french: 'Saint-Martin'};
+			return {english: 'St. Martin', dutch: 'St. Martin', german: 'St. Martin', hebrew: 'סן מרטן', russian: 'Сен-Мартен', chinese: '圣马丁', french: 'Saint-Martin', spanish: 'San Martín'};
 		case 'MG':
-			return {english: 'Madagascar', dutch: 'Madagaskar', german: 'Madagaskar', hebrew: 'מדגסקר', russian: 'Мадагаскар', chinese: '马达加斯加', french: 'Madagascar'};
+			return {english: 'Madagascar', dutch: 'Madagaskar', german: 'Madagaskar', hebrew: 'מדגסקר', russian: 'Мадагаскар', chinese: '马达加斯加', french: 'Madagascar', spanish: 'Madagascar'};
 		case 'MH':
-			return {english: 'Marshall Islands', dutch: 'Marshall Islands', german: 'Marshallinseln', hebrew: 'איי מרשל', russian: 'Маршалловы Острова', chinese: '马绍尔群岛', french: 'Îles Marshall'};
+			return {english: 'Marshall Islands', dutch: 'Marshall Islands', german: 'Marshallinseln', hebrew: 'איי מרשל', russian: 'Маршалловы Острова', chinese: '马绍尔群岛', french: 'Îles Marshall', spanish: 'Islas Marshall'};
 		case 'MK':
-			return {english: 'Macedonia', dutch: 'Macedonia', german: 'Mazedonien', hebrew: 'מקדוניה', russian: 'Македония', chinese: '马其顿', french: 'Macédoine'};
+			return {english: 'Macedonia', dutch: 'Macedonia', german: 'Mazedonien', hebrew: 'מקדוניה', russian: 'Македония', chinese: '马其顿', french: 'Macédoine', spanish: 'Macedonia del Norte'};
 		case 'ML':
-			return {english: 'Mali', dutch: 'Mali', german: 'Mali', hebrew: 'מאלי', russian: 'Мали', chinese: '马里', french: 'Mali'};
+			return {english: 'Mali', dutch: 'Mali', german: 'Mali', hebrew: 'מאלי', russian: 'Мали', chinese: '马里', french: 'Mali', spanish: 'Mali'};
 		case 'MM':
-			return {english: 'Myanmar (Burma)', dutch: 'Myanmar', german: 'Myanmar', hebrew: 'מיאנמר (בורמה)', russian: 'Мьянма (Бирма)', chinese: '缅甸', french: 'Myanmar (Birmanie)'};
+			return {english: 'Myanmar (Burma)', dutch: 'Myanmar', german: 'Myanmar', hebrew: 'מיאנמר (בורמה)', russian: 'Мьянма (Бирма)', chinese: '缅甸', french: 'Myanmar (Birmanie)', spanish: 'Myanmar (Birmania)'};
 		case 'MN':
-			return {english: 'Mongolia', dutch: 'Mongolië', german: 'Mongolei', hebrew: 'מונגוליה', russian: 'Монголия', chinese: '蒙古', french: 'Mongolie'};
+			return {english: 'Mongolia', dutch: 'Mongolië', german: 'Mongolei', hebrew: 'מונגוליה', russian: 'Монголия', chinese: '蒙古', french: 'Mongolie', spanish: 'Mongolia'};
 		case 'MO':
-			return {english: 'Macau SAR China', dutch: 'Macau', german: 'Sonderverwaltungsregion Macau', hebrew: 'מקאו (מחוז מנהלי מיוחד של סין)', russian: 'Макао (особый административный район Китая)', chinese: '澳门特别行政区', french: 'Macao RAS Chine'};
+			return {english: 'Macau SAR China', dutch: 'Macau', german: 'Sonderverwaltungsregion Macau', hebrew: 'מקאו (מחוז מנהלי מיוחד של סין)', russian: 'Макао (особый административный район Китая)', chinese: '澳门特别行政区', french: 'Macao RAS Chine', spanish: 'RAE de Macao (China)'};
 		case 'MP':
-			return {english: 'Northern Mariana Islands', dutch: 'Northern Mariana Islands', german: 'Nördliche Marianen', hebrew: 'איי מריאנה הצפוניים', russian: 'Северные Марианские острова', chinese: '北马里亚纳群岛', french: 'Îles Mariannes du Nord'};
+			return {english: 'Northern Mariana Islands', dutch: 'Northern Mariana Islands', german: 'Nördliche Marianen', hebrew: 'איי מריאנה הצפוניים', russian: 'Северные Марианские острова', chinese: '北马里亚纳群岛', french: 'Îles Mariannes du Nord', spanish: 'Islas Marianas del Norte'};
 		case 'MQ':
-			return {english: 'Martinique', dutch: 'Martinique', german: 'Martinique', hebrew: 'מרטיניק', russian: 'Мартиника', chinese: '马提尼克', french: 'Martinique'};
+			return {english: 'Martinique', dutch: 'Martinique', german: 'Martinique', hebrew: 'מרטיניק', russian: 'Мартиника', chinese: '马提尼克', french: 'Martinique', spanish: 'Martinica'};
 		case 'MR':
-			return {english: 'Mauritania', dutch: 'Mauritanië', german: 'Mauretanien', hebrew: 'מאוריטניה', russian: 'Мавритания', chinese: '毛里塔尼亚', french: 'Mauritanie'};
+			return {english: 'Mauritania', dutch: 'Mauritanië', german: 'Mauretanien', hebrew: 'מאוריטניה', russian: 'Мавритания', chinese: '毛里塔尼亚', french: 'Mauritanie', spanish: 'Mauritania'};
 		case 'MS':
-			return {english: 'Montserrat', dutch: 'Montserrat', german: 'Montserrat', hebrew: 'מונסראט', russian: 'Монтсеррат', chinese: '蒙特塞拉特', french: 'Montserrat'};
+			return {english: 'Montserrat', dutch: 'Montserrat', german: 'Montserrat', hebrew: 'מונסראט', russian: 'Монтсеррат', chinese: '蒙特塞拉特', french: 'Montserrat', spanish: 'Montserrat'};
 		case 'MT':
-			return {english: 'Malta', dutch: 'Malta', german: 'Malta', hebrew: 'מלטה', russian: 'Мальта', chinese: '马耳他', french: 'Malte'};
+			return {english: 'Malta', dutch: 'Malta', german: 'Malta', hebrew: 'מלטה', russian: 'Мальта', chinese: '马耳他', french: 'Malte', spanish: 'Malta'};
 		case 'MU':
-			return {english: 'Mauritius', dutch: 'Mauritius', german: 'Mauritius', hebrew: 'מאוריציוס', russian: 'Маврикий', chinese: '毛里求斯', french: 'Maurice'};
+			return {english: 'Mauritius', dutch: 'Mauritius', german: 'Mauritius', hebrew: 'מאוריציוס', russian: 'Маврикий', chinese: '毛里求斯', french: 'Maurice', spanish: 'Mauricio'};
 		case 'MV':
-			return {english: 'Maldives', dutch: 'Maldiven', german: 'Malediven', hebrew: 'האיים המלדיביים', russian: 'Мальдивы', chinese: '马尔代夫', french: 'Maldives'};
+			return {english: 'Maldives', dutch: 'Maldiven', german: 'Malediven', hebrew: 'האיים המלדיביים', russian: 'Мальдивы', chinese: '马尔代夫', french: 'Maldives', spanish: 'Maldivas'};
 		case 'MW':
-			return {english: 'Malawi', dutch: 'Malawi', german: 'Malawi', hebrew: 'מלאווי', russian: 'Малави', chinese: '马拉维', french: 'Malawi'};
+			return {english: 'Malawi', dutch: 'Malawi', german: 'Malawi', hebrew: 'מלאווי', russian: 'Малави', chinese: '马拉维', french: 'Malawi', spanish: 'Malaui'};
 		case 'MX':
-			return {english: 'Mexico', dutch: 'Mexico', german: 'Mexiko', hebrew: 'מקסיקו', russian: 'Мексика', chinese: '墨西哥', french: 'Mexique'};
+			return {english: 'Mexico', dutch: 'Mexico', german: 'Mexiko', hebrew: 'מקסיקו', russian: 'Мексика', chinese: '墨西哥', french: 'Mexique', spanish: 'México'};
 		case 'MY':
-			return {english: 'Malaysia', dutch: 'Maleisië', german: 'Malaysia', hebrew: 'מלזיה', russian: 'Малайзия', chinese: '马来西亚', french: 'Malaisie'};
+			return {english: 'Malaysia', dutch: 'Maleisië', german: 'Malaysia', hebrew: 'מלזיה', russian: 'Малайзия', chinese: '马来西亚', french: 'Malaisie', spanish: 'Malasia'};
 		case 'MZ':
-			return {english: 'Mozambique', dutch: 'Mozambique', german: 'Mosambik', hebrew: 'מוזמביק', russian: 'Мозамбик', chinese: '莫桑比克', french: 'Mozambique'};
+			return {english: 'Mozambique', dutch: 'Mozambique', german: 'Mosambik', hebrew: 'מוזמביק', russian: 'Мозамбик', chinese: '莫桑比克', french: 'Mozambique', spanish: 'Mozambique'};
 		case 'NA':
-			return {english: 'Namibia', dutch: 'Namibië', german: 'Namibia', hebrew: 'נמיביה', russian: 'Намибия', french: 'Namibie', chinese: '纳米比亚'};
+			return {english: 'Namibia', dutch: 'Namibië', german: 'Namibia', hebrew: 'נמיביה', russian: 'Намибия', french: 'Namibie', chinese: '纳米比亚', spanish: 'Namibia'};
 		case 'NC':
-			return {english: 'New Caledonia', dutch: 'Nieuw-Caledonië', german: 'Neukaledonien', hebrew: 'קלדוניה החדשה', russian: 'Новая Каледония', french: 'Nouvelle-Calédonie', chinese: '新喀里多尼亚'};
+			return {english: 'New Caledonia', dutch: 'Nieuw-Caledonië', german: 'Neukaledonien', hebrew: 'קלדוניה החדשה', russian: 'Новая Каледония', french: 'Nouvelle-Calédonie', chinese: '新喀里多尼亚', spanish: 'Nueva Caledonia'};
 		case 'NE':
-			return {english: 'Niger', dutch: 'Niger', german: 'Niger', hebrew: 'ניז׳ר', russian: 'Нигер', chinese: '尼日尔', french: 'Niger'};
+			return {english: 'Niger', dutch: 'Niger', german: 'Niger', hebrew: 'ניז׳ר', russian: 'Нигер', chinese: '尼日尔', french: 'Niger', spanish: 'Níger'};
 		case 'NF':
-			return {english: 'Norfolk Island', dutch: 'Norfolk', german: 'Norfolkinsel', hebrew: 'איי נורפוק', russian: 'Остров Норфолк', chinese: '诺福克岛', french: 'Île Norfolk'};
+			return {english: 'Norfolk Island', dutch: 'Norfolk', german: 'Norfolkinsel', hebrew: 'איי נורפוק', russian: 'Остров Норфолк', chinese: '诺福克岛', french: 'Île Norfolk', spanish: 'Isla Norfolk'};
 		case 'NG':
-			return {english: 'Nigeria', dutch: 'Nigeria', german: 'Nigeria', hebrew: 'ניגריה', russian: 'Нигерия', chinese: '尼日利亚', french: 'Nigeria'};
+			return {english: 'Nigeria', dutch: 'Nigeria', german: 'Nigeria', hebrew: 'ניגריה', russian: 'Нигерия', chinese: '尼日利亚', french: 'Nigeria', spanish: 'Nigeria'};
 		case 'NI':
-			return {english: 'Nicaragua', dutch: 'Nicaragua', german: 'Nicaragua', hebrew: 'ניקרגואה', russian: 'Никарагуа', chinese: '尼加拉瓜', french: 'Nicaragua'};
+			return {english: 'Nicaragua', dutch: 'Nicaragua', german: 'Nicaragua', hebrew: 'ניקרגואה', russian: 'Никарагуа', chinese: '尼加拉瓜', french: 'Nicaragua', spanish: 'Nicaragua'};
 		case 'NL':
-			return {english: 'Netherlands', dutch: 'Nederland', german: 'Niederlande', hebrew: 'הולנד', russian: 'Нидерланды', chinese: '荷兰', french: 'Pays-Bas'};
+			return {english: 'Netherlands', dutch: 'Nederland', german: 'Niederlande', hebrew: 'הולנד', russian: 'Нидерланды', chinese: '荷兰', french: 'Pays-Bas', spanish: 'Países Bajos'};
 		case 'NO':
-			return {english: 'Norway', dutch: 'Noorwegen', german: 'Norwegen', hebrew: 'נורווגיה', russian: 'Норвегия', chinese: '挪威', french: 'Norvège'};
+			return {english: 'Norway', dutch: 'Noorwegen', german: 'Norwegen', hebrew: 'נורווגיה', russian: 'Норвегия', chinese: '挪威', french: 'Norvège', spanish: 'Noruega'};
 		case 'NP':
-			return {english: 'Nepal', dutch: 'Nepal', german: 'Nepal', hebrew: 'נפאל', russian: 'Непал', chinese: '尼泊尔', french: 'Népal'};
+			return {english: 'Nepal', dutch: 'Nepal', german: 'Nepal', hebrew: 'נפאל', russian: 'Непал', chinese: '尼泊尔', french: 'Népal', spanish: 'Nepal'};
 		case 'NR':
-			return {english: 'Nauru', dutch: 'Nauru', german: 'Nauru', hebrew: 'נאורו', russian: 'Науру', chinese: '瑙鲁', french: 'Nauru'};
+			return {english: 'Nauru', dutch: 'Nauru', german: 'Nauru', hebrew: 'נאורו', russian: 'Науру', chinese: '瑙鲁', french: 'Nauru', spanish: 'Nauru'};
 		case 'NU':
-			return {english: 'Niue', dutch: 'Niue', german: 'Niue', hebrew: 'ניווה', russian: 'Ниуэ', chinese: '纽埃', french: 'Niue'};
+			return {english: 'Niue', dutch: 'Niue', german: 'Niue', hebrew: 'ניווה', russian: 'Ниуэ', chinese: '纽埃', french: 'Niue', spanish: 'Niue'};
 		case 'NZ':
-			return {english: 'New Zealand', dutch: 'Nieuw-Zeeland', german: 'Neuseeland', hebrew: 'ניו זילנד', russian: 'Новая Зеландия', chinese: '新西兰', french: 'Nouvelle-Zélande'};
+			return {english: 'New Zealand', dutch: 'Nieuw-Zeeland', german: 'Neuseeland', hebrew: 'ניו זילנד', russian: 'Новая Зеландия', chinese: '新西兰', french: 'Nouvelle-Zélande', spanish: 'Nueva Zelanda'};
 		case 'OM':
-			return {english: 'Oman', dutch: 'Oman', german: 'Oman', hebrew: 'עומאן', russian: 'Оман', chinese: '阿曼', french: 'Oman'};
+			return {english: 'Oman', dutch: 'Oman', german: 'Oman', hebrew: 'עומאן', russian: 'Оман', chinese: '阿曼', french: 'Oman', spanish: 'Omán'};
 		case 'PA':
-			return {english: 'Panama', dutch: 'Panama', german: 'Panama', hebrew: 'פנמה', russian: 'Панама', chinese: '巴拿马', french: 'Panama'};
+			return {english: 'Panama', dutch: 'Panama', german: 'Panama', hebrew: 'פנמה', russian: 'Панама', chinese: '巴拿马', french: 'Panama', spanish: 'Panamá'};
 		case 'PE':
-			return {english: 'Peru', dutch: 'Peru', german: 'Peru', hebrew: 'פרו', russian: 'Перу', chinese: '秘鲁', french: 'Pérou'};
+			return {english: 'Peru', dutch: 'Peru', german: 'Peru', hebrew: 'פרו', russian: 'Перу', chinese: '秘鲁', french: 'Pérou', spanish: 'Perú'};
 		case 'PF':
-			return {english: 'French Polynesia', dutch: 'French Polynesia', german: 'Französisch-Polynesien', hebrew: 'פולינזיה הצרפתית', russian: 'Французская Полинезия', chinese: '法属波利尼西亚', french: 'Polynésie française'};
+			return {english: 'French Polynesia', dutch: 'French Polynesia', german: 'Französisch-Polynesien', hebrew: 'פולינזיה הצרפתית', russian: 'Французская Полинезия', chinese: '法属波利尼西亚', french: 'Polynésie française', spanish: 'Polinesia Francesa'};
 		case 'PG':
-			return {english: 'Papua New Guinea', dutch: 'Papua New Guinea', german: 'Papua-Neuguinea', hebrew: 'פפואה גינאה החדשה', russian: 'Папуа — Новая Гвинея', chinese: '巴布亚新几内亚', french: 'Papouasie-Nouvelle-Guinée'};
+			return {english: 'Papua New Guinea', dutch: 'Papua New Guinea', german: 'Papua-Neuguinea', hebrew: 'פפואה גינאה החדשה', russian: 'Папуа — Новая Гвинея', chinese: '巴布亚新几内亚', french: 'Papouasie-Nouvelle-Guinée', spanish: 'Papúa Nueva Guinea'};
 		case 'PH':
-			return {english: 'Philippines', dutch: 'Filippijnen', german: 'Philippinen', hebrew: 'הפיליפינים', russian: 'Филиппины', chinese: '菲律宾', french: 'Philippines'};
+			return {english: 'Philippines', dutch: 'Filippijnen', german: 'Philippinen', hebrew: 'הפיליפינים', russian: 'Филиппины', chinese: '菲律宾', french: 'Philippines', spanish: 'Filipinas'};
 		case 'PK':
-			return {english: 'Pakistan', dutch: 'Pakistan', german: 'Pakistan', hebrew: 'פקיסטן', russian: 'Пакистан', chinese: '巴基斯坦', french: 'Pakistan'};
+			return {english: 'Pakistan', dutch: 'Pakistan', german: 'Pakistan', hebrew: 'פקיסטן', russian: 'Пакистан', chinese: '巴基斯坦', french: 'Pakistan', spanish: 'Pakistán'};
 		case 'PL':
-			return {english: 'Poland', dutch: 'Polen', german: 'Polen', hebrew: 'פולין', russian: 'Польша', chinese: '波兰', french: 'Pologne'};
+			return {english: 'Poland', dutch: 'Polen', german: 'Polen', hebrew: 'פולין', russian: 'Польша', chinese: '波兰', french: 'Pologne', spanish: 'Polonia'};
 		case 'PM':
-			return {english: 'Saint Pierre and Miquelon', dutch: 'Saint Pierre en Miquelon', german: 'Saint-Pierre und Miquelon', hebrew: 'סן פייר ומיקלון', russian: 'Сен-Пьер и Микелон', chinese: '圣皮埃尔和密克隆群岛', french: 'Saint-Pierre-et-Miquelon'};
+			return {english: 'Saint Pierre and Miquelon', dutch: 'Saint Pierre en Miquelon', german: 'Saint-Pierre und Miquelon', hebrew: 'סן פייר ומיקלון', russian: 'Сен-Пьер и Микелон', chinese: '圣皮埃尔和密克隆群岛', french: 'Saint-Pierre-et-Miquelon', spanish: 'San Pedro y Miquelón'};
 		case 'PN':
-			return {english: 'Pitcairn Islands', dutch: 'Pitcairn Islands', german: 'Pitcairninseln', hebrew: 'איי פיטקרן', russian: 'Острова Питкэрн', chinese: '皮特凯恩群岛', french: 'Îles Pitcairn'};
+			return {english: 'Pitcairn Islands', dutch: 'Pitcairn Islands', german: 'Pitcairninseln', hebrew: 'איי פיטקרן', russian: 'Острова Питкэрн', chinese: '皮特凯恩群岛', french: 'Îles Pitcairn', spanish: 'Islas Pitcairn'};
 		case 'PR':
-			return {english: 'Puerto Rico', dutch: 'Puerto Rico', german: 'Puerto Rico', hebrew: 'פוארטו ריקו', russian: 'Пуэрто-Рико', chinese: '波多黎各', french: 'Porto Rico'};
+			return {english: 'Puerto Rico', dutch: 'Puerto Rico', german: 'Puerto Rico', hebrew: 'פוארטו ריקו', russian: 'Пуэрто-Рико', chinese: '波多黎各', french: 'Porto Rico', spanish: 'Puerto Rico'};
 		case 'PS':
-			return {english: 'Palestinian Territories', dutch: 'Palestinian Territories', german: 'Palästinensische Autonomiegebiete', hebrew: 'השטחים הפלסטיניים', russian: 'Палестинские территории', chinese: '巴勒斯坦领土', french: 'Territoires palestiniens'};
+			return {english: 'Palestinian Territories', dutch: 'Palestinian Territories', german: 'Palästinensische Autonomiegebiete', hebrew: 'השטחים הפלסטיניים', russian: 'Палестинские территории', chinese: '巴勒斯坦领土', french: 'Territoires palestiniens', spanish: 'Territorios Palestinos'};
 		case 'PT':
-			return {english: 'Portugal', dutch: 'Portugal', german: 'Portugal', hebrew: 'פורטוגל', russian: 'Португалия', chinese: '葡萄牙', french: 'Portugal'};
+			return {english: 'Portugal', dutch: 'Portugal', german: 'Portugal', hebrew: 'פורטוגל', russian: 'Португалия', chinese: '葡萄牙', french: 'Portugal', spanish: 'Portugal'};
 		case 'PW':
-			return {english: 'Palau', dutch: 'Palau', german: 'Palau', hebrew: 'פלאו', russian: 'Палау', chinese: '帕劳', french: 'Palaos'};
+			return {english: 'Palau', dutch: 'Palau', german: 'Palau', hebrew: 'פלאו', russian: 'Палау', chinese: '帕劳', french: 'Palaos', spanish: 'Palaos'};
 		case 'PY':
-			return {english: 'Paraguay', dutch: 'Paraguay', german: 'Paraguay', hebrew: 'פרגוואי', russian: 'Парагвай', chinese: '巴拉圭', french: 'Paraguay'};
+			return {english: 'Paraguay', dutch: 'Paraguay', german: 'Paraguay', hebrew: 'פרגוואי', russian: 'Парагвай', chinese: '巴拉圭', french: 'Paraguay', spanish: 'Paraguay'};
 		case 'QA':
-			return {english: 'Qatar', dutch: 'Qatar', german: 'Katar', hebrew: 'קטאר', russian: 'Катар', chinese: '卡塔尔', french: 'Qatar'};
+			return {english: 'Qatar', dutch: 'Qatar', german: 'Katar', hebrew: 'קטאר', russian: 'Катар', chinese: '卡塔尔', french: 'Qatar', spanish: 'Catar'};
 		case 'QO':
-			return {english: 'Outlying Oceania', dutch: 'Outlying Oceania', german: 'Äußeres Ozeanien', hebrew: 'טריטוריות באוקיאניה', russian: 'Отдаленная Океания', chinese: '外属大洋洲', french: 'Océanie éloignée'};
+			return {english: 'Outlying Oceania', dutch: 'Outlying Oceania', german: 'Äußeres Ozeanien', hebrew: 'טריטוריות באוקיאניה', russian: 'Отдаленная Океания', chinese: '外属大洋洲', french: 'Océanie éloignée', spanish: 'Territorios alejados de Oceanía'};
 		case 'RE':
-			return {english: 'Réunion', dutch: 'Rëunion', german: 'Réunion', hebrew: 'ראוניון', russian: 'Реюньон', chinese: '留尼汪', french: 'La Réunion'};
+			return {english: 'Réunion', dutch: 'Rëunion', german: 'Réunion', hebrew: 'ראוניון', russian: 'Реюньон', chinese: '留尼汪', french: 'La Réunion', spanish: 'Reunión'};
 		case 'RO':
-			return {english: 'Romania', dutch: 'Roemenië', german: 'Rumänien', hebrew: 'רומניה', russian: 'Румыния', chinese: '罗马尼亚', french: 'Roumanie'};
+			return {english: 'Romania', dutch: 'Roemenië', german: 'Rumänien', hebrew: 'רומניה', russian: 'Румыния', chinese: '罗马尼亚', french: 'Roumanie', spanish: 'Rumanía'};
 		case 'RS':
-			return {english: 'Serbia', dutch: 'Servië', german: 'Serbien', hebrew: 'סרביה', russian: 'Сербия', chinese: '塞尔维亚', french: 'Serbie'};
+			return {english: 'Serbia', dutch: 'Servië', german: 'Serbien', hebrew: 'סרביה', russian: 'Сербия', chinese: '塞尔维亚', french: 'Serbie', spanish: 'Serbia'};
 		case 'RU':
-			return {english: 'Russia', dutch: 'Rusland', german: 'Russland', hebrew: 'רוסיה', russian: 'Россия', chinese: '俄罗斯', french: 'Russie'};
+			return {english: 'Russia', dutch: 'Rusland', german: 'Russland', hebrew: 'רוסיה', russian: 'Россия', chinese: '俄罗斯', french: 'Russie', spanish: 'Rusia'};
 		case 'RW':
-			return {english: 'Rwanda', dutch: 'Rwanda', german: 'Ruanda', hebrew: 'רואנדה', russian: 'Руанда', chinese: '卢旺达', french: 'Rwanda'};
+			return {english: 'Rwanda', dutch: 'Rwanda', german: 'Ruanda', hebrew: 'רואנדה', russian: 'Руанда', chinese: '卢旺达', french: 'Rwanda', spanish: 'Ruanda'};
 		case 'SA':
-			return {english: 'Saudi Arabia', dutch: 'Saoedi-Arabië', german: 'Saudi-Arabien', hebrew: 'ערב הסעודית', russian: 'Саудовская Аравия', chinese: '沙特阿拉伯', french: 'Arabie saoudite'};
+			return {english: 'Saudi Arabia', dutch: 'Saoedi-Arabië', german: 'Saudi-Arabien', hebrew: 'ערב הסעודית', russian: 'Саудовская Аравия', chinese: '沙特阿拉伯', french: 'Arabie saoudite', spanish: 'Arabia Saudí'};
 		case 'SB':
-			return {english: 'Solomon Islands', dutch: 'Solomon Islands', german: 'Salomonen', hebrew: 'איי שלמה', russian: 'Соломоновы острова', chinese: '所罗门群岛', french: 'Îles Salomon'};
+			return {english: 'Solomon Islands', dutch: 'Solomon Islands', german: 'Salomonen', hebrew: 'איי שלמה', russian: 'Соломоновы острова', chinese: '所罗门群岛', french: 'Îles Salomon', spanish: 'Islas Salomón'};
 		case 'SC':
-			return {english: 'Seychelles', dutch: 'Seychellen', german: 'Seychellen', hebrew: 'איי סיישל', russian: 'Сейшельские острова', chinese: '塞舌尔', french: 'Seychelles'};
+			return {english: 'Seychelles', dutch: 'Seychellen', german: 'Seychellen', hebrew: 'איי סיישל', russian: 'Сейшельские острова', chinese: '塞舌尔', french: 'Seychelles', spanish: 'Seychelles'};
 		case 'SD':
-			return {english: 'Sudan', dutch: 'Soedan', german: 'Sudan', hebrew: 'סודן', russian: 'Судан', chinese: '苏丹', french: 'Soudan'};
+			return {english: 'Sudan', dutch: 'Soedan', german: 'Sudan', hebrew: 'סודן', russian: 'Судан', chinese: '苏丹', french: 'Soudan', spanish: 'Sudán'};
 		case 'SE':
-			return {english: 'Sweden', dutch: 'Zweden', german: 'Schweden', hebrew: 'שוודיה', russian: 'Швеция', chinese: '瑞典', french: 'Suède'};
+			return {english: 'Sweden', dutch: 'Zweden', german: 'Schweden', hebrew: 'שוודיה', russian: 'Швеция', chinese: '瑞典', french: 'Suède', spanish: 'Suecia'};
 		case 'SG':
-			return {english: 'Singapore', dutch: 'Singapore', german: 'Singapur', hebrew: 'סינגפור', russian: 'Сингапур', chinese: '新加坡', french: 'Singapour'};
+			return {english: 'Singapore', dutch: 'Singapore', german: 'Singapur', hebrew: 'סינגפור', russian: 'Сингапур', chinese: '新加坡', french: 'Singapour', spanish: 'Singapur'};
 		case 'SH':
-			return {english: 'St. Helena', dutch: 'Sint Helena', german: 'St. Helena', hebrew: 'סנט הלנה', russian: 'Остров Святой Елены', chinese: '圣赫勒拿', french: 'Sainte-Hélène'};
+			return {english: 'St. Helena', dutch: 'Sint Helena', german: 'St. Helena', hebrew: 'סנט הלנה', russian: 'Остров Святой Елены', chinese: '圣赫勒拿', french: 'Sainte-Hélène', spanish: 'Santa Elena'};
 		case 'SI':
-			return {english: 'Slovenia', dutch: 'Slovenië', german: 'Slowenien', hebrew: 'סלובניה', russian: 'Словения', chinese: '斯洛文尼亚', french: 'Slovénie'};
+			return {english: 'Slovenia', dutch: 'Slovenië', german: 'Slowenien', hebrew: 'סלובניה', russian: 'Словения', chinese: '斯洛文尼亚', french: 'Slovénie', spanish: 'Eslovenia'};
 		case 'SJ':
-			return {english: 'Svalbard & Jan Mayen', dutch: 'Svalbard & Jan Mayen', german: 'Spitzbergen', hebrew: 'סוולבארד ויאן מאיין', russian: 'Шпицберген и Ян-Майен', chinese: '斯瓦尔巴特和扬马廷', french: 'Svalbard et Jan Mayen'};
+			return {english: 'Svalbard & Jan Mayen', dutch: 'Svalbard & Jan Mayen', german: 'Spitzbergen', hebrew: 'סוולבארד ויאן מאיין', russian: 'Шпицберген и Ян-Майен', chinese: '斯瓦尔巴特和扬马廷', french: 'Svalbard et Jan Mayen', spanish: 'Svalbard y Jan Mayen'};
 		case 'SK':
-			return {english: 'Slovakia', dutch: 'Slowakije', german: 'Slowakei', hebrew: 'סלובקיה', russian: 'Словакия', chinese: '斯洛伐克', french: 'Slovaquie'};
+			return {english: 'Slovakia', dutch: 'Slowakije', german: 'Slowakei', hebrew: 'סלובקיה', russian: 'Словакия', chinese: '斯洛伐克', french: 'Slovaquie', spanish: 'Eslovaquia'};
 		case 'SL':
-			return {english: 'Sierra Leone', dutch: 'Sierra Leone', german: 'Sierra Leone', hebrew: 'סיירה לאונה', russian: 'Сьерра-Леоне', chinese: '塞拉利昂', french: 'Sierra Leone'};
+			return {english: 'Sierra Leone', dutch: 'Sierra Leone', german: 'Sierra Leone', hebrew: 'סיירה לאונה', russian: 'Сьерра-Леоне', chinese: '塞拉利昂', french: 'Sierra Leone', spanish: 'Sierra Leona'};
 		case 'SM':
-			return {english: 'San Marino', dutch: 'San Marino', german: 'San Marino', hebrew: 'סן מרינו', russian: 'Сан-Марино', chinese: '圣马力诺', french: 'Saint-Marin'};
+			return {english: 'San Marino', dutch: 'San Marino', german: 'San Marino', hebrew: 'סן מרינו', russian: 'Сан-Марино', chinese: '圣马力诺', french: 'Saint-Marin', spanish: 'San Marino'};
 		case 'SN':
-			return {english: 'Senegal', dutch: 'Senegal', german: 'Senegal', hebrew: 'סנגל', russian: 'Сенегал', chinese: '塞内加尔', french: 'Sénégal'};
+			return {english: 'Senegal', dutch: 'Senegal', german: 'Senegal', hebrew: 'סנגל', russian: 'Сенегал', chinese: '塞内加尔', french: 'Sénégal', spanish: 'Senegal'};
 		case 'SO':
-			return {english: 'Somalia', dutch: 'Somalië', german: 'Somalia', hebrew: 'סומליה', russian: 'Сомали', chinese: '索马里', french: 'Somalie'};
+			return {english: 'Somalia', dutch: 'Somalië', german: 'Somalia', hebrew: 'סומליה', russian: 'Сомали', chinese: '索马里', french: 'Somalie', spanish: 'Somalia'};
 		case 'SR':
-			return {english: 'Suriname', dutch: 'Suriname', german: 'Suriname', hebrew: 'סורינם', russian: 'Суринам', chinese: '苏里南', french: 'Suriname'};
+			return {english: 'Suriname', dutch: 'Suriname', german: 'Suriname', hebrew: 'סורינם', russian: 'Суринам', chinese: '苏里南', french: 'Suriname', spanish: 'Surinam'};
 		case 'SS':
-			return {english: 'South Sudan', dutch: 'Zuid-Soedan', german: 'Südsudan', hebrew: 'דרום סודן', russian: 'Южный Судан', chinese: '南苏丹', french: 'Soudan du Sud'};
+			return {english: 'South Sudan', dutch: 'Zuid-Soedan', german: 'Südsudan', hebrew: 'דרום סודן', russian: 'Южный Судан', chinese: '南苏丹', french: 'Soudan du Sud', spanish: 'Sudán del Sur'};
 		case 'ST':
-			return {english: 'São Tomé & Príncipe', dutch: 'São Tomé & Príncipe', german: 'São Tomé und Príncipe', hebrew: 'סאו טומה ופרינסיפה', russian: 'Сан-Томе и Принсипи', chinese: '圣多美和普林西比', french: 'Sao Tomé-et-Principe'};
+			return {english: 'São Tomé & Príncipe', dutch: 'São Tomé & Príncipe', german: 'São Tomé und Príncipe', hebrew: 'סאו טומה ופרינסיפה', russian: 'Сан-Томе и Принсипи', chinese: '圣多美和普林西比', french: 'Sao Tomé-et-Principe', spanish: 'Santo Tomé y Príncipe'};
 		case 'SV':
-			return {english: 'El Salvador', dutch: 'El Salvador', german: 'El Salvador', hebrew: 'אל סלבדור', russian: 'Сальвадор', chinese: '萨尔瓦多', french: 'Salvador'};
+			return {english: 'El Salvador', dutch: 'El Salvador', german: 'El Salvador', hebrew: 'אל סלבדור', russian: 'Сальвадор', chinese: '萨尔瓦多', french: 'Salvador', spanish: 'El Salvador'};
 		case 'SX':
-			return {english: 'Sint Maarten', dutch: 'Sint Maarten', german: 'Sint Maarten', hebrew: 'סנט מארטן', russian: 'Синт-Мартен', chinese: '圣马丁', french: 'Sint Maarten'};
+			return {english: 'Sint Maarten', dutch: 'Sint Maarten', german: 'Sint Maarten', hebrew: 'סנט מארטן', russian: 'Синт-Мартен', chinese: '圣马丁', french: 'Sint Maarten', spanish: 'Sint Maarten'};
 		case 'SY':
-			return {english: 'Syria', dutch: 'Syrië', german: 'Syrien', hebrew: 'סוריה', russian: 'Сирия', chinese: '叙利亚', french: 'Syrie'};
+			return {english: 'Syria', dutch: 'Syrië', german: 'Syrien', hebrew: 'סוריה', russian: 'Сирия', chinese: '叙利亚', french: 'Syrie', spanish: 'Siria'};
 		case 'SZ':
-			return {english: 'Swaziland', dutch: 'Swaziland', german: 'Swasiland', hebrew: 'סווזילנד', russian: 'Свазиленд', chinese: '斯威士兰', french: 'Swaziland'};
+			return {english: 'Swaziland', dutch: 'Swaziland', german: 'Swasiland', hebrew: 'סווזילנד', russian: 'Свазиленд', chinese: '斯威士兰', french: 'Swaziland', spanish: 'Esuatini'};
 		case 'TA':
-			return {english: 'Tristan da Cunha', dutch: 'Tristan da Cunha', german: 'Tristan da Cunha', hebrew: 'טריסטן דה קונה', russian: 'Тристан-да-Кунья', chinese: '特里斯坦-达库尼亚', french: 'Tristan da Cunha'};
+			return {english: 'Tristan da Cunha', dutch: 'Tristan da Cunha', german: 'Tristan da Cunha', hebrew: 'טריסטן דה קונה', russian: 'Тристан-да-Кунья', chinese: '特里斯坦-达库尼亚', french: 'Tristan da Cunha', spanish: 'Tristán de Acuña'};
 		case 'TC':
-			return {english: 'Turks & Caicos Islands', dutch: 'Turks & Caicos Islands', german: 'Turks- und Caicosinseln', hebrew: 'איי טורקס וקאיקוס', russian: 'Острова Теркс и Кайкос', chinese: '特克斯和凯科斯群岛', french: 'Îles Turques-et-Caïques'};
+			return {english: 'Turks & Caicos Islands', dutch: 'Turks & Caicos Islands', german: 'Turks- und Caicosinseln', hebrew: 'איי טורקס וקאיקוס', russian: 'Острова Теркс и Кайкос', chinese: '特克斯和凯科斯群岛', french: 'Îles Turques-et-Caïques', spanish: 'Islas Turcas y Caicos'};
 		case 'TD':
-			return {english: 'Chad', dutch: 'Tsjaad', german: 'Tschad', hebrew: 'צ׳אד', russian: 'Чад', chinese: '乍得', french: 'Tchad'};
+			return {english: 'Chad', dutch: 'Tsjaad', german: 'Tschad', hebrew: 'צ׳אד', russian: 'Чад', chinese: '乍得', french: 'Tchad', spanish: 'Chad'};
 		case 'TF':
-			return {english: 'French Southern Territories', dutch: 'French Southern Territories', german: 'Französische Süd- und Antarktisgebiete', hebrew: 'הטריטוריות הדרומיות של צרפת', russian: 'Французские Южные и Антарктические территории', chinese: '法属南部领地', french: 'Terres australes françaises'};
+			return {english: 'French Southern Territories', dutch: 'French Southern Territories', german: 'Französische Süd- und Antarktisgebiete', hebrew: 'הטריטוריות הדרומיות של צרפת', russian: 'Французские Южные и Антарктические территории', chinese: '法属南部领地', french: 'Terres australes françaises', spanish: 'Territorios Australes Franceses'};
 		case 'TG':
-			return {english: 'Togo', dutch: 'Togo', german: 'Togo', hebrew: 'טוגו', russian: 'Того', chinese: '多哥', french: 'Togo'};
+			return {english: 'Togo', dutch: 'Togo', german: 'Togo', hebrew: 'טוגו', russian: 'Того', chinese: '多哥', french: 'Togo', spanish: 'Togo'};
 		case 'TH':
-			return {english: 'Thailand', dutch: 'Thailand', german: 'Thailand', hebrew: 'תאילנד', russian: 'Таиланд', chinese: '泰国', french: 'Thaïlande'};
+			return {english: 'Thailand', dutch: 'Thailand', german: 'Thailand', hebrew: 'תאילנד', russian: 'Таиланд', chinese: '泰国', french: 'Thaïlande', spanish: 'Tailandia'};
 		case 'TJ':
-			return {english: 'Tajikistan', dutch: 'Tadzjikistan', german: 'Tadschikistan', hebrew: 'טג׳יקיסטן', russian: 'Таджикистан', chinese: '塔吉克斯坦', french: 'Tadjikistan'};
+			return {english: 'Tajikistan', dutch: 'Tadzjikistan', german: 'Tadschikistan', hebrew: 'טג׳יקיסטן', russian: 'Таджикистан', chinese: '塔吉克斯坦', french: 'Tadjikistan', spanish: 'Tayikistán'};
 		case 'TK':
-			return {english: 'Tokelau', dutch: 'Tokelau', german: 'Tokelau', hebrew: 'טוקלאו', russian: 'Токелау', chinese: '托克劳', french: 'Tokelau'};
+			return {english: 'Tokelau', dutch: 'Tokelau', german: 'Tokelau', hebrew: 'טוקלאו', russian: 'Токелау', chinese: '托克劳', french: 'Tokelau', spanish: 'Tokelau'};
 		case 'TL':
-			return {english: 'Timor-Leste', dutch: 'Oost-Timor', german: 'Osttimor', hebrew: 'טימור לסטה', russian: 'Восточный Тимор', chinese: '东帝汶', french: 'Timor oriental'};
+			return {english: 'Timor-Leste', dutch: 'Oost-Timor', german: 'Osttimor', hebrew: 'טימור לסטה', russian: 'Восточный Тимор', chinese: '东帝汶', french: 'Timor oriental', spanish: 'Timor-Leste'};
 		case 'TM':
-			return {english: 'Turkmenistan', dutch: 'Turkmenistan', german: 'Turkmenistan', hebrew: 'טורקמניסטן', russian: 'Туркмения', chinese: '土库曼斯坦', french: 'Turkménistan'};
+			return {english: 'Turkmenistan', dutch: 'Turkmenistan', german: 'Turkmenistan', hebrew: 'טורקמניסטן', russian: 'Туркмения', chinese: '土库曼斯坦', french: 'Turkménistan', spanish: 'Turkmenistán'};
 		case 'TN':
-			return {english: 'Tunisia', dutch: 'Tunesië', german: 'Tunesien', hebrew: 'טוניסיה', russian: 'Тунис', chinese: '突尼斯', french: 'Tunisie'};
+			return {english: 'Tunisia', dutch: 'Tunesië', german: 'Tunesien', hebrew: 'טוניסיה', russian: 'Тунис', chinese: '突尼斯', french: 'Tunisie', spanish: 'Túnez'};
 		case 'TO':
-			return {english: 'Tonga', dutch: 'Tonga', german: 'Tonga', hebrew: 'טונגה', russian: 'Тонга', chinese: '汤加', french: 'Tonga'};
+			return {english: 'Tonga', dutch: 'Tonga', german: 'Tonga', hebrew: 'טונגה', russian: 'Тонга', chinese: '汤加', french: 'Tonga', spanish: 'Tonga'};
 		case 'TR':
-			return {english: 'Turkey', dutch: 'Turkije', german: 'Türkei', hebrew: 'טורקיה', russian: 'Турция', chinese: '土耳其', french: 'Turquie'};
+			return {english: 'Turkey', dutch: 'Turkije', german: 'Türkei', hebrew: 'טורקיה', russian: 'Турция', chinese: '土耳其', french: 'Turquie', spanish: 'Turquía'};
 		case 'TT':
-			return {english: 'Trinidad & Tobago', dutch: 'Trinidad & Tobago', german: 'Trinidad und Tobago', hebrew: 'טרינידד וטובגו', russian: 'Тринидад и Тобаго', chinese: '特立尼达和多巴哥', french: 'Trinité-et-Tobago'};
+			return {english: 'Trinidad & Tobago', dutch: 'Trinidad & Tobago', german: 'Trinidad und Tobago', hebrew: 'טרינידד וטובגו', russian: 'Тринидад и Тобаго', chinese: '特立尼达和多巴哥', french: 'Trinité-et-Tobago', spanish: 'Trinidad y Tobago'};
 		case 'TV':
-			return {english: 'Tuvalu', dutch: 'Tuvalu', german: 'Tuvalu', hebrew: 'טובאלו', russian: 'Тувалу', chinese: '图瓦卢', french: 'Tuvalu'};
+			return {english: 'Tuvalu', dutch: 'Tuvalu', german: 'Tuvalu', hebrew: 'טובאלו', russian: 'Тувалу', chinese: '图瓦卢', french: 'Tuvalu', spanish: 'Tuvalu'};
 		case 'TW':
-			return {english: 'Taiwan', dutch: 'Taiwan', german: 'Taiwan', hebrew: 'טייוואן', russian: 'Тайвань', chinese: '台湾', french: 'Taïwan'};
+			return {english: 'Taiwan', dutch: 'Taiwan', german: 'Taiwan', hebrew: 'טייוואן', russian: 'Тайвань', chinese: '台湾', french: 'Taïwan', spanish: 'Taiwán'};
 		case 'TZ':
-			return {english: 'Tanzania', dutch: 'Tanzania', german: 'Tansania', hebrew: 'טנזניה', russian: 'Танзания', chinese: '坦桑尼亚', french: 'Tanzanie'};
+			return {english: 'Tanzania', dutch: 'Tanzania', german: 'Tansania', hebrew: 'טנזניה', russian: 'Танзания', chinese: '坦桑尼亚', french: 'Tanzanie', spanish: 'Tanzania'};
 		case 'UA':
-			return {english: 'Ukraine', dutch: 'Oekraine', german: 'Ukraine', hebrew: 'אוקראינה', russian: 'Украина', chinese: '乌克兰', french: 'Ukraine'};
+			return {english: 'Ukraine', dutch: 'Oekraine', german: 'Ukraine', hebrew: 'אוקראינה', russian: 'Украина', chinese: '乌克兰', french: 'Ukraine', spanish: 'Ucrania'};
 		case 'UG':
-			return {english: 'Uganda', dutch: 'Oeganda', german: 'Uganda', hebrew: 'אוגנדה', russian: 'Уганда', chinese: '乌干达', french: 'Ouganda'};
+			return {english: 'Uganda', dutch: 'Oeganda', german: 'Uganda', hebrew: 'אוגנדה', russian: 'Уганда', chinese: '乌干达', french: 'Ouganda', spanish: 'Uganda'};
 		case 'UM':
-			return {english: 'U.S. Outlying Islands', dutch: 'U.S. Outlying Islands', german: 'Amerikanische Überseeinseln', hebrew: 'האיים המרוחקים הקטנים של ארה״ב', russian: 'Внешние малые острова США', chinese: '美国本土外小岛屿', french: 'Îles mineures éloignées des États-Unis'};
+			return {english: 'U.S. Outlying Islands', dutch: 'U.S. Outlying Islands', german: 'Amerikanische Überseeinseln', hebrew: 'האיים המרוחקים הקטנים של ארה״ב', russian: 'Внешние малые острова США', chinese: '美国本土外小岛屿', french: 'Îles mineures éloignées des États-Unis', spanish: 'Islas menores alejadas de EE. UU.'};
 		case 'UN':
-			return {english: 'United Nations', dutch: 'United Nations', german: 'Vereinte Nationen', hebrew: 'האומות המאוחדות', russian: 'Организация Объединённых Наций', chinese: '联合国', french: 'Nations unies'};
+			return {english: 'United Nations', dutch: 'United Nations', german: 'Vereinte Nationen', hebrew: 'האומות המאוחדות', russian: 'Организация Объединённых Наций', chinese: '联合国', french: 'Nations unies', spanish: 'Naciones Unidas'};
 		case 'US':
-			return {english: 'United States', dutch: 'United States', german: 'Vereinigte Staaten', hebrew: 'ארצות הברית', russian: 'США', chinese: '美国', french: 'États-Unis'};
+			return {english: 'United States', dutch: 'United States', german: 'Vereinigte Staaten', hebrew: 'ארצות הברית', russian: 'США', chinese: '美国', french: 'États-Unis', spanish: 'Estados Unidos'};
 		case 'UY':
-			return {english: 'Uruguay', dutch: 'Uruguay', german: 'Uruguay', hebrew: 'אורוגוואי', russian: 'Уругвай', chinese: '乌拉圭', french: 'Uruguay'};
+			return {english: 'Uruguay', dutch: 'Uruguay', german: 'Uruguay', hebrew: 'אורוגוואי', russian: 'Уругвай', chinese: '乌拉圭', french: 'Uruguay', spanish: 'Uruguay'};
 		case 'UZ':
-			return {english: 'Uzbekistan', dutch: 'Oezbekistan', german: 'Usbekistan', hebrew: 'אוזבקיסטן', russian: 'Узбекистан', chinese: '乌兹别克斯坦', french: 'Ouzbékistan'};
+			return {english: 'Uzbekistan', dutch: 'Oezbekistan', german: 'Usbekistan', hebrew: 'אוזבקיסטן', russian: 'Узбекистан', chinese: '乌兹别克斯坦', french: 'Ouzbékistan', spanish: 'Uzbekistán'};
 		case 'VA':
-			return {english: 'Vatican City', dutch: 'Vaticaan', german: 'Vatikanstadt', hebrew: 'הוותיקן', russian: 'Ватикан', chinese: '梵蒂冈', french: 'Vatican'};
+			return {english: 'Vatican City', dutch: 'Vaticaan', german: 'Vatikanstadt', hebrew: 'הוותיקן', russian: 'Ватикан', chinese: '梵蒂冈', french: 'Vatican', spanish: 'Ciudad del Vaticano'};
 		case 'VC':
-			return {english: 'St. Vincent & Grenadines', dutch: 'St. Vincent & Grenadines', german: 'St. Vincent und die Grenadinen', hebrew: 'סנט וינסנט והגרנדינים', russian: 'Сент-Винсент и Гренадины', chinese: '圣文森特和格林纳丁斯', french: 'Saint-Vincent-et-les-Grenadines'};
+			return {english: 'St. Vincent & Grenadines', dutch: 'St. Vincent & Grenadines', german: 'St. Vincent und die Grenadinen', hebrew: 'סנט וינסנט והגרנדינים', russian: 'Сент-Винсент и Гренадины', chinese: '圣文森特和格林纳丁斯', french: 'Saint-Vincent-et-les-Grenadines', spanish: 'San Vicente y las Granadinas'};
 		case 'VE':
-			return {english: 'Venezuela', dutch: 'Venezuela', german: 'Venezuela', hebrew: 'ונצואלה', russian: 'Венесуэла', chinese: '委内瑞拉', french: 'Venezuela'};
+			return {english: 'Venezuela', dutch: 'Venezuela', german: 'Venezuela', hebrew: 'ונצואלה', russian: 'Венесуэла', chinese: '委内瑞拉', french: 'Venezuela', spanish: 'Venezuela'};
 		case 'VG':
-			return {english: 'British Virgin Islands', dutch: 'British Virgin Islands', german: 'Britische Jungferninseln', hebrew: 'איי הבתולה הבריטיים', russian: 'Британские Виргинские острова', chinese: '英属维尔京群岛', french: 'Îles Vierges britanniques'};
+			return {english: 'British Virgin Islands', dutch: 'British Virgin Islands', german: 'Britische Jungferninseln', hebrew: 'איי הבתולה הבריטיים', russian: 'Британские Виргинские острова', chinese: '英属维尔京群岛', french: 'Îles Vierges britanniques', spanish: 'Islas Vírgenes Británicas'};
 		case 'VI':
-			return {english: 'U.S. Virgin Islands', dutch: 'U.S. Virgin Islands', german: 'Amerikanische Jungferninseln', hebrew: 'איי הבתולה של ארצות הברית', russian: 'Американские Виргинские острова', chinese: '美属维尔京群岛', french: 'Îles Vierges des États-Unis'};
+			return {english: 'U.S. Virgin Islands', dutch: 'U.S. Virgin Islands', german: 'Amerikanische Jungferninseln', hebrew: 'איי הבתולה של ארצות הברית', russian: 'Американские Виргинские острова', chinese: '美属维尔京群岛', french: 'Îles Vierges des États-Unis', spanish: 'Islas Vírgenes de EE. UU.'};
 		case 'VN':
-			return {english: 'Vietnam', dutch: 'Vietnam', german: 'Vietnam', hebrew: 'וייטנאם', russian: 'Вьетнам', chinese: '越南', french: 'Viêt Nam'};
+			return {english: 'Vietnam', dutch: 'Vietnam', german: 'Vietnam', hebrew: 'וייטנאם', russian: 'Вьетнам', chinese: '越南', french: 'Viêt Nam', spanish: 'Vietnam'};
 		case 'VU':
-			return {english: 'Vanuatu', dutch: 'Vanuatu', german: 'Vanuatu', hebrew: 'ונואטו', russian: 'Вануату', chinese: '瓦努阿图', french: 'Vanuatu'};
+			return {english: 'Vanuatu', dutch: 'Vanuatu', german: 'Vanuatu', hebrew: 'ונואטו', russian: 'Вануату', chinese: '瓦努阿图', french: 'Vanuatu', spanish: 'Vanuatu'};
 		case 'WF':
-			return {english: 'Wallis & Futuna', dutch: 'Wallis & Futuna', german: 'Wallis und Futuna', hebrew: 'איי ווליס ופוטונה', russian: 'Уоллис и Футуна', chinese: '瓦利斯和富图纳', french: 'Wallis-et-Futuna'};
+			return {english: 'Wallis & Futuna', dutch: 'Wallis & Futuna', german: 'Wallis und Futuna', hebrew: 'איי ווליס ופוטונה', russian: 'Уоллис и Футуна', chinese: '瓦利斯和富图纳', french: 'Wallis-et-Futuna', spanish: 'Wallis y Futuna'};
 		case 'WS':
-			return {english: 'Samoa', dutch: 'Samoa', german: 'Samoa', hebrew: 'סמואה', russian: 'Самоа', chinese: '萨摩亚', french: 'Samoa'};
+			return {english: 'Samoa', dutch: 'Samoa', german: 'Samoa', hebrew: 'סמואה', russian: 'Самоа', chinese: '萨摩亚', french: 'Samoa', spanish: 'Samoa'};
 		case 'XK':
-			return {english: 'Kosovo', dutch: 'Kosovo', german: 'Kosovo', hebrew: 'קוסובו', russian: 'Косово', chinese: '科索沃', french: 'Kosovo'};
+			return {english: 'Kosovo', dutch: 'Kosovo', german: 'Kosovo', hebrew: 'קוסובו', russian: 'Косово', chinese: '科索沃', french: 'Kosovo', spanish: 'Kosovo'};
 		case 'YE':
-			return {english: 'Yemen', dutch: 'Jemen', german: 'Jemen', hebrew: 'תימן', russian: 'Йемен', chinese: '也门', french: 'Yémen'};
+			return {english: 'Yemen', dutch: 'Jemen', german: 'Jemen', hebrew: 'תימן', russian: 'Йемен', chinese: '也门', french: 'Yémen', spanish: 'Yemen'};
 		case 'YT':
-			return {english: 'Mayotte', dutch: 'Mayotte', german: 'Mayotte', hebrew: 'מאיוט', russian: 'Майотта', chinese: '马约特', french: 'Mayotte'};
+			return {english: 'Mayotte', dutch: 'Mayotte', german: 'Mayotte', hebrew: 'מאיוט', russian: 'Майотта', chinese: '马约特', french: 'Mayotte', spanish: 'Mayotte'};
 		case 'ZA':
-			return {english: 'South Africa', dutch: 'Zuid-Afrika', german: 'Südafrika', hebrew: 'דרום אפריקה', russian: 'Южная Африка', chinese: '南非', french: 'Afrique du Sud'};
+			return {english: 'South Africa', dutch: 'Zuid-Afrika', german: 'Südafrika', hebrew: 'דרום אפריקה', russian: 'Южная Африка', chinese: '南非', french: 'Afrique du Sud', spanish: 'Sudáfrica'};
 		case 'ZM':
-			return {english: 'Zambia', dutch: 'Zambia', german: 'Sambia', hebrew: 'זמביה', russian: 'Замбия', chinese: '赞比亚', french: 'Zambie'};
+			return {english: 'Zambia', dutch: 'Zambia', german: 'Sambia', hebrew: 'זמביה', russian: 'Замбия', chinese: '赞比亚', french: 'Zambie', spanish: 'Zambia'};
 		default:
-			return {english: 'Zimbabwe', dutch: 'Zimbabwe', german: 'Simbabwe', hebrew: 'זימבבואה', russian: 'Зимбабве', chinese: '津巴布韦', french: 'Zimbabwe'};
+			return {english: 'Zimbabwe', dutch: 'Zimbabwe', german: 'Simbabwe', hebrew: 'זימבבואה', russian: 'Зимбабве', chinese: '津巴布韦', french: 'Zimbabwe', spanish: 'Zimbabue'};
 	}
 };
 var _Gizra$circuit_bid$Translate$languageToString = function (lang) {
@@ -33935,8 +33935,10 @@ var _Gizra$circuit_bid$Translate$languageToString = function (lang) {
 			return 'עברית';
 		case 'Russian':
 			return 'русский';
-		default:
+		case 'French':
 			return 'français';
+		default:
+			return 'español';
 	}
 };
 var _Gizra$circuit_bid$Translate$languageToCode = function (lang) {
@@ -33954,8 +33956,10 @@ var _Gizra$circuit_bid$Translate$languageToCode = function (lang) {
 			return 'he';
 		case 'Russian':
 			return 'ru';
-		default:
+		case 'French':
 			return 'fr';
+		default:
+			return 'es';
 	}
 };
 var _Gizra$circuit_bid$Translate$selectTranslation = F2(
@@ -33986,9 +33990,13 @@ var _Gizra$circuit_bid$Translate$selectTranslation = F2(
 				return function (_) {
 					return _.russian;
 				}(transSet);
-			default:
+			case 'French':
 				return function (_) {
 					return _.french;
+				}(transSet);
+			default:
+				return function (_) {
+					return _.spanish;
 				}(transSet);
 		}
 	});
@@ -33998,15 +34006,15 @@ var _Gizra$circuit_bid$Translate$translateString = F2(
 			var _p4 = transId;
 			switch (_p4.ctor) {
 				case 'AcceptTerms':
-					return {english: 'Accept Terms', dutch: 'Voorwaarden accepteren', german: 'AGB akzeptieren', hebrew: 'הסכמה לתנאים', russian: 'Принять условия', chinese: '接受条款', french: 'Accepter les conditions'};
+					return {english: 'Accept Terms', dutch: 'Voorwaarden accepteren', german: 'AGB akzeptieren', hebrew: 'הסכמה לתנאים', russian: 'Принять условия', chinese: '接受条款', french: 'Accepter les conditions', spanish: 'Aceptar los términos'};
 				case 'AccessDenied':
-					return {english: 'Access denied', dutch: 'Toegang geweigerd', german: 'Zugriff abgelehnt', hebrew: 'גישה נדחתה', russian: 'Доступ запрещен', chinese: '访问被拒绝', french: 'Accès refusé'};
+					return {english: 'Access denied', dutch: 'Toegang geweigerd', german: 'Zugriff abgelehnt', hebrew: 'גישה נדחתה', russian: 'Доступ запрещен', chinese: '访问被拒绝', french: 'Accès refusé', spanish: 'Acceso denegado'};
 				case 'AccountPendingApproval':
-					return {english: 'Account pending approval', dutch: 'Account wacht op goedkeuring', german: 'Konto ist ausstehend', hebrew: 'חשבון טרם אושר', russian: 'Учетная запись ожидает одобрения', chinese: '帐户待批准', french: 'Compte en attente d\'approbation'};
+					return {english: 'Account pending approval', dutch: 'Account wacht op goedkeuring', german: 'Konto ist ausstehend', hebrew: 'חשבון טרם אושר', russian: 'Учетная запись ожидает одобрения', chinese: '帐户待批准', french: 'Compte en attente d\'approbation', spanish: 'Cuenta pendiente de aprobación'};
 				case 'AccountPendingEmailConfirmation':
-					return {english: 'Please confirm your email address: click the link in the email we sent you', dutch: 'Bevestig uw e-mailadres: klik op de link in de e-mail die we u hebben gestuurd', german: 'Bitte bestätigen Sie Ihre E-Mail-Adresse: Klicken Sie auf den Link in der E-Mail, die wir Ihnen gesendet haben', hebrew: 'יש לאשר את כתובת הדוא״ל: לחצו על הקישור בהודעה ששלחנו אליכם', russian: 'Подтвердите адрес электронной почты: перейдите по ссылке в письме, которое мы вам отправили', chinese: '请确认您的电子邮件地址：点击我们发送给您的邮件中的链接', french: 'Veuillez confirmer votre adresse e-mail : cliquez sur le lien dans l\'e-mail que nous vous avons envoyé'};
+					return {english: 'Please confirm your email address: click the link in the email we sent you', dutch: 'Bevestig uw e-mailadres: klik op de link in de e-mail die we u hebben gestuurd', german: 'Bitte bestätigen Sie Ihre E-Mail-Adresse: Klicken Sie auf den Link in der E-Mail, die wir Ihnen gesendet haben', hebrew: 'יש לאשר את כתובת הדוא״ל: לחצו על הקישור בהודעה ששלחנו אליכם', russian: 'Подтвердите адрес электронной почты: перейдите по ссылке в письме, которое мы вам отправили', chinese: '请确认您的电子邮件地址：点击我们发送给您的邮件中的链接', french: 'Veuillez confirmer votre adresse e-mail : cliquez sur le lien dans l\'e-mail que nous vous avons envoyé', spanish: 'Confirme su dirección de correo electrónico: haga clic en el enlace del correo que le hemos enviado'};
 				case 'Active':
-					return {english: 'Active', dutch: 'Actief', german: 'Aktiv', hebrew: 'פעיל', russian: 'Активный', chinese: '活跃的', french: 'Actif'};
+					return {english: 'Active', dutch: 'Actief', german: 'Aktiv', hebrew: 'פעיל', russian: 'Активный', chinese: '活跃的', french: 'Actif', spanish: 'Activo'};
 				case 'AddNextBid':
 					var value = A2(_Gizra$circuit_bid$Amount$showAmountWithCurrencyText, _p4._0, _p4._1);
 					return {
@@ -34016,59 +34024,60 @@ var _Gizra$circuit_bid$Translate$translateString = F2(
 						hebrew: A2(_elm_lang$core$Basics_ops['++'], 'הוסף הצעה ', value),
 						russian: A2(_elm_lang$core$Basics_ops['++'], 'Сделать ставку ', value),
 						chinese: A2(_elm_lang$core$Basics_ops['++'], '出价 ', value),
-						french: A2(_elm_lang$core$Basics_ops['++'], 'Placer une offre ', value)
+						french: A2(_elm_lang$core$Basics_ops['++'], 'Placer une offre ', value),
+						spanish: A2(_elm_lang$core$Basics_ops['++'], 'Pujar ', value)
 					};
 				case 'Address':
-					return {english: 'Address', dutch: 'Adres', german: 'Adresse', hebrew: 'כתובת', russian: 'Адрес', chinese: '地址', french: 'Adresse'};
+					return {english: 'Address', dutch: 'Adres', german: 'Adresse', hebrew: 'כתובת', russian: 'Адрес', chinese: '地址', french: 'Adresse', spanish: 'Dirección'};
 				case 'AddressLine1':
-					return {english: 'Address 1', dutch: 'Adres 1', german: 'Adresse Zeile 1', hebrew: 'שורת כתובת 1', russian: 'Адрес 1', chinese: '地址1', french: 'Adresse ligne 1'};
+					return {english: 'Address 1', dutch: 'Adres 1', german: 'Adresse Zeile 1', hebrew: 'שורת כתובת 1', russian: 'Адрес 1', chinese: '地址1', french: 'Adresse ligne 1', spanish: 'Dirección 1'};
 				case 'AddressLine2':
-					return {english: 'Address 2', dutch: 'Adres 2', german: 'Adresse Zeile 1', hebrew: 'שורת כתובת 2', russian: 'Адрес 2', chinese: '地址2', french: 'Adresse ligne 2'};
+					return {english: 'Address 2', dutch: 'Adres 2', german: 'Adresse Zeile 1', hebrew: 'שורת כתובת 2', russian: 'Адрес 2', chinese: '地址2', french: 'Adresse ligne 2', spanish: 'Dirección 2'};
 				case 'Agent':
-					return {english: 'Agent', dutch: '', german: '', hebrew: '', russian: '', chinese: '', french: ''};
+					return {english: 'Agent', dutch: '', german: '', hebrew: '', russian: '', chinese: '', french: '', spanish: 'Agente'};
 				case 'AgentBidder':
-					return {english: 'Online agent', dutch: 'Autobod', german: 'Autogebot ', hebrew: 'סוכן חכם', russian: 'Онлайн-агент', chinese: '在线代理', french: 'Agent en ligne'};
+					return {english: 'Online agent', dutch: 'Autobod', german: 'Autogebot ', hebrew: 'סוכן חכם', russian: 'Онлайн-агент', chinese: '在线代理', french: 'Agent en ligne', spanish: 'Agente en línea'};
 				case 'AmountLimit':
 					var _p5 = _p4._0;
 					switch (_p5.ctor) {
 						case 'None':
-							return {english: 'None', dutch: 'Geen', german: 'Keiner', hebrew: 'ללא', russian: 'Отсутствует', chinese: '无', french: 'Aucun'};
+							return {english: 'None', dutch: 'Geen', german: 'Keiner', hebrew: 'ללא', russian: 'Отсутствует', chinese: '无', french: 'Aucun', spanish: 'Ninguno'};
 						case 'Regular':
 							var extracted = _Gizra$circuit_bid$Amount$extract(_p5._0);
 							var value = _elm_lang$core$Native_Utils.eq(extracted, 0) ? '' : _elm_lang$core$Basics$toString(extracted);
-							return {english: value, dutch: value, german: value, hebrew: value, russian: value, chinese: value, french: value};
+							return {english: value, dutch: value, german: value, hebrew: value, russian: value, chinese: value, french: value, spanish: value};
 						default:
-							return {english: 'Unlimited', dutch: 'Onbeperkt', german: 'Unlimited', hebrew: 'ללא הגבלה', russian: 'Неограниченно', chinese: '无限的', french: 'Illimité'};
+							return {english: 'Unlimited', dutch: 'Onbeperkt', german: 'Unlimited', hebrew: 'ללא הגבלה', russian: 'Неограниченно', chinese: '无限的', french: 'Illimité', spanish: 'Ilimitado'};
 					}
 				case 'AmountRestrictionLabel':
 					var _p6 = _p4._0;
 					switch (_p6.ctor) {
 						case 'None':
-							return {english: 'None', dutch: 'Geen', german: 'Keiner', hebrew: 'ללא', russian: 'Отсутствует', chinese: '无', french: 'Aucun'};
+							return {english: 'None', dutch: 'Geen', german: 'Keiner', hebrew: 'ללא', russian: 'Отсутствует', chinese: '无', french: 'Aucun', spanish: 'Ninguno'};
 						case 'Regular':
-							return {english: 'Up to', dutch: 'Tot', german: 'Bis zu', hebrew: 'עד', russian: 'До', chinese: '高达', french: 'Jusqu\'à'};
+							return {english: 'Up to', dutch: 'Tot', german: 'Bis zu', hebrew: 'עד', russian: 'До', chinese: '高达', french: 'Jusqu\'à', spanish: 'Hasta'};
 						default:
-							return {english: 'Unlimited', dutch: 'Onbeperkt', german: 'Unlimited', hebrew: 'ללא הגבלה', russian: 'Неограниченно', chinese: '无限的', french: 'Illimité'};
+							return {english: 'Unlimited', dutch: 'Onbeperkt', german: 'Unlimited', hebrew: 'ללא הגבלה', russian: 'Неограниченно', chinese: '无限的', french: 'Illimité', spanish: 'Ilimitado'};
 					}
 				case 'AuctioneerNotes':
-					return {english: 'Auctioneer Notes', dutch: 'Opmerkingen van veilingmeester', german: 'Auktionator Notizen', hebrew: 'הערות מנהל מכירה', russian: 'Примечания аукционера', chinese: '拍卖师备注', french: 'Notes de l\'enchérisseur'};
+					return {english: 'Auctioneer Notes', dutch: 'Opmerkingen van veilingmeester', german: 'Auktionator Notizen', hebrew: 'הערות מנהל מכירה', russian: 'Примечания аукционера', chinese: '拍卖师备注', french: 'Notes de l\'enchérisseur', spanish: 'Notas del subastador'};
 				case 'AutoClerkToggle':
-					return {english: 'Auto-Clerk', dutch: 'Auto-Clerk', german: 'Auto-Clerk', hebrew: 'מוכר אוטומטי', russian: 'Авто-клерк', chinese: '自动助手', french: 'Auto-Clerk'};
+					return {english: 'Auto-Clerk', dutch: 'Auto-Clerk', german: 'Auto-Clerk', hebrew: 'מוכר אוטומטי', russian: 'Авто-клерк', chinese: '自动助手', french: 'Auto-Clerk', spanish: 'Operador automático'};
 				case 'Archaeology':
-					return {english: 'Archaeology', dutch: 'Archeologie', german: 'Archaeology', hebrew: 'ארכיאולוגיה', russian: 'Археология', chinese: '考古学', french: 'Archéologie'};
+					return {english: 'Archaeology', dutch: 'Archeologie', german: 'Archaeology', hebrew: 'ארכיאולוגיה', russian: 'Археология', chinese: '考古学', french: 'Archéologie', spanish: 'Arqueología'};
 				case 'AuctioneerPage':
-					return {english: 'Auctioneer Page', dutch: 'Pagina veilingmeester', german: 'Auktionatorseite', hebrew: 'דף מנהלי מכירה', russian: 'Страница аукционера', chinese: '拍卖师页面', french: 'Page de l\'enchérisseur'};
+					return {english: 'Auctioneer Page', dutch: 'Pagina veilingmeester', german: 'Auktionatorseite', hebrew: 'דף מנהלי מכירה', russian: 'Страница аукционера', chinese: '拍卖师页面', french: 'Page de l\'enchérisseur', spanish: 'Página del subastador'};
 				case 'Bidder':
-					return {english: 'Bidder', dutch: 'Bieder', german: 'Bieter', hebrew: 'קונה', russian: 'Участник торгов', chinese: '出价者', french: 'Enchérisseur'};
+					return {english: 'Bidder', dutch: 'Bieder', german: 'Bieter', hebrew: 'קונה', russian: 'Участник торгов', chinese: '出价者', french: 'Enchérisseur', spanish: 'Pujador'};
 				case 'BidderLimit':
-					return {english: 'Personal Limit', dutch: 'Biederslimiet', german: 'Bieter-Limit', hebrew: 'הגבלה עצמית', russian: 'Лимит участника', chinese: '出价者限制', french: 'Limite de l\'enchérisseur'};
+					return {english: 'Personal Limit', dutch: 'Biederslimiet', german: 'Bieter-Limit', hebrew: 'הגבלה עצמית', russian: 'Лимит участника', chinese: '出价者限制', french: 'Limite de l\'enchérisseur', spanish: 'Límite personal'};
 				case 'BidderLimitDescription':
-					return {english: 'Set your own limit over the bids you will place.', dutch: 'Stel uw eigen limiet in op de biedingen die u plaatst.', german: 'Legen Sie ein eigenes Limit für die Gebote fest, die Sie platzieren.', hebrew: 'קבע את ההגבלה שלך להצעות אותן תגיש', russian: 'Установите свой собственный лимит для ставок, которые вы будете размещать.', chinese: '为您要放置的出价设置自己的限制。', french: 'Définissez votre propre limite pour les offres que vous allez placer.'};
+					return {english: 'Set your own limit over the bids you will place.', dutch: 'Stel uw eigen limiet in op de biedingen die u plaatst.', german: 'Legen Sie ein eigenes Limit für die Gebote fest, die Sie platzieren.', hebrew: 'קבע את ההגבלה שלך להצעות אותן תגיש', russian: 'Установите свой собственный лимит для ставок, которые вы будете размещать.', chinese: '为您要放置的出价设置自己的限制。', french: 'Définissez votre propre limite pour les offres que vous allez placer.', spanish: 'Establezca su propio límite para las pujas que realice.'};
 				case 'Bids':
-					return {english: 'Bids', dutch: 'Biedingen', german: 'Gebote', hebrew: 'הצעות', russian: 'Ставки', chinese: '出价', french: 'Enchères'};
+					return {english: 'Bids', dutch: 'Biedingen', german: 'Gebote', hebrew: 'הצעות', russian: 'Ставки', chinese: '出价', french: 'Enchères', spanish: 'Pujas'};
 				case 'BidAcceptedMessage':
 					var amountWithCurrency = A2(_Gizra$circuit_bid$Amount$showAmountWithCurrencyText, _p4._0, _p4._1);
-					return {english: amountWithCurrency, dutch: amountWithCurrency, german: amountWithCurrency, hebrew: amountWithCurrency, russian: amountWithCurrency, chinese: amountWithCurrency, french: amountWithCurrency};
+					return {english: amountWithCurrency, dutch: amountWithCurrency, german: amountWithCurrency, hebrew: amountWithCurrency, russian: amountWithCurrency, chinese: amountWithCurrency, french: amountWithCurrency, spanish: amountWithCurrency};
 				case 'BidAcceptedOwnMessage':
 					var amountWithCurrency = A2(_Gizra$circuit_bid$Amount$showAmountWithCurrencyText, _p4._0, _p4._1);
 					return {
@@ -34099,7 +34108,11 @@ var _Gizra$circuit_bid$Translate$translateString = F2(
 						chinese: A2(
 							_elm_lang$core$Basics_ops['++'],
 							'您的 ',
-							A2(_elm_lang$core$Basics_ops['++'], amountWithCurrency, ' 出价已接受'))
+							A2(_elm_lang$core$Basics_ops['++'], amountWithCurrency, ' 出价已接受')),
+						spanish: A2(
+							_elm_lang$core$Basics_ops['++'],
+							'Su puja de ',
+							A2(_elm_lang$core$Basics_ops['++'], amountWithCurrency, ' ha sido aceptada'))
 					};
 				case 'BidChangedToFloorMessage':
 					var amountWithCurrency = A2(_Gizra$circuit_bid$Amount$showAmountWithCurrencyText, _p4._0, _p4._1);
@@ -34110,7 +34123,8 @@ var _Gizra$circuit_bid$Translate$translateString = F2(
 						hebrew: A2(_elm_lang$core$Basics_ops['++'], amountWithCurrency, ' הועבר לחדר'),
 						russian: A2(_elm_lang$core$Basics_ops['++'], amountWithCurrency, ' передано в зал'),
 						chinese: A2(_elm_lang$core$Basics_ops['++'], amountWithCurrency, ' 出价授予现场'),
-						french: A2(_elm_lang$core$Basics_ops['++'], amountWithCurrency, ' offre attribuée sur place')
+						french: A2(_elm_lang$core$Basics_ops['++'], amountWithCurrency, ' offre attribuée sur place'),
+						spanish: A2(_elm_lang$core$Basics_ops['++'], amountWithCurrency, ': puja adjudicada a la sala')
 					};
 				case 'BidChangedToFloorOwnMessage':
 					var amountWithCurrency = A2(_Gizra$circuit_bid$Amount$showAmountWithCurrencyText, _p4._0, _p4._1);
@@ -34142,7 +34156,11 @@ var _Gizra$circuit_bid$Translate$translateString = F2(
 						french: A2(
 							_elm_lang$core$Basics_ops['++'],
 							'Votre offre de ',
-							A2(_elm_lang$core$Basics_ops['++'], amountWithCurrency, ' attribuée sur place'))
+							A2(_elm_lang$core$Basics_ops['++'], amountWithCurrency, ' attribuée sur place')),
+						spanish: A2(
+							_elm_lang$core$Basics_ops['++'],
+							'Su puja de ',
+							A2(_elm_lang$core$Basics_ops['++'], amountWithCurrency, ' ha sido adjudicada a la sala'))
 					};
 				case 'BidDeletedMessage':
 					var amountWithCurrency = A2(_Gizra$circuit_bid$Amount$showAmountWithCurrencyText, _p4._0, _p4._1);
@@ -34174,7 +34192,11 @@ var _Gizra$circuit_bid$Translate$translateString = F2(
 						french: A2(
 							_elm_lang$core$Basics_ops['++'],
 							'Offre de ',
-							A2(_elm_lang$core$Basics_ops['++'], amountWithCurrency, ' annulée'))
+							A2(_elm_lang$core$Basics_ops['++'], amountWithCurrency, ' annulée')),
+						spanish: A2(
+							_elm_lang$core$Basics_ops['++'],
+							'Puja de ',
+							A2(_elm_lang$core$Basics_ops['++'], amountWithCurrency, ' cancelada'))
 					};
 				case 'BidDeletedOwnMessage':
 					var amountWithCurrency = A2(_Gizra$circuit_bid$Amount$showAmountWithCurrencyText, _p4._0, _p4._1);
@@ -34206,7 +34228,11 @@ var _Gizra$circuit_bid$Translate$translateString = F2(
 						french: A2(
 							_elm_lang$core$Basics_ops['++'],
 							'Votre offre de ',
-							A2(_elm_lang$core$Basics_ops['++'], amountWithCurrency, ' annulée'))
+							A2(_elm_lang$core$Basics_ops['++'], amountWithCurrency, ' annulée')),
+						spanish: A2(
+							_elm_lang$core$Basics_ops['++'],
+							'Su puja de ',
+							A2(_elm_lang$core$Basics_ops['++'], amountWithCurrency, ' ha sido cancelada'))
 					};
 				case 'BidRejectedBidderMaxOwnMessage':
 					var amountWithCurrency = A2(_Gizra$circuit_bid$Amount$showAmountWithCurrencyText, _p4._0, _p4._1);
@@ -34238,7 +34264,11 @@ var _Gizra$circuit_bid$Translate$translateString = F2(
 						french: A2(
 							_elm_lang$core$Basics_ops['++'],
 							'Votre offre de ',
-							A2(_elm_lang$core$Basics_ops['++'], amountWithCurrency, ' refusée — limite dépassée'))
+							A2(_elm_lang$core$Basics_ops['++'], amountWithCurrency, ' refusée — limite dépassée')),
+						spanish: A2(
+							_elm_lang$core$Basics_ops['++'],
+							'Su puja de ',
+							A2(_elm_lang$core$Basics_ops['++'], amountWithCurrency, ' rechazada: supera su máximo'))
 					};
 				case 'BidRejectedCreditLimitOwnMessage':
 					var amountWithCurrency = A2(_Gizra$circuit_bid$Amount$showAmountWithCurrencyText, _p4._0, _p4._1);
@@ -34270,7 +34300,11 @@ var _Gizra$circuit_bid$Translate$translateString = F2(
 						french: A2(
 							_elm_lang$core$Basics_ops['++'],
 							'Votre offre de ',
-							A2(_elm_lang$core$Basics_ops['++'], amountWithCurrency, ' refusée — plafond dépassé'))
+							A2(_elm_lang$core$Basics_ops['++'], amountWithCurrency, ' refusée — plafond dépassé')),
+						spanish: A2(
+							_elm_lang$core$Basics_ops['++'],
+							'Su puja de ',
+							A2(_elm_lang$core$Basics_ops['++'], amountWithCurrency, ' rechazada: supera el límite de puja'))
 					};
 				case 'BidRejectedMessage':
 					var amountWithCurrency = A2(_Gizra$circuit_bid$Amount$showAmountWithCurrencyText, _p4._0, _p4._1);
@@ -34302,7 +34336,11 @@ var _Gizra$circuit_bid$Translate$translateString = F2(
 						french: A2(
 							_elm_lang$core$Basics_ops['++'],
 							'Offre de ',
-							A2(_elm_lang$core$Basics_ops['++'], amountWithCurrency, ' rejetée'))
+							A2(_elm_lang$core$Basics_ops['++'], amountWithCurrency, ' rejetée')),
+						spanish: A2(
+							_elm_lang$core$Basics_ops['++'],
+							'Puja de ',
+							A2(_elm_lang$core$Basics_ops['++'], amountWithCurrency, ' rechazada'))
 					};
 				case 'BidRejectedOwnMessage':
 					var amountWithCurrency = A2(_Gizra$circuit_bid$Amount$showAmountWithCurrencyText, _p4._0, _p4._1);
@@ -34334,7 +34372,11 @@ var _Gizra$circuit_bid$Translate$translateString = F2(
 						french: A2(
 							_elm_lang$core$Basics_ops['++'],
 							'Votre offre de ',
-							A2(_elm_lang$core$Basics_ops['++'], amountWithCurrency, ' refusée'))
+							A2(_elm_lang$core$Basics_ops['++'], amountWithCurrency, ' refusée')),
+						spanish: A2(
+							_elm_lang$core$Basics_ops['++'],
+							'Su puja de ',
+							A2(_elm_lang$core$Basics_ops['++'], amountWithCurrency, ' ha sido rechazada'))
 					};
 				case 'BidRejectedDuplicateAmountMessage':
 					var amountWithCurrency = A2(_Gizra$circuit_bid$Amount$showAmountWithCurrencyText, _p4._0, _p4._1);
@@ -34366,7 +34408,11 @@ var _Gizra$circuit_bid$Translate$translateString = F2(
 						french: A2(
 							_elm_lang$core$Basics_ops['++'],
 							'Votre offre de ',
-							A2(_elm_lang$core$Basics_ops['++'], amountWithCurrency, ' rejetée — montant en double'))
+							A2(_elm_lang$core$Basics_ops['++'], amountWithCurrency, ' rejetée — montant en double')),
+						spanish: A2(
+							_elm_lang$core$Basics_ops['++'],
+							'Su puja de ',
+							A2(_elm_lang$core$Basics_ops['++'], amountWithCurrency, ' rechazada: importe duplicado'))
 					};
 				case 'BidOutbidMessage':
 					var amountWithCurrency = A2(_Gizra$circuit_bid$Amount$showAmountWithCurrencyText, _p4._0, _p4._1);
@@ -34377,7 +34423,8 @@ var _Gizra$circuit_bid$Translate$translateString = F2(
 						hebrew: A2(_elm_lang$core$Basics_ops['++'], amountWithCurrency, ' נדחתה ע\"י הצעה מראש'),
 						russian: A2(_elm_lang$core$Basics_ops['++'], amountWithCurrency, ' перебита по книге'),
 						chinese: A2(_elm_lang$core$Basics_ops['++'], amountWithCurrency, ' 被书面出价超过'),
-						french: A2(_elm_lang$core$Basics_ops['++'], amountWithCurrency, ' surenchérie par offre sur le livre')
+						french: A2(_elm_lang$core$Basics_ops['++'], amountWithCurrency, ' surenchérie par offre sur le livre'),
+						spanish: A2(_elm_lang$core$Basics_ops['++'], amountWithCurrency, ' superada por una puja del libro')
 					};
 				case 'BidOutbidOwnMessage':
 					var amountWithCurrency = A2(_Gizra$circuit_bid$Amount$showAmountWithCurrencyText, _p4._0, _p4._1);
@@ -34409,24 +34456,28 @@ var _Gizra$circuit_bid$Translate$translateString = F2(
 						french: A2(
 							_elm_lang$core$Basics_ops['++'],
 							'Votre ',
-							A2(_elm_lang$core$Basics_ops['++'], amountWithCurrency, ' surenchérie'))
+							A2(_elm_lang$core$Basics_ops['++'], amountWithCurrency, ' surenchérie')),
+						spanish: A2(
+							_elm_lang$core$Basics_ops['++'],
+							'Su puja de ',
+							A2(_elm_lang$core$Basics_ops['++'], amountWithCurrency, ' ha sido superada'))
 					};
 				case 'BidsLimit':
-					return {english: 'Bids Limit', dutch: 'Biedingslimiet', german: 'Kreditlimit', hebrew: 'הגבלת הצעות', russian: 'Лимит ставок', chinese: '出价限制', french: 'Limite des offres'};
+					return {english: 'Bids Limit', dutch: 'Biedingslimiet', german: 'Kreditlimit', hebrew: 'הגבלת הצעות', russian: 'Лимит ставок', chinese: '出价限制', french: 'Limite des offres', spanish: 'Límite de pujas'};
 				case 'BidsLimitExplanation':
-					return {english: '(maximum amount allowed for bidding for each sale)', dutch: '(maximumbedrag dat voor elke veiling mag worden geboden)', german: 'Kreditlimit', hebrew: 'סכום מקסימלי של הצעות בכל מכירה', russian: '(максимальная сумма для ставок на каждой продаже)', chinese: '（每次拍卖的最大出价金额）', french: '(montant maximum autorisé pour les enchères pour chaque vente)'};
+					return {english: '(maximum amount allowed for bidding for each sale)', dutch: '(maximumbedrag dat voor elke veiling mag worden geboden)', german: 'Kreditlimit', hebrew: 'סכום מקסימלי של הצעות בכל מכירה', russian: '(максимальная сумма для ставок на каждой продаже)', chinese: '（每次拍卖的最大出价金额）', french: '(montant maximum autorisé pour les enchères pour chaque vente)', spanish: '(importe máximo permitido para pujar en cada subasta)'};
 				case 'BidStep':
-					return {english: 'Bid step', dutch: 'Biedstap', german: 'Gebotsstufen', hebrew: 'מדרגת הצעת מחיר', russian: 'Шаг ставки', chinese: '出价步骤', french: 'Pas de l\'offre'};
+					return {english: 'Bid step', dutch: 'Biedstap', german: 'Gebotsstufen', hebrew: 'מדרגת הצעת מחיר', russian: 'Шаг ставки', chinese: '出价步骤', french: 'Pas de l\'offre', spanish: 'Incremento de puja'};
 				case 'BidStepAmount':
-					return {english: 'Amount', dutch: 'Hoeveelheid', german: 'Gebot', hebrew: 'סכום', russian: 'Сумма', chinese: '金额', french: 'Montant'};
+					return {english: 'Amount', dutch: 'Hoeveelheid', german: 'Gebot', hebrew: 'סכום', russian: 'Сумма', chinese: '金额', french: 'Montant', spanish: 'Importe'};
 				case 'BidStepFrom':
-					return {english: 'From', dutch: 'Van', german: 'von', hebrew: 'מסכום', russian: 'От', chinese: '从', french: 'De'};
+					return {english: 'From', dutch: 'Van', german: 'von', hebrew: 'מסכום', russian: 'От', chinese: '从', french: 'De', spanish: 'Desde'};
 				case 'Book':
-					return {english: 'Book', dutch: 'Boek', german: 'Buchgebot', hebrew: 'הצעה מראש', russian: 'Книга', chinese: '书', french: 'Livre'};
+					return {english: 'Book', dutch: 'Boek', german: 'Buchgebot', hebrew: 'הצעה מראש', russian: 'Книга', chinese: '书', french: 'Livre', spanish: 'Libro'};
 				case 'BookBids':
-					return {english: 'Book bids', dutch: 'Boek biedingen', german: 'Buchgebote', hebrew: 'הצעות מראש', russian: 'Ставки по книге', chinese: '书面出价', french: 'Offres sur le livre'};
+					return {english: 'Book bids', dutch: 'Boek biedingen', german: 'Buchgebote', hebrew: 'הצעות מראש', russian: 'Ставки по книге', chinese: '书面出价', french: 'Offres sur le livre', spanish: 'Pujas del libro'};
 				case 'BuyNow':
-					return {english: 'Buy Now', dutch: 'Nu kopen', german: 'Jetzt kaufen', hebrew: 'קנה עכשיו', russian: 'Купить сейчас', chinese: '立即购买', french: 'Acheter maintenant'};
+					return {english: 'Buy Now', dutch: 'Nu kopen', german: 'Jetzt kaufen', hebrew: 'קנה עכשיו', russian: 'Купить сейчас', chinese: '立即购买', french: 'Acheter maintenant', spanish: 'Comprar ahora'};
 				case 'BrowserOutdatedWarning':
 					var browserInfo = A2(
 						_elm_lang$core$Basics_ops['++'],
@@ -34460,42 +34511,46 @@ var _Gizra$circuit_bid$Translate$translateString = F2(
 						french: A2(
 							_elm_lang$core$Basics_ops['++'],
 							'Votre navigateur (',
-							A2(_elm_lang$core$Basics_ops['++'], browserInfo, ') est obsolète et peut ne pas prendre en charge toutes les fonctionnalités d\'enchères. Veuillez mettre à jour votre navigateur pour une meilleure expérience. Si vous rencontrez des problèmes, essayez d\'actualiser la page ou contactez notre bureau pour obtenir de l\'aide pour placer des enchères.'))
+							A2(_elm_lang$core$Basics_ops['++'], browserInfo, ') est obsolète et peut ne pas prendre en charge toutes les fonctionnalités d\'enchères. Veuillez mettre à jour votre navigateur pour une meilleure expérience. Si vous rencontrez des problèmes, essayez d\'actualiser la page ou contactez notre bureau pour obtenir de l\'aide pour placer des enchères.')),
+						spanish: A2(
+							_elm_lang$core$Basics_ops['++'],
+							'Su navegador (',
+							A2(_elm_lang$core$Basics_ops['++'], browserInfo, ') está desactualizado y puede que no sea compatible con todas las funciones de la subasta. Actualice su navegador para disfrutar de la mejor experiencia. Si tiene algún problema, pruebe a recargar la página o póngase en contacto con nuestra oficina para que le ayudemos a pujar.'))
 					};
 				case 'CallRequests':
-					return {english: 'Call Requests', dutch: 'Oproepverzoeken', german: 'Anrufanfragen', hebrew: 'בקשות שיחה', russian: 'Запросы на звонок', chinese: '呼叫请求', french: 'Demandes d\'appel'};
+					return {english: 'Call Requests', dutch: 'Oproepverzoeken', german: 'Anrufanfragen', hebrew: 'בקשות שיחה', russian: 'Запросы на звонок', chinese: '呼叫请求', french: 'Demandes d\'appel', spanish: 'Solicitudes de llamada'};
 				case 'Cancel':
-					return {english: 'Cancel', dutch: 'Annuleren', german: 'Abbrechen', hebrew: 'בטל', russian: 'Отмена', chinese: '取消', french: 'Annuler'};
+					return {english: 'Cancel', dutch: 'Annuleren', german: 'Abbrechen', hebrew: 'בטל', russian: 'Отмена', chinese: '取消', french: 'Annuler', spanish: 'Cancelar'};
 				case 'ChangeBidAmount':
-					return {english: 'Change bid amount', dutch: 'Biedingsbedrag wijzigen', german: 'Gebot ändern', hebrew: 'שנה', russian: 'Изменить сумму ставки', chinese: '更改出价金额', french: 'Changer le montant de l\'offre'};
+					return {english: 'Change bid amount', dutch: 'Biedingsbedrag wijzigen', german: 'Gebot ändern', hebrew: 'שנה', russian: 'Изменить сумму ставки', chinese: '更改出价金额', french: 'Changer le montant de l\'offre', spanish: 'Cambiar el importe de la puja'};
 				case 'ChangeBidStep':
-					return {english: 'Step', dutch: 'Stap', german: 'Gebotsschritt', hebrew: 'מדרגת הצעה', russian: 'Шаг', chinese: '步骤', french: 'Étape'};
+					return {english: 'Step', dutch: 'Stap', german: 'Gebotsschritt', hebrew: 'מדרגת הצעה', russian: 'Шаг', chinese: '步骤', french: 'Étape', spanish: 'Incremento'};
 				case 'ChangeOpeningPrice':
-					return {english: 'Change Opening Price ', dutch: 'Wijziging Inzet', german: 'Ausruf aktualisieren ', hebrew: ' עדכן מחיר פתיחה', russian: 'Изменить начальную цену', chinese: '更改开盘价', french: 'Changer le prix d\'ouverture'};
+					return {english: 'Change Opening Price ', dutch: 'Wijziging Inzet', german: 'Ausruf aktualisieren ', hebrew: ' עדכן מחיר פתיחה', russian: 'Изменить начальную цену', chinese: '更改开盘价', french: 'Changer le prix d\'ouverture', spanish: 'Cambiar el precio de salida '};
 				case 'ChangePassword':
-					return {english: 'Change password', dutch: 'Verander wachtwoord', german: 'Passwort ändern', hebrew: 'שנה סיסמא', russian: 'Изменить пароль', chinese: '更改密码', french: 'Changer le mot de passe'};
+					return {english: 'Change password', dutch: 'Verander wachtwoord', german: 'Passwort ändern', hebrew: 'שנה סיסמא', russian: 'Изменить пароль', chinese: '更改密码', french: 'Changer le mot de passe', spanish: 'Cambiar contraseña'};
 				case 'City':
-					return {english: 'City', dutch: 'Stad', german: 'Stadt', hebrew: 'עיר', russian: 'Город', chinese: '城市', french: 'Ville'};
+					return {english: 'City', dutch: 'Stad', german: 'Stadt', hebrew: 'עיר', russian: 'Город', chinese: '城市', french: 'Ville', spanish: 'Ciudad'};
 				case 'ClerkPage':
-					return {english: 'Clerk Page', dutch: 'Winkelbediendepagina', german: 'AuctionHelper', hebrew: 'דף מוכר', russian: 'Страница клерка', chinese: '职员页面', french: 'Page du commis'};
+					return {english: 'Clerk Page', dutch: 'Winkelbediendepagina', german: 'AuctionHelper', hebrew: 'דף מוכר', russian: 'Страница клерка', chinese: '职员页面', french: 'Page du commis', spanish: 'Página del operador'};
 				case 'CloseWithdrawnLot':
-					return {english: 'Close lot & move to next', dutch: 'Kavel sluiten & verder naar volgende', german: 'Los schließen & zum nächsten', hebrew: 'סגור פריט והמשך לבא', russian: 'Закрыть лот и перейти к следующему', chinese: '结束此批次并前往下一个', french: 'Clôturer le lot et passer au suivant'};
+					return {english: 'Close lot & move to next', dutch: 'Kavel sluiten & verder naar volgende', german: 'Los schließen & zum nächsten', hebrew: 'סגור פריט והמשך לבא', russian: 'Закрыть лот и перейти к следующему', chinese: '结束此批次并前往下一个', french: 'Clôturer le lot et passer au suivant', spanish: 'Cerrar el lote y pasar al siguiente'};
 				case 'Closed':
-					return {english: 'Closed', dutch: 'Gesloten', german: 'geschlossen', hebrew: 'סגור', russian: 'Закрыто', chinese: '已关闭', french: 'Fermé'};
+					return {english: 'Closed', dutch: 'Gesloten', german: 'geschlossen', hebrew: 'סגור', russian: 'Закрыто', chinese: '已关闭', french: 'Fermé', spanish: 'Cerrado'};
 				case 'ClosedEnded':
-					return {english: 'Closed - auction ended', dutch: 'Gesloten - veiling afgelopen', german: 'geschlossen - Die Auktion ist beendet', hebrew: 'מכירה הסתיימה', russian: 'Закрыто - аукцион завершен', chinese: '已结束 - 拍卖结束', french: 'Fermé - vente aux enchères terminée'};
+					return {english: 'Closed - auction ended', dutch: 'Gesloten - veiling afgelopen', german: 'geschlossen - Die Auktion ist beendet', hebrew: 'מכירה הסתיימה', russian: 'Закрыто - аукцион завершен', chinese: '已结束 - 拍卖结束', french: 'Fermé - vente aux enchères terminée', spanish: 'Cerrada - subasta finalizada'};
 				case 'ClosedNotStarted':
-					return {english: 'Closed - not started', dutch: 'Gesloten - niet gestart', german: 'geschlossen - die Auktion hat noch nicht angefangen', hebrew: 'מכירה סגורה - טרם התחילה', russian: 'Закрыто - не началось', chinese: '已关闭 - 未开始', french: 'Fermé - pas commencé'};
+					return {english: 'Closed - not started', dutch: 'Gesloten - niet gestart', german: 'geschlossen - die Auktion hat noch nicht angefangen', hebrew: 'מכירה סגורה - טרם התחילה', russian: 'Закрыто - не началось', chinese: '已关闭 - 未开始', french: 'Fermé - pas commencé', spanish: 'Cerrada - no iniciada'};
 				case 'ClosedItems':
-					return {english: 'Closed Items', dutch: 'Gesloten kavels', german: 'beendete Lose', hebrew: 'פריטים סגורים', russian: 'Закрытые лоты', chinese: '已关闭的物品', french: 'Articles fermés'};
+					return {english: 'Closed Items', dutch: 'Gesloten kavels', german: 'beendete Lose', hebrew: 'פריטים סגורים', russian: 'Закрытые лоты', chinese: '已关闭的物品', french: 'Articles fermés', spanish: 'Lotes cerrados'};
 				case 'Israeliana':
-					return {english: 'Israeliana', dutch: 'Israeliana', german: 'Israeliana', hebrew: 'ישראלינה', russian: 'Израилиана', chinese: '以色列艺术品', french: 'Israéliana'};
+					return {english: 'Israeliana', dutch: 'Israeliana', german: 'Israeliana', hebrew: 'ישראלינה', russian: 'Израилиана', chinese: '以色列艺术品', french: 'Israéliana', spanish: 'Israeliana'};
 				case 'ConfirmPassword':
-					return {english: 'Confirm password', dutch: 'Bevestig wachtwoord', german: 'Passwort bestätigen', hebrew: 'אישור סיסמא', russian: 'Подтвердите пароль', chinese: '确认密码', french: 'Confirmer le mot de passe'};
+					return {english: 'Confirm password', dutch: 'Bevestig wachtwoord', german: 'Passwort bestätigen', hebrew: 'אישור סיסמא', russian: 'Подтвердите пароль', chinese: '确认密码', french: 'Confirmer le mot de passe', spanish: 'Confirmar contraseña'};
 				case 'ClearMessageStream':
-					return {english: 'Clear message stream', dutch: 'Berichtenstroom wissen', german: 'Nachrichtenverlauf leeren', hebrew: 'נקה את זרם ההודעות', russian: 'Очистить ленту сообщений', chinese: '清除消息流', french: 'Effacer le flux de messages'};
+					return {english: 'Clear message stream', dutch: 'Berichtenstroom wissen', german: 'Nachrichtenverlauf leeren', hebrew: 'נקה את זרם ההודעות', russian: 'Очистить ленту сообщений', chinese: '清除消息流', french: 'Effacer le flux de messages', spanish: 'Vaciar el flujo de mensajes'};
 				case 'Connected':
-					return {english: 'Connected', dutch: 'Verbonden', german: 'Verbunden', hebrew: 'מחובר', russian: 'Подключено', chinese: '已连接', french: 'Connecté'};
+					return {english: 'Connected', dutch: 'Verbonden', german: 'Verbunden', hebrew: 'מחובר', russian: 'Подключено', chinese: '已连接', french: 'Connecté', spanish: 'Conectado'};
 				case 'ConnectedUsers':
 					var countText = A2(
 						_elm_lang$core$Basics_ops['++'],
@@ -34511,31 +34566,32 @@ var _Gizra$circuit_bid$Translate$translateString = F2(
 						hebrew: A2(_elm_lang$core$Basics_ops['++'], 'משתמשים מחוברים ', countText),
 						russian: A2(_elm_lang$core$Basics_ops['++'], 'Подключенные пользователи ', countText),
 						chinese: A2(_elm_lang$core$Basics_ops['++'], '已连接的用户 ', countText),
-						french: A2(_elm_lang$core$Basics_ops['++'], 'Utilisateurs connectés ', countText)
+						french: A2(_elm_lang$core$Basics_ops['++'], 'Utilisateurs connectés ', countText),
+						spanish: A2(_elm_lang$core$Basics_ops['++'], 'Usuarios conectados ', countText)
 					};
 				case 'SearchConnectedUsers':
-					return {english: 'Name or number', dutch: 'Naam of nummer', german: 'Name oder Nummer', hebrew: 'שם או מספר', russian: 'Имя или номер', chinese: '姓名或号码', french: 'Nom ou numéro'};
+					return {english: 'Name or number', dutch: 'Naam of nummer', german: 'Name oder Nummer', hebrew: 'שם או מספר', russian: 'Имя или номер', chinese: '姓名或号码', french: 'Nom ou numéro', spanish: 'Nombre o número'};
 				case 'Country':
-					return {english: 'Country', dutch: 'Land', german: 'Land', hebrew: 'ארץ', russian: 'Страна', chinese: '国家', french: 'Pays'};
+					return {english: 'Country', dutch: 'Land', german: 'Land', hebrew: 'ארץ', russian: 'Страна', chinese: '国家', french: 'Pays', spanish: 'País'};
 				case 'CountryName':
 					return _Gizra$circuit_bid$Translate$translateCountry(_p4._0);
 				case 'CreateAccount':
-					return {english: 'Create an account', dutch: 'Account aanmaken', german: 'Ein Konto erstellen', hebrew: 'פתיחת חשבון', russian: 'Создать учетную запись', chinese: '创建帐户', french: 'Créer un compte'};
+					return {english: 'Create an account', dutch: 'Account aanmaken', german: 'Ein Konto erstellen', hebrew: 'פתיחת חשבון', russian: 'Создать учетную запись', chinese: '创建帐户', french: 'Créer un compte', spanish: 'Crear una cuenta'};
 				case 'CreditRequest':
-					return {english: 'Bidding Limit request for Online Live Bidding', dutch: 'Kredietaanvraag voor online live bieden', german: 'Limitanfrage für das Online-Live-Bieten', hebrew: 'בקש אשראי', russian: 'Запрос на кредит для онлайн-ставок', chinese: '在线直播竞标的信用要求', french: 'Demande de crédit pour les enchères en ligne en direct'};
+					return {english: 'Bidding Limit request for Online Live Bidding', dutch: 'Kredietaanvraag voor online live bieden', german: 'Limitanfrage für das Online-Live-Bieten', hebrew: 'בקש אשראי', russian: 'Запрос на кредит для онлайн-ставок', chinese: '在线直播竞标的信用要求', french: 'Demande de crédit pour les enchères en ligne en direct', spanish: 'Solicitud de límite de puja para la subasta en vivo en línea'};
 				case 'CreditRequests':
-					return {english: 'Bidding Limit Requests', dutch: '', german: '', hebrew: '', russian: '', chinese: '', french: ''};
+					return {english: 'Bidding Limit Requests', dutch: '', german: '', hebrew: '', russian: '', chinese: '', french: '', spanish: 'Solicitudes de límite de puja'};
 				case 'CreditRequestDescription':
-					return {english: 'Enter the amount you want set as Bidding Limit for the online live bidding. Once this limit is reached during the live auction you are not able to place further bids.', dutch: 'Voer het bedrag in dat u wilt instellen als tegoed voor het online live bieden. Zodra deze limiet is bereikt tijdens de live veiling, kunt u niet meer bieden.', german: 'Geben Sie die Summe ein, für die Sie voraussichtlich während der Online-Live-Auktion bieten werden. Sobald dieses Limit während der Online-Live-Auktion erreicht wird, können Sie keine weiteren Gebote mehr abgeben.', hebrew: 'הכנס את הסכום אותו תרצה כאשראי ממנהל המכירה.', russian: 'Введите сумму, которую вы хотите установить в качестве кредита для онлайн-ставок в реальном времени. Как только это ограничение будет достигнуто во время аукциона, вы не сможете делать дальнейшие ставки.', chinese: '请输入您希望设置为在线实时竞标的信用额度。在实时拍卖中达到此限额后，您将无法再进一步出价。', french: 'Entrez le montant que vous souhaitez définir comme crédit pour les enchères en direct en ligne. Une fois cette limite atteinte lors de la vente aux enchères en direct, vous ne pourrez plus enchérir.'};
+					return {english: 'Enter the amount you want set as Bidding Limit for the online live bidding. Once this limit is reached during the live auction you are not able to place further bids.', dutch: 'Voer het bedrag in dat u wilt instellen als tegoed voor het online live bieden. Zodra deze limiet is bereikt tijdens de live veiling, kunt u niet meer bieden.', german: 'Geben Sie die Summe ein, für die Sie voraussichtlich während der Online-Live-Auktion bieten werden. Sobald dieses Limit während der Online-Live-Auktion erreicht wird, können Sie keine weiteren Gebote mehr abgeben.', hebrew: 'הכנס את הסכום אותו תרצה כאשראי ממנהל המכירה.', russian: 'Введите сумму, которую вы хотите установить в качестве кредита для онлайн-ставок в реальном времени. Как только это ограничение будет достигнуто во время аукциона, вы не сможете делать дальнейшие ставки.', chinese: '请输入您希望设置为在线实时竞标的信用额度。在实时拍卖中达到此限额后，您将无法再进一步出价。', french: 'Entrez le montant que vous souhaitez définir comme crédit pour les enchères en direct en ligne. Une fois cette limite atteinte lors de la vente aux enchères en direct, vous ne pourrez plus enchérir.', spanish: 'Introduzca el importe que desea establecer como límite de puja para la subasta en vivo en línea. Una vez alcanzado este límite durante la subasta en vivo, no podrá realizar más pujas.'};
 				case 'CreditRequestPending':
-					return {english: 'Thank you very much for your request. We\'ll check it out immediately. ', dutch: 'Hartelijk dank voor uw verzoek. We gaan het meteen bekijken.', german: 'Vielen Dank für die Beantragung des Kredit-Limits. Wir werden es umgehend prüfen.', hebrew: 'תודה על בקשתך, נבדוק את הבקשה מיידית', russian: 'Большое спасибо за ваш запрос. Мы немедленно его рассмотрим.', chinese: '感谢您的请求，我们会立即查看。', french: 'Merci beaucoup pour votre demande. Nous l\'examinerons immédiatement.'};
+					return {english: 'Thank you very much for your request. We\'ll check it out immediately. ', dutch: 'Hartelijk dank voor uw verzoek. We gaan het meteen bekijken.', german: 'Vielen Dank für die Beantragung des Kredit-Limits. Wir werden es umgehend prüfen.', hebrew: 'תודה על בקשתך, נבדוק את הבקשה מיידית', russian: 'Большое спасибо за ваш запрос. Мы немедленно его рассмотрим.', chinese: '感谢您的请求，我们会立即查看。', french: 'Merci beaucoup pour votre demande. Nous l\'examinerons immédiatement.', spanish: 'Muchas gracias por su solicitud. La revisaremos de inmediato. '};
 				case 'CreditUnlimited':
-					return {english: 'You have unlimited Bidding Limit.', dutch: 'Je hebt onbeperkt tegoed', german: 'Sie haben unbegrenzten Kredit', hebrew: 'יש לך אשראי ללא הגבלה', russian: 'У вас неограниченный кредит.', chinese: '您有无限的信用额度。', french: 'Vous avez un crédit illimité.'};
+					return {english: 'You have unlimited Bidding Limit.', dutch: 'Je hebt onbeperkt tegoed', german: 'Sie haben unbegrenzten Kredit', hebrew: 'יש לך אשראי ללא הגבלה', russian: 'У вас неограниченный кредит.', chinese: '您有无限的信用额度。', french: 'Vous avez un crédit illimité.', spanish: 'Su límite de puja es ilimitado.'};
 				case 'CurrentCredit':
 					var _p7 = _p4._0;
 					switch (_p7.ctor) {
 						case 'None':
-							return {english: 'No Bidding Limit', dutch: 'Geen krediet', german: 'Kein Kredit', hebrew: 'אין אשראי', russian: 'У вас нет кредита', chinese: '您没有信用额度', french: 'Vous n\'avez pas de crédit'};
+							return {english: 'No Bidding Limit', dutch: 'Geen krediet', german: 'Kein Kredit', hebrew: 'אין אשראי', russian: 'У вас нет кредита', chinese: '您没有信用额度', french: 'Vous n\'avez pas de crédit', spanish: 'Sin límite de puja'};
 						case 'Regular':
 							var value = A2(_Gizra$circuit_bid$Amount$showAmountWithCurrencyText, _p7._0, _p4._1);
 							return {
@@ -34545,10 +34601,11 @@ var _Gizra$circuit_bid$Translate$translateString = F2(
 								hebrew: A2(_elm_lang$core$Basics_ops['++'], 'האשראי שלך הוא ', value),
 								russian: A2(_elm_lang$core$Basics_ops['++'], 'Ваш текущий кредит составляет ', value),
 								chinese: A2(_elm_lang$core$Basics_ops['++'], '您当前的信用额度为 ', value),
-								french: A2(_elm_lang$core$Basics_ops['++'], 'Votre crédit actuel est de ', value)
+								french: A2(_elm_lang$core$Basics_ops['++'], 'Votre crédit actuel est de ', value),
+								spanish: A2(_elm_lang$core$Basics_ops['++'], 'Su límite de puja actual es ', value)
 							};
 						default:
-							return {english: 'Your current Bidding Limit is unlimited', dutch: 'Uw huidige tegoed is onbeperkt', german: 'Ihr aktuelles Guthaben ist unbegrenzt', hebrew: 'האשראי שלך הוא ללא הגבלה', russian: 'Ваш текущий кредит неограничен', chinese: '您当前的信用额度是无限的', french: 'Votre crédit actuel est illimité'};
+							return {english: 'Your current Bidding Limit is unlimited', dutch: 'Uw huidige tegoed is onbeperkt', german: 'Ihr aktuelles Guthaben ist unbegrenzt', hebrew: 'האשראי שלך הוא ללא הגבלה', russian: 'Ваш текущий кредит неограничен', chinese: '您当前的信用额度是无限的', french: 'Votre crédit actuel est illimité', spanish: 'Su límite de puja actual es ilimitado'};
 					}
 				case 'CurrentCreditAndPending':
 					var _p9 = _p4._2;
@@ -34599,23 +34656,30 @@ var _Gizra$circuit_bid$Translate$translateString = F2(
 								A2(
 									_elm_lang$core$Basics_ops['++'],
 									existing,
-									A2(_elm_lang$core$Basics_ops['++'], ' et vous avez une demande en attente de ', pending)))
+									A2(_elm_lang$core$Basics_ops['++'], ' et vous avez une demande en attente de ', pending))),
+							spanish: A2(
+								_elm_lang$core$Basics_ops['++'],
+								'Su límite de puja actual es ',
+								A2(
+									_elm_lang$core$Basics_ops['++'],
+									existing,
+									A2(_elm_lang$core$Basics_ops['++'], ' y tiene una solicitud pendiente de ', pending)))
 						};
 					} else {
-						return {english: 'Your current Bidding Limit is unlimited', dutch: 'Uw huidige tegoed is onbeperkt', german: 'Ihr aktuelles Guthaben ist unbegrenzt', hebrew: 'האשראי שלך הוא ללא הגבלה', russian: 'Ваш текущий кредит неограничен', chinese: '您当前的信用额度是无限的', french: 'Votre crédit actuel est illimité'};
+						return {english: 'Your current Bidding Limit is unlimited', dutch: 'Uw huidige tegoed is onbeperkt', german: 'Ihr aktuelles Guthaben ist unbegrenzt', hebrew: 'האשראי שלך הוא ללא הגבלה', russian: 'Ваш текущий кредит неограничен', chinese: '您当前的信用额度是无限的', french: 'Votre crédit actuel est illimité', spanish: 'Su límite de puja actual es ilimitado'};
 					}
 				case 'CutBid':
-					return {english: 'Cut bid', dutch: 'Tussenbod', german: 'Zwischengebot', hebrew: 'הצעת ביניים', russian: 'Промежуточная ставка', chinese: '折半出价', french: 'Enchère intermédiaire'};
+					return {english: 'Cut bid', dutch: 'Tussenbod', german: 'Zwischengebot', hebrew: 'הצעת ביניים', russian: 'Промежуточная ставка', chinese: '折半出价', french: 'Enchère intermédiaire', spanish: 'Media puja'};
 				case 'CutBidHint':
-					return {english: 'Half increment - this will be your FINAL bid on this lot', dutch: 'Halve verhoging - dit wordt uw LAATSTE bod op dit kavel', german: 'Halber Schritt - dies ist Ihr LETZTES Gebot für dieses Los', hebrew: 'חצי מדרגה - זו תהיה הצעתך האחרונה לפריט זה', russian: 'Полшага - это будет ваша ПОСЛЕДНЯЯ ставка на этот лот', chinese: '半个加价幅度 - 这将是您对此拍品的最后一次出价', french: 'Demi-palier - ce sera votre DERNIÈRE enchère sur ce lot'};
+					return {english: 'Half increment - this will be your FINAL bid on this lot', dutch: 'Halve verhoging - dit wordt uw LAATSTE bod op dit kavel', german: 'Halber Schritt - dies ist Ihr LETZTES Gebot für dieses Los', hebrew: 'חצי מדרגה - זו תהיה הצעתך האחרונה לפריט זה', russian: 'Полшага - это будет ваша ПОСЛЕДНЯЯ ставка на этот лот', chinese: '半个加价幅度 - 这将是您对此拍品的最后一次出价', french: 'Demi-palier - ce sera votre DERNIÈRE enchère sur ce lot', spanish: 'Medio incremento: esta será su ÚLTIMA puja por este lote'};
 				case 'CutBidTakenHint':
-					return {english: 'A cut bid was placed at this price - available again after the next full bid', dutch: 'Er is al een tussenbod geplaatst - weer beschikbaar na het volgende volledige bod', german: 'Ein Zwischengebot wurde bereits abgegeben - wieder verfügbar nach dem nächsten vollen Gebot', hebrew: 'הצעת ביניים כבר הוגשה במחיר זה - תתאפשר שוב לאחר ההצעה המלאה הבאה', russian: 'Промежуточная ставка уже сделана - снова доступна после следующей полной ставки', chinese: '此价格已有折半出价 - 下一次全额出价后可再次使用', french: 'Une enchère intermédiaire a déjà été placée - de nouveau disponible après la prochaine enchère complète'};
+					return {english: 'A cut bid was placed at this price - available again after the next full bid', dutch: 'Er is al een tussenbod geplaatst - weer beschikbaar na het volgende volledige bod', german: 'Ein Zwischengebot wurde bereits abgegeben - wieder verfügbar nach dem nächsten vollen Gebot', hebrew: 'הצעת ביניים כבר הוגשה במחיר זה - תתאפשר שוב לאחר ההצעה המלאה הבאה', russian: 'Промежуточная ставка уже сделана - снова доступна после следующей полной ставки', chinese: '此价格已有折半出价 - 下一次全额出价后可再次使用', french: 'Une enchère intermédiaire a déjà été placée - de nouveau disponible après la prochaine enchère complète', spanish: 'Ya se ha realizado una media puja a este precio; volverá a estar disponible tras la siguiente puja completa'};
 				case 'CutBidTag':
-					return {english: 'Cut', dutch: 'Tussenbod', german: 'Zwischengebot', hebrew: 'ביניים', russian: 'Промежут.', chinese: '折半', french: 'Interm.'};
+					return {english: 'Cut', dutch: 'Tussenbod', german: 'Zwischengebot', hebrew: 'ביניים', russian: 'Промежут.', chinese: '折半', french: 'Interm.', spanish: 'Media'};
 				case 'CutBidUsed':
-					return {english: 'You have used your cut bid on this lot', dutch: 'U heeft uw tussenbod op dit kavel gebruikt', german: 'Sie haben Ihr Zwischengebot für dieses Los verwendet', hebrew: 'השתמשת בהצעת הביניים שלך לפריט זה', russian: 'Вы использовали промежуточную ставку на этот лот', chinese: '您已对此拍品使用折半出价', french: 'Vous avez utilisé votre enchère intermédiaire sur ce lot'};
+					return {english: 'You have used your cut bid on this lot', dutch: 'U heeft uw tussenbod op dit kavel gebruikt', german: 'Sie haben Ihr Zwischengebot für dieses Los verwendet', hebrew: 'השתמשת בהצעת הביניים שלך לפריט זה', russian: 'Вы использовали промежуточную ставку на этот лот', chinese: '您已对此拍品使用折半出价', french: 'Vous avez utilisé votre enchère intermédiaire sur ce lot', spanish: 'Ya ha utilizado su media puja en este lote'};
 				case 'CurrentPrice':
-					return {english: 'Current price', dutch: 'Huidige prijs', german: 'Aktuelles Gebot', hebrew: 'מחיר נוכחי', russian: 'Текущая цена', chinese: '当前价格', french: 'Prix actuel'};
+					return {english: 'Current price', dutch: 'Huidige prijs', german: 'Aktuelles Gebot', hebrew: 'מחיר נוכחי', russian: 'Текущая цена', chinese: '当前价格', french: 'Prix actuel', spanish: 'Precio actual'};
 				case 'CurrentPriceAmount':
 					var _p11 = _p4._1;
 					var _p10 = _p4._0;
@@ -34647,10 +34711,14 @@ var _Gizra$circuit_bid$Translate$translateString = F2(
 						french: A2(
 							_elm_lang$core$Basics_ops['++'],
 							'Prix actuel ',
+							A2(_Gizra$circuit_bid$Amount$showAmountWithCurrencyText, _p10, _p11)),
+						spanish: A2(
+							_elm_lang$core$Basics_ops['++'],
+							'Actual ',
 							A2(_Gizra$circuit_bid$Amount$showAmountWithCurrencyText, _p10, _p11))
 					};
 				case 'CurrentSession':
-					return {english: 'Current session', dutch: 'Huidige sessie', german: 'Aktuelle Session', hebrew: 'חלק נוכחי', russian: 'Текущая сессия', chinese: '当前会话', french: 'Session actuelle'};
+					return {english: 'Current session', dutch: 'Huidige sessie', german: 'Aktuelle Session', hebrew: 'חלק נוכחי', russian: 'Текущая сессия', chinese: '当前会话', french: 'Session actuelle', spanish: 'Sesión actual'};
 				case 'CurrentStep':
 					var value = _elm_lang$core$Basics$toString(
 						_Gizra$circuit_bid$Amount$extract(_p4._0));
@@ -34661,26 +34729,27 @@ var _Gizra$circuit_bid$Translate$translateString = F2(
 						hebrew: A2(_elm_lang$core$Basics_ops['++'], 'מדרגת הצעה: ', value),
 						russian: A2(_elm_lang$core$Basics_ops['++'], 'Текущий шаг ставки: ', value),
 						chinese: A2(_elm_lang$core$Basics_ops['++'], '当前出价步骤：', value),
-						french: A2(_elm_lang$core$Basics_ops['++'], 'Étape d\'enchère actuelle: ', value)
+						french: A2(_elm_lang$core$Basics_ops['++'], 'Étape d\'enchère actuelle: ', value),
+						spanish: A2(_elm_lang$core$Basics_ops['++'], 'Incremento de puja actual: ', value)
 					};
 				case 'Dashboard':
-					return {english: 'Dashboard', dutch: 'Dashboard', german: 'Dashboard', hebrew: 'לוח נתונים', russian: 'Панель управления', chinese: '仪表板', french: 'Tableau de bord'};
+					return {english: 'Dashboard', dutch: 'Dashboard', german: 'Dashboard', hebrew: 'לוח נתונים', russian: 'Панель управления', chinese: '仪表板', french: 'Tableau de bord', spanish: 'Panel'};
 				case 'Edit':
-					return {english: 'Edit', dutch: 'Bewerking', german: 'Bearbeiten', hebrew: 'עריכה', russian: 'Редактировать', chinese: '编辑', french: 'Éditer'};
+					return {english: 'Edit', dutch: 'Bewerking', german: 'Bearbeiten', hebrew: 'עריכה', russian: 'Редактировать', chinese: '编辑', french: 'Éditer', spanish: 'Editar'};
 				case 'Email':
-					return {english: 'Email', dutch: 'Email', german: 'E-Mail', hebrew: 'אימייל', russian: 'Электронная почта', chinese: '电子邮件', french: 'E-mail'};
+					return {english: 'Email', dutch: 'Email', german: 'E-Mail', hebrew: 'אימייל', russian: 'Электронная почта', chinese: '电子邮件', french: 'E-mail', spanish: 'Correo electrónico'};
 				case 'EnterYourBid':
-					return {english: 'Enter your bid', dutch: 'Voer uw bod in', german: 'Geben Sie Ihr Gebot ein', hebrew: 'להוסיף הצעה', russian: 'Введите вашу ставку', chinese: '输入您的出价', french: 'Entrez votre offre'};
+					return {english: 'Enter your bid', dutch: 'Voer uw bod in', german: 'Geben Sie Ihr Gebot ein', hebrew: 'להוסיף הצעה', russian: 'Введите вашу ставку', chinese: '输入您的出价', french: 'Entrez votre offre', spanish: 'Introduzca su puja'};
 				case 'EmailInfo':
-					return {english: 'A valid e-mail address. All e-mails from the system will be sent to this address. The e-mail address is not made public and will only be used if you wish to receive a new password or wish to receive certain news or notifications by e-mail.', dutch: 'Een geldig e-mailadres. Alle e-mails van het systeem worden naar dit adres gestuurd. Het e-mailadres wordt niet openbaar gemaakt en wordt alleen gebruikt als je een nieuw wachtwoord wilt ontvangen of bepaald nieuws of meldingen per e-mail wilt ontvangen', german: 'Eine gültige E-Mail-Adresse. Alle E-Mails vom System werden an diese Adresse gesendet. Die E-Mail-Adresse wird nicht öffentlich gemacht und wird nur verwendet, wenn Sie ein neues Passwort erhalten oder bestimmte Nachrichten oder Benachrichtigungen per E-Mail erhalten möchten.', hebrew: 'אימייל מאומת. כל ההודעות מהמערכת ישלחו לכתובת זו. הכתובת לא תתפרסם ותשמש רק במידה ותרצה לקבל סיסמה חדשה או לקבל חדשות מסוימות או הודעות באמצעות האימייל.', russian: 'Действующий адрес электронной почты. Все письма от системы будут отправляться на этот адрес. Адрес электронной почты не будет опубликован и будет использоваться только в том случае, если вы захотите получить новый пароль или получить определенные новости или уведомления по электронной почте.', chinese: '一个有效的电子邮件地址。系统的所有电子邮件都会发送到这个地址。电子邮件地址不会公开，只有当您希望收到新的密码或希望通过电子邮件接收某些新闻或通知时才会使用。', french: 'Une adresse e-mail valide. Tous les e-mails du système seront envoyés à cette adresse. L\'adresse e-mail n\'est pas rendue publique et ne sera utilisée que si vous souhaitez recevoir un nouveau mot de passe ou si vous souhaitez recevoir certaines nouvelles ou notifications par e-mail.'};
+					return {english: 'A valid e-mail address. All e-mails from the system will be sent to this address. The e-mail address is not made public and will only be used if you wish to receive a new password or wish to receive certain news or notifications by e-mail.', dutch: 'Een geldig e-mailadres. Alle e-mails van het systeem worden naar dit adres gestuurd. Het e-mailadres wordt niet openbaar gemaakt en wordt alleen gebruikt als je een nieuw wachtwoord wilt ontvangen of bepaald nieuws of meldingen per e-mail wilt ontvangen', german: 'Eine gültige E-Mail-Adresse. Alle E-Mails vom System werden an diese Adresse gesendet. Die E-Mail-Adresse wird nicht öffentlich gemacht und wird nur verwendet, wenn Sie ein neues Passwort erhalten oder bestimmte Nachrichten oder Benachrichtigungen per E-Mail erhalten möchten.', hebrew: 'אימייל מאומת. כל ההודעות מהמערכת ישלחו לכתובת זו. הכתובת לא תתפרסם ותשמש רק במידה ותרצה לקבל סיסמה חדשה או לקבל חדשות מסוימות או הודעות באמצעות האימייל.', russian: 'Действующий адрес электронной почты. Все письма от системы будут отправляться на этот адрес. Адрес электронной почты не будет опубликован и будет использоваться только в том случае, если вы захотите получить новый пароль или получить определенные новости или уведомления по электронной почте.', chinese: '一个有效的电子邮件地址。系统的所有电子邮件都会发送到这个地址。电子邮件地址不会公开，只有当您希望收到新的密码或希望通过电子邮件接收某些新闻或通知时才会使用。', french: 'Une adresse e-mail valide. Tous les e-mails du système seront envoyés à cette adresse. L\'adresse e-mail n\'est pas rendue publique et ne sera utilisée que si vous souhaitez recevoir un nouveau mot de passe ou si vous souhaitez recevoir certaines nouvelles ou notifications par e-mail.', spanish: 'Una dirección de correo electrónico válida. Todos los correos del sistema se enviarán a esta dirección. La dirección no se hará pública y solo se utilizará si desea recibir una nueva contraseña o determinadas noticias o notificaciones por correo electrónico.'};
 				case 'EnterYourPassword':
-					return {english: 'Enter your password', dutch: 'Voer uw wachtwoord in', german: 'Bitte geben Sie Ihr Passwort ein', hebrew: 'הכניסו את סיסמתכם', russian: 'Введите ваш пароль', chinese: '输入您的密码', french: 'Entrez votre mot de passe'};
+					return {english: 'Enter your password', dutch: 'Voer uw wachtwoord in', german: 'Bitte geben Sie Ihr Passwort ein', hebrew: 'הכניסו את סיסמתכם', russian: 'Введите ваш пароль', chinese: '输入您的密码', french: 'Entrez votre mot de passe', spanish: 'Introduzca su contraseña'};
 				case 'EnterNewPassword':
-					return {english: 'Enter New Password', dutch: 'Voer een nieuw wachtwoord in', german: 'Neues Passwort eingeben', hebrew: 'הכניסו סיסמא חדשה', russian: 'Введите новый пароль', chinese: '输入新密码', french: 'Entrez un nouveau mot de passe'};
+					return {english: 'Enter New Password', dutch: 'Voer een nieuw wachtwoord in', german: 'Neues Passwort eingeben', hebrew: 'הכניסו סיסמא חדשה', russian: 'Введите новый пароль', chinese: '输入新密码', french: 'Entrez un nouveau mot de passe', spanish: 'Introduzca la nueva contraseña'};
 				case 'EnterYourUsername':
-					return {english: 'Enter your username', dutch: 'Typ je gebruikersnaam', german: 'Geben Sie Ihren Benutzernamen ein', hebrew: 'הכניסו את שם המשתמש שלכם', russian: 'Введите ваше имя пользователя', chinese: '输入您的用户名', french: 'Entrez votre nom d\'utilisateur'};
+					return {english: 'Enter your username', dutch: 'Typ je gebruikersnaam', german: 'Geben Sie Ihren Benutzernamen ein', hebrew: 'הכניסו את שם המשתמש שלכם', russian: 'Введите ваше имя пользователя', chinese: '输入您的用户名', french: 'Entrez votre nom d\'utilisateur', spanish: 'Introduzca su nombre de usuario'};
 				case 'ErrorBadUrl':
-					return {english: 'URL is not valid.', dutch: 'URL is niet geldig', german: 'URL ist ungültig', hebrew: 'ה-URL אינו תקני', russian: 'URL недействителен', chinese: 'URL无效', french: 'L\'URL n\'est pas valide'};
+					return {english: 'URL is not valid.', dutch: 'URL is niet geldig', german: 'URL ist ungültig', hebrew: 'ה-URL אינו תקני', russian: 'URL недействителен', chinese: 'URL无效', french: 'L\'URL n\'est pas valide', spanish: 'La URL no es válida.'};
 				case 'ErrorBadPayload':
 					var _p12 = _p4._0;
 					return {
@@ -34690,17 +34759,18 @@ var _Gizra$circuit_bid$Translate$translateString = F2(
 						hebrew: A2(_elm_lang$core$Basics_ops['++'], 'השרת הגיב עם נתונים מסוג בלתי צפוי: ', _p12),
 						russian: A2(_elm_lang$core$Basics_ops['++'], 'Сервер ответил данными неожиданного типа: ', _p12),
 						chinese: A2(_elm_lang$core$Basics_ops['++'], '服务器返回了意外类型的数据：', _p12),
-						french: A2(_elm_lang$core$Basics_ops['++'], 'Le serveur a répondu avec des données d\'un type inattendu: ', _p12)
+						french: A2(_elm_lang$core$Basics_ops['++'], 'Le serveur a répondu avec des données d\'un type inattendu: ', _p12),
+						spanish: A2(_elm_lang$core$Basics_ops['++'], 'El servidor ha respondido con datos de un tipo inesperado: ', _p12)
 					};
 				case 'ErrorBadStatus':
 					var _p13 = _p4._0;
-					return {english: _p13, dutch: _p13, german: _p13, hebrew: _p13, russian: _p13, chinese: _p13, french: _p13};
+					return {english: _p13, dutch: _p13, german: _p13, hebrew: _p13, russian: _p13, chinese: _p13, french: _p13, spanish: _p13};
 				case 'ErrorNetworkError':
-					return {english: 'There was a network error.', dutch: 'Er was een netwerkfout', german: 'Es gab einen Netzwerkfehler.', hebrew: 'הייתה בעיה ברשת', russian: 'Произошла ошибка сети.', chinese: '出现网络错误。', french: 'Il y a eu une erreur réseau.'};
+					return {english: 'There was a network error.', dutch: 'Er was een netwerkfout', german: 'Es gab einen Netzwerkfehler.', hebrew: 'הייתה בעיה ברשת', russian: 'Произошла ошибка сети.', chinese: '出现网络错误。', french: 'Il y a eu une erreur réseau.', spanish: 'Se ha producido un error de red.'};
 				case 'ErrorTimeout':
-					return {english: 'The network request timed out.', dutch: 'Het netwerkverzoek is verlopen', german: 'Die Netzwerkanforderung wurde zeitüberschritten.', hebrew: 'הבקשה לרשת הסתיימה מבלי לקבל תגובה', russian: 'Время ожидания запроса к сети истекло.', chinese: '网络请求超时。', french: 'La demande réseau a expiré.'};
+					return {english: 'The network request timed out.', dutch: 'Het netwerkverzoek is verlopen', german: 'Die Netzwerkanforderung wurde zeitüberschritten.', hebrew: 'הבקשה לרשת הסתיימה מבלי לקבל תגובה', russian: 'Время ожидания запроса к сети истекло.', chinese: '网络请求超时。', french: 'La demande réseau a expiré.', spanish: 'La solicitud de red ha agotado el tiempo de espera.'};
 				case 'ErrorRegistration':
-					return {english: 'Registration error, the email is invalid or already exists for another user', dutch: 'Registratiefout, de e-mail is ongeldig of bestaat al voor een andere gebruiker', german: 'Registrierungsfehler, die E-Mail ist ungültig oder existiert bereits für einen anderen Benutzer', hebrew: 'שגיאת הרשמה, האימייל או שאינו חוקי או שכבר קיים למשתמש אחר', russian: 'Ошибка регистрации, электронная почта недействительна или уже существует для другого пользователя', chinese: '注册错误，电子邮件无效或已被其他用户使用', french: 'Erreur d\'inscription, l\'email est invalide ou existe déjà pour un autre utilisateur'};
+					return {english: 'Registration error, the email is invalid or already exists for another user', dutch: 'Registratiefout, de e-mail is ongeldig of bestaat al voor een andere gebruiker', german: 'Registrierungsfehler, die E-Mail ist ungültig oder existiert bereits für einen anderen Benutzer', hebrew: 'שגיאת הרשמה, האימייל או שאינו חוקי או שכבר קיים למשתמש אחר', russian: 'Ошибка регистрации, электронная почта недействительна или уже существует для другого пользователя', chinese: '注册错误，电子邮件无效或已被其他用户使用', french: 'Erreur d\'inscription, l\'email est invalide ou existe déjà pour un autre utilisateur', spanish: 'Error de registro: el correo electrónico no es válido o ya pertenece a otro usuario'};
 				case 'Est':
 					var _p15 = _p4._0;
 					var _p14 = _p4._1;
@@ -34732,6 +34802,10 @@ var _Gizra$circuit_bid$Translate$translateString = F2(
 						french: A2(
 							_elm_lang$core$Basics_ops['++'],
 							'Est. ',
+							A2(_Gizra$circuit_bid$Amount$showAmountWithCurrencyText, _p14, _p15)),
+						spanish: A2(
+							_elm_lang$core$Basics_ops['++'],
+							'Est. ',
 							A2(_Gizra$circuit_bid$Amount$showAmountWithCurrencyText, _p14, _p15))
 					};
 				case 'Estimate':
@@ -34743,50 +34817,51 @@ var _Gizra$circuit_bid$Translate$translateString = F2(
 						hebrew: A2(_elm_lang$core$Basics_ops['++'], 'הערכה ', value),
 						russian: A2(_elm_lang$core$Basics_ops['++'], 'Оценка ', value),
 						chinese: A2(_elm_lang$core$Basics_ops['++'], '估计 ', value),
-						french: A2(_elm_lang$core$Basics_ops['++'], 'Estimation ', value)
+						french: A2(_elm_lang$core$Basics_ops['++'], 'Estimation ', value),
+						spanish: A2(_elm_lang$core$Basics_ops['++'], 'Estimación ', value)
 					};
 				case 'EstimatedPriceLabel':
-					return {english: 'Estimated Price', dutch: 'Geschatte Prijs', german: 'Schätzpreis', hebrew: 'מחיר מוערך', russian: 'Оценочная цена', chinese: '估计价格', french: 'Prix estimé'};
+					return {english: 'Estimated Price', dutch: 'Geschatte Prijs', german: 'Schätzpreis', hebrew: 'מחיר מוערך', russian: 'Оценочная цена', chinese: '估计价格', french: 'Prix estimé', spanish: 'Precio estimado'};
 				case 'External':
-					return {english: 'External', dutch: '', german: '', hebrew: '', russian: '', chinese: '', french: ''};
+					return {english: 'External', dutch: '', german: '', hebrew: '', russian: '', chinese: '', french: '', spanish: 'Externo'};
 				case 'FieldIsRequired':
-					return {english: 'This field is required', dutch: 'Dit veld is verplicht', german: 'Dieses Feld ist erforderlich', hebrew: 'שדה זה הוא חובה', russian: 'Это поле обязательно для заполнения', chinese: '该字段是必填的', french: 'Ce champ est obligatoire'};
+					return {english: 'This field is required', dutch: 'Dit veld is verplicht', german: 'Dieses Feld ist erforderlich', hebrew: 'שדה זה הוא חובה', russian: 'Это поле обязательно для заполнения', chinese: '该字段是必填的', french: 'Ce champ est obligatoire', spanish: 'Este campo es obligatorio'};
 				case 'FirstName':
-					return {english: 'First Name', dutch: 'Voornaam', german: 'Vorname', hebrew: 'שם פרטי', russian: 'Имя', chinese: '名字', french: 'Prénom'};
+					return {english: 'First Name', dutch: 'Voornaam', german: 'Vorname', hebrew: 'שם פרטי', russian: 'Имя', chinese: '名字', french: 'Prénom', spanish: 'Nombre'};
 				case 'ForgotMyPassword':
-					return {english: 'Forgot my Password', dutch: 'Mijn wachtwoord vergeten', german: 'Passwort vergessen', hebrew: 'שכחתי את הסיסמא', russian: 'Забыли пароль', chinese: '忘记了我的密码', french: 'J\'ai oublié mon mot de passe'};
+					return {english: 'Forgot my Password', dutch: 'Mijn wachtwoord vergeten', german: 'Passwort vergessen', hebrew: 'שכחתי את הסיסמא', russian: 'Забыли пароль', chinese: '忘记了我的密码', french: 'J\'ai oublié mon mot de passe', spanish: 'He olvidado mi contraseña'};
 				case 'ForgotPassword':
-					return {english: 'Forgot password', dutch: 'Wachtwoord vergeten', german: 'Passwort vergessen', hebrew: 'שכחתי את הסיסמא', russian: 'Забыли пароль', chinese: '忘记密码', french: 'Mot de passe oublié'};
+					return {english: 'Forgot password', dutch: 'Wachtwoord vergeten', german: 'Passwort vergessen', hebrew: 'שכחתי את הסיסמא', russian: 'Забыли пароль', chinese: '忘记密码', french: 'Mot de passe oublié', spanish: 'Contraseña olvidada'};
 				case 'ForgotPasswordLogin':
-					return {english: 'Login', dutch: 'Login', german: 'Login', hebrew: 'התחברות', russian: 'Войти', chinese: '登录', french: 'Connexion'};
+					return {english: 'Login', dutch: 'Login', german: 'Login', hebrew: 'התחברות', russian: 'Войти', chinese: '登录', french: 'Connexion', spanish: 'Iniciar sesión'};
 				case 'ForgotYourPassword':
-					return {english: 'Forgot your password?', dutch: 'Uw wachtwoord vergeten?', german: 'Passwort vergessen?', hebrew: 'שכחת את הסיסמא?', russian: 'Забыли ваш пароль?', chinese: '忘记了您的密码？', french: 'Vous avez oublié votre mot de passe?'};
+					return {english: 'Forgot your password?', dutch: 'Uw wachtwoord vergeten?', german: 'Passwort vergessen?', hebrew: 'שכחת את הסיסמא?', russian: 'Забыли ваш пароль?', chinese: '忘记了您的密码？', french: 'Vous avez oublié votre mot de passe?', spanish: '¿Ha olvidado su contraseña?'};
 				case 'Floor':
-					return {english: 'Floor', dutch: '', german: '', hebrew: '', russian: '', chinese: '', french: ''};
+					return {english: 'Floor', dutch: '', german: '', hebrew: '', russian: '', chinese: '', french: '', spanish: 'Sala'};
 				case 'FloorBidder':
-					return {english: 'Floor', dutch: 'Zaal', german: 'Saal', hebrew: 'חדר', russian: 'Зал', chinese: '现场', french: 'Salle'};
+					return {english: 'Floor', dutch: 'Zaal', german: 'Saal', hebrew: 'חדר', russian: 'Зал', chinese: '现场', french: 'Salle', spanish: 'Sala'};
 				case 'FloorByAgent':
-					return {english: 'Floor by Agent', dutch: '', german: '', hebrew: '', russian: '', chinese: '', french: ''};
+					return {english: 'Floor by Agent', dutch: '', german: '', hebrew: '', russian: '', chinese: '', french: '', spanish: 'Sala por agente'};
 				case 'Going':
-					return {english: 'Going', dutch: 'Gaan', german: 'zum ersten...zum zweiten...', hebrew: 'עומד להיסגר', russian: 'Текущая ставка', chinese: '进行中', french: 'En cours'};
+					return {english: 'Going', dutch: 'Gaan', german: 'zum ersten...zum zweiten...', hebrew: 'עומד להיסגר', russian: 'Текущая ставка', chinese: '进行中', french: 'En cours', spanish: 'A la una… a las dos…'};
 				case 'Gone':
-					return {english: 'Gone', dutch: 'Weg', german: 'zum dritten', hebrew: 'סגור', russian: 'Продано', chinese: '已售', french: 'Vendu'};
+					return {english: 'Gone', dutch: 'Weg', german: 'zum dritten', hebrew: 'סגור', russian: 'Продано', chinese: '已售', french: 'Vendu', spanish: '¡Adjudicado!'};
 				case 'Hours':
-					return {english: 'Hours', dutch: 'Uren', german: 'Stunden', hebrew: 'שעות', russian: 'Часы', chinese: '小时', french: 'Heures'};
+					return {english: 'Hours', dutch: 'Uren', german: 'Stunden', hebrew: 'שעות', russian: 'Часы', chinese: '小时', french: 'Heures', spanish: 'Horas'};
 				case 'IHaveAcceptedTheAuctioneersTerms':
-					return {english: 'I have read and accepted the Auctioneers\' Terms and Conditions and I agree to abide by them.', dutch: 'Ik heb de veilingmeesters gelezen en geaccepteerd.', german: 'Ich habe die AGBs gelesen und aktzeptiere diese.', hebrew: 'קראתי את התנאים ואני מסכים להם', russian: 'Я прочитал и принял условия аукционера и согласен им следовать.', chinese: '我已阅读并接受拍卖师的条款和条件，并同意遵守它们。', french: 'J\'ai lu et accepté les termes et conditions de l\'enchérisseur et je m\'engage à les respecter.'};
+					return {english: 'I have read and accepted the Auctioneers\' Terms and Conditions and I agree to abide by them.', dutch: 'Ik heb de veilingmeesters gelezen en geaccepteerd.', german: 'Ich habe die AGBs gelesen und aktzeptiere diese.', hebrew: 'קראתי את התנאים ואני מסכים להם', russian: 'Я прочитал и принял условия аукционера и согласен им следовать.', chinese: '我已阅读并接受拍卖师的条款和条件，并同意遵守它们。', french: 'J\'ai lu et accepté les termes et conditions de l\'enchérisseur et je m\'engage à les respecter.', spanish: 'He leído y acepto los Términos y condiciones de la casa de subastas y me comprometo a cumplirlos.'};
 				case 'IncludingBuyersPremium':
-					return {english: 'Including buyer\'s premium', dutch: 'Inclusief koperspremie', german: 'Einschließlich der Käuferprämie', hebrew: 'כולל עמלת קונה', russian: 'Включая премию покупателя', chinese: '包括买家佣金', french: 'Incluant la prime de l\'acheteur'};
+					return {english: 'Including buyer\'s premium', dutch: 'Inclusief koperspremie', german: 'Einschließlich der Käuferprämie', hebrew: 'כולל עמלת קונה', russian: 'Включая премию покупателя', chinese: '包括买家佣金', french: 'Incluant la prime de l\'acheteur', spanish: 'Comisión del comprador incluida'};
 				case 'InvalidEmail':
-					return {english: 'Invalid email address', dutch: 'Ongeldig e-mailadres', german: 'Ungültige E-Mail', hebrew: 'אימייל לא תקין', russian: 'Неверный адрес электронной почты', chinese: '无效的邮箱地址', french: 'Adresse e-mail invalide'};
+					return {english: 'Invalid email address', dutch: 'Ongeldig e-mailadres', german: 'Ungültige E-Mail', hebrew: 'אימייל לא תקין', russian: 'Неверный адрес электронной почты', chinese: '无效的邮箱地址', french: 'Adresse e-mail invalide', spanish: 'Dirección de correo electrónico no válida'};
 				case 'AreaOfInterest':
-					return {english: 'Area of Interest', dutch: 'Gebied van intresse', german: 'Sammelgebiete', hebrew: 'תחום עניין', russian: 'Область интереса', chinese: '兴趣领域', french: 'Domaine d\'intérêt'};
+					return {english: 'Area of Interest', dutch: 'Gebied van intresse', german: 'Sammelgebiete', hebrew: 'תחום עניין', russian: 'Область интереса', chinese: '兴趣领域', french: 'Domaine d\'intérêt', spanish: 'Área de interés'};
 				case 'InternetBidder':
-					return {english: 'Internet Bidder', dutch: 'Internetbieder', german: 'Internetbieter', hebrew: 'מציע באינטרנט', russian: 'Интернет-ставщик', chinese: '互联网竞拍者', french: 'Enchérisseur Internet'};
+					return {english: 'Internet Bidder', dutch: 'Internetbieder', german: 'Internetbieter', hebrew: 'מציע באינטרנט', russian: 'Интернет-ставщик', chinese: '互联网竞拍者', french: 'Enchérisseur Internet', spanish: 'Pujador por internet'};
 				case 'ItemGoingMessage':
-					return {english: 'Going Once… Going Twice…', dutch: 'Niemand meer… niemand meer dan…', german: 'zum ersten… zum zweiten…', hebrew: 'פעם ראשונה… פעם שניה…', russian: 'Первый раз... Второй раз...', chinese: '第一次... 第二次...', french: 'Une fois... Deux fois...'};
+					return {english: 'Going Once… Going Twice…', dutch: 'Niemand meer… niemand meer dan…', german: 'zum ersten… zum zweiten…', hebrew: 'פעם ראשונה… פעם שניה…', russian: 'Первый раз... Второй раз...', chinese: '第一次... 第二次...', french: 'Une fois... Deux fois...', spanish: 'A la una… a las dos…'};
 				case 'ItemNotActiveButAlreadyHasLiveBids':
-					return {english: 'Mail Bid is closed for this item', dutch: 'Mail Bod is gesloten voor dit item', german: 'keine schriftlichen Gebote mehr möglich', hebrew: 'מכירה במייל סגורה עבור פריט זה', russian: 'Почтовое предложение закрыто для этого товара', chinese: '此商品的邮件出价已关闭', french: 'L\'offre par courrier est fermée pour cet article'};
+					return {english: 'Mail Bid is closed for this item', dutch: 'Mail Bod is gesloten voor dit item', german: 'keine schriftlichen Gebote mehr möglich', hebrew: 'מכירה במייל סגורה עבור פריט זה', russian: 'Почтовое предложение закрыто для этого товара', chinese: '此商品的邮件出价已关闭', french: 'L\'offre par courrier est fermée pour cet article', spanish: 'La puja por correo está cerrada para este lote'};
 				case 'ItemOpenMessage':
 					var _p16 = _p4._0;
 					return {
@@ -34817,7 +34892,11 @@ var _Gizra$circuit_bid$Translate$translateString = F2(
 						french: A2(
 							_elm_lang$core$Basics_ops['++'],
 							'Lot ',
-							A2(_elm_lang$core$Basics_ops['++'], _p16, ' ouvert aux enchères'))
+							A2(_elm_lang$core$Basics_ops['++'], _p16, ' ouvert aux enchères')),
+						spanish: A2(
+							_elm_lang$core$Basics_ops['++'],
+							'Lote ',
+							A2(_elm_lang$core$Basics_ops['++'], _p16, ' abierto para pujar'))
 					};
 				case 'ItemPausedMessage':
 					var _p17 = _p4._0;
@@ -34849,7 +34928,11 @@ var _Gizra$circuit_bid$Translate$translateString = F2(
 						french: A2(
 							_elm_lang$core$Basics_ops['++'],
 							'Les enchères sur le lot ',
-							A2(_elm_lang$core$Basics_ops['++'], _p17, ' sont en pause'))
+							A2(_elm_lang$core$Basics_ops['++'], _p17, ' sont en pause')),
+						spanish: A2(
+							_elm_lang$core$Basics_ops['++'],
+							'Lote ',
+							A2(_elm_lang$core$Basics_ops['++'], _p17, ': en espera'))
 					};
 				case 'ItemSoldMessage':
 					var _p18 = _p4._0;
@@ -34906,7 +34989,14 @@ var _Gizra$circuit_bid$Translate$translateString = F2(
 							A2(
 								_elm_lang$core$Basics_ops['++'],
 								_p18,
-								A2(_elm_lang$core$Basics_ops['++'], ' vendu pour ', amountWithCurrency)))
+								A2(_elm_lang$core$Basics_ops['++'], ' vendu pour ', amountWithCurrency))),
+						spanish: A2(
+							_elm_lang$core$Basics_ops['++'],
+							'Lote ',
+							A2(
+								_elm_lang$core$Basics_ops['++'],
+								_p18,
+								A2(_elm_lang$core$Basics_ops['++'], ' adjudicado por ', amountWithCurrency)))
 					};
 				case 'ItemUnsoldMessage':
 					var _p19 = _p4._0;
@@ -34938,7 +35028,11 @@ var _Gizra$circuit_bid$Translate$translateString = F2(
 						french: A2(
 							_elm_lang$core$Basics_ops['++'],
 							'Lot ',
-							A2(_elm_lang$core$Basics_ops['++'], _p19, ' invendu'))
+							A2(_elm_lang$core$Basics_ops['++'], _p19, ' invendu')),
+						spanish: A2(
+							_elm_lang$core$Basics_ops['++'],
+							'Lote ',
+							A2(_elm_lang$core$Basics_ops['++'], _p19, ' no vendido'))
 					};
 				case 'ItemWithdrawnMessage':
 					var _p20 = _p4._0;
@@ -34970,10 +35064,14 @@ var _Gizra$circuit_bid$Translate$translateString = F2(
 						french: A2(
 							_elm_lang$core$Basics_ops['++'],
 							'Le lot ',
-							A2(_elm_lang$core$Basics_ops['++'], _p20, ' a été retiré de la vente'))
+							A2(_elm_lang$core$Basics_ops['++'], _p20, ' a été retiré de la vente')),
+						spanish: A2(
+							_elm_lang$core$Basics_ops['++'],
+							'Lote ',
+							A2(_elm_lang$core$Basics_ops['++'], _p20, ' retirado'))
 					};
 				case 'Items':
-					return {english: 'Items', dutch: 'Kavel', german: 'Lose', hebrew: 'פריטים', russian: 'Предметы', chinese: '物品', french: 'Articles'};
+					return {english: 'Items', dutch: 'Kavel', german: 'Lose', hebrew: 'פריטים', russian: 'Предметы', chinese: '物品', french: 'Articles', spanish: 'Lotes'};
 				case 'ItemsCounter':
 					var totalStr = _elm_lang$core$Basics$toString(_p4._1);
 					var countStr = _elm_lang$core$Basics$toString(_p4._0);
@@ -35026,38 +35124,45 @@ var _Gizra$circuit_bid$Translate$translateString = F2(
 							A2(
 								_elm_lang$core$Basics_ops['++'],
 								' sur ',
-								A2(_elm_lang$core$Basics_ops['++'], totalStr, ' lots')))
+								A2(_elm_lang$core$Basics_ops['++'], totalStr, ' lots'))),
+						spanish: A2(
+							_elm_lang$core$Basics_ops['++'],
+							countStr,
+							A2(
+								_elm_lang$core$Basics_ops['++'],
+								' de ',
+								A2(_elm_lang$core$Basics_ops['++'], totalStr, ' lotes')))
 					};
 				case 'Joined':
-					return {english: 'Joined', dutch: 'lid geworden', german: 'Beigetreten', hebrew: 'זמן הצטרפות', russian: 'Присоединился', chinese: '已加入', french: 'Rejoint'};
+					return {english: 'Joined', dutch: 'lid geworden', german: 'Beigetreten', hebrew: 'זמן הצטרפות', russian: 'Присоединился', chinese: '已加入', french: 'Rejoint', spanish: 'Conectado'};
 				case 'JoinLiveAuction':
-					return {english: 'Join Live Auction', dutch: 'Doe mee met de live veiling', german: 'Treten Sie der Live-Auktion bei', hebrew: 'למכירה החיה', russian: 'Присоединиться к живому аукциону', chinese: '参与现场拍卖', french: 'Rejoindre la vente aux enchères en direct'};
+					return {english: 'Join Live Auction', dutch: 'Doe mee met de live veiling', german: 'Treten Sie der Live-Auktion bei', hebrew: 'למכירה החיה', russian: 'Присоединиться к живому аукциону', chinese: '参与现场拍卖', french: 'Rejoindre la vente aux enchères en direct', spanish: 'Unirse a la subasta en vivo'};
 				case 'Jewelry':
-					return {english: 'Jewelry', dutch: 'Schmuck', german: 'Schmuck', hebrew: 'תכשיטים', russian: 'Ювелирные изделия', chinese: '珠宝', french: 'Bijoux'};
+					return {english: 'Jewelry', dutch: 'Schmuck', german: 'Schmuck', hebrew: 'תכשיטים', russian: 'Ювелирные изделия', chinese: '珠宝', french: 'Bijoux', spanish: 'Joyería'};
 				case 'JumpToItem':
-					return {english: 'Go', dutch: 'Gaan', german: 'Los', hebrew: 'עבור', russian: 'Идти', chinese: '前往', french: 'Aller'};
+					return {english: 'Go', dutch: 'Gaan', german: 'Los', hebrew: 'עבור', russian: 'Идти', chinese: '前往', french: 'Aller', spanish: 'Ir'};
 				case 'LastName':
-					return {english: 'Last name', dutch: 'Achternaam', german: 'Nachname', hebrew: 'שם משפחה', russian: 'Фамилия', chinese: '姓', french: 'Nom de famille'};
+					return {english: 'Last name', dutch: 'Achternaam', german: 'Nachname', hebrew: 'שם משפחה', russian: 'Фамилия', chinese: '姓', french: 'Nom de famille', spanish: 'Apellidos'};
 				case 'LastToFloor':
-					return {english: 'Set to floor', dutch: 'Instellen op zaal', german: 'Als Saalgebot festlegen', hebrew: 'שנה להצעת חדר', russian: 'Установить на пол', chinese: '设置到现场', french: 'Régler au sol'};
+					return {english: 'Set to floor', dutch: 'Instellen op zaal', german: 'Als Saalgebot festlegen', hebrew: 'שנה להצעת חדר', russian: 'Установить на пол', chinese: '设置到现场', french: 'Régler au sol', spanish: 'Asignar a la sala'};
 				case 'LoadingAuction':
-					return {english: 'Loading Auction', dutch: 'Veiling laden', german: 'Auktion wird geladen', hebrew: 'טוען מכירה', russian: 'Загрузка аукциона', chinese: '加载拍卖', french: 'Chargement de l\'enchère'};
+					return {english: 'Loading Auction', dutch: 'Veiling laden', german: 'Auktion wird geladen', hebrew: 'טוען מכירה', russian: 'Загрузка аукциона', chinese: '加载拍卖', french: 'Chargement de l\'enchère', spanish: 'Cargando la subasta'};
 				case 'Live':
-					return {english: 'Live', dutch: 'Live', german: 'Live', hebrew: 'מכירה חיה', russian: 'В прямом эфире', chinese: '直播', french: 'En direct'};
+					return {english: 'Live', dutch: 'Live', german: 'Live', hebrew: 'מכירה חיה', russian: 'В прямом эфире', chinese: '直播', french: 'En direct', spanish: 'En vivo'};
 				case 'LiveAuctionOpen':
-					return {english: 'Live auction open', dutch: 'Live veiling geopend', german: 'Liveauktion', hebrew: 'מכירה פתוחה', russian: 'Открытый аукцион в прямом эфире', chinese: '现场拍卖开启', french: 'Enchères en direct ouvertes'};
+					return {english: 'Live auction open', dutch: 'Live veiling geopend', german: 'Liveauktion', hebrew: 'מכירה פתוחה', russian: 'Открытый аукцион в прямом эфире', chinese: '现场拍卖开启', french: 'Enchères en direct ouvertes', spanish: 'Subasta en vivo abierta'};
 				case 'Login':
-					return {english: 'Login', dutch: 'Log in', german: 'Login', hebrew: 'התחברות', russian: 'Войти', chinese: '登录', french: 'Connexion'};
+					return {english: 'Login', dutch: 'Log in', german: 'Login', hebrew: 'התחברות', russian: 'Войти', chinese: '登录', french: 'Connexion', spanish: 'Iniciar sesión'};
 				case 'LoginVerb':
-					return {english: 'Login', dutch: 'Log in', german: 'Login', hebrew: 'התחבר', russian: 'Вход', chinese: '登录', french: 'Se connecter'};
+					return {english: 'Login', dutch: 'Log in', german: 'Login', hebrew: 'התחבר', russian: 'Вход', chinese: '登录', french: 'Se connecter', spanish: 'Iniciar sesión'};
 				case 'Logout':
-					return {english: 'Logout', dutch: 'Uitloggen', german: 'Abmelden', hebrew: 'יציאה', russian: 'Выход', chinese: '登出', french: 'Déconnexion'};
+					return {english: 'Logout', dutch: 'Uitloggen', german: 'Abmelden', hebrew: 'יציאה', russian: 'Выход', chinese: '登出', french: 'Déconnexion', spanish: 'Cerrar sesión'};
 				case 'Lot':
-					return {english: 'Lot', dutch: 'Kavel', german: 'Los', hebrew: 'פריט', russian: 'Лот', chinese: '批次', french: 'Lot'};
+					return {english: 'Lot', dutch: 'Kavel', german: 'Los', hebrew: 'פריט', russian: 'Лот', chinese: '批次', french: 'Lot', spanish: 'Lote'};
 				case 'LotCloseIn':
-					return {english: 'Lot closing in', dutch: 'Kavel nadert', german: 'Los schließt in', hebrew: 'פריט נסגר עוד', russian: 'Лот закрывается', chinese: '批次即将关闭', french: 'Lot se ferme dans'};
+					return {english: 'Lot closing in', dutch: 'Kavel nadert', german: 'Los schließt in', hebrew: 'פריט נסגר עוד', russian: 'Лот закрывается', chinese: '批次即将关闭', french: 'Lot se ferme dans', spanish: 'El lote se cierra en'};
 				case 'LotProgress':
-					return {english: 'Lot Progress', dutch: 'Voortgang kavel', german: 'Los-Fortschritt', hebrew: 'התקדמות הפריט', russian: 'Прогресс лота', chinese: '拍品进度', french: 'Progression du lot'};
+					return {english: 'Lot Progress', dutch: 'Voortgang kavel', german: 'Los-Fortschritt', hebrew: 'התקדמות הפריט', russian: 'Прогресс лота', chinese: '拍品进度', french: 'Progression du lot', spanish: 'Progreso del lote'};
 				case 'LotValue':
 					var _p21 = _p4._0;
 					return {
@@ -35067,18 +35172,19 @@ var _Gizra$circuit_bid$Translate$translateString = F2(
 						hebrew: A2(_elm_lang$core$Basics_ops['++'], 'פריט ', _p21),
 						russian: A2(_elm_lang$core$Basics_ops['++'], 'Лот ', _p21),
 						chinese: A2(_elm_lang$core$Basics_ops['++'], '批次 ', _p21),
-						french: A2(_elm_lang$core$Basics_ops['++'], 'Lot ', _p21)
+						french: A2(_elm_lang$core$Basics_ops['++'], 'Lot ', _p21),
+						spanish: A2(_elm_lang$core$Basics_ops['++'], 'Lote ', _p21)
 					};
 				case 'LotWithdrawnFromSale':
-					return {english: 'Lot withdrawn from sale', dutch: 'Kavel uit de veiling gehaald', german: 'Dieses Los wurde zurückgezogen', hebrew: 'פריט זה הוצא מהמכירה', russian: 'Лот был отозван с продажи', chinese: '批次已撤销出售', french: 'Lot retiré de la vente'};
+					return {english: 'Lot withdrawn from sale', dutch: 'Kavel uit de veiling gehaald', german: 'Dieses Los wurde zurückgezogen', hebrew: 'פריט זה הוצא מהמכירה', russian: 'Лот был отозван с продажи', chinese: '批次已撤销出售', french: 'Lot retiré de la vente', spanish: 'Lote retirado de la subasta'};
 				case 'Mail':
-					return {english: 'Mail', dutch: 'Schriftelijk', german: 'Schriftlich', hebrew: 'מייל', russian: 'Почта', chinese: '邮件', french: 'Courrier'};
+					return {english: 'Mail', dutch: 'Schriftelijk', german: 'Schriftlich', hebrew: 'מייל', russian: 'Почта', chinese: '邮件', french: 'Courrier', spanish: 'Correo'};
 				case 'MailAuctionOpen':
-					return {english: 'Mail auction open', dutch: 'Schriftelijk veiling geopend', german: 'Schriftliche Auktion', hebrew: 'מכירה במייל פתוחה', russian: 'Открытый почтовый аукцион', chinese: '邮件拍卖开启', french: 'Enchère par courrier ouverte'};
+					return {english: 'Mail auction open', dutch: 'Schriftelijk veiling geopend', german: 'Schriftliche Auktion', hebrew: 'מכירה במייל פתוחה', russian: 'Открытый почтовый аукцион', chinese: '邮件拍卖开启', french: 'Enchère par courrier ouverte', spanish: 'Subasta por correo abierta'};
 				case 'Manuscripts':
-					return {english: 'Manuscripts', dutch: 'Manuscript', german: 'Manuskripte', hebrew: 'ספרים', russian: 'Манускрипты', chinese: '手稿', french: 'Manuscrits'};
+					return {english: 'Manuscripts', dutch: 'Manuscript', german: 'Manuskripte', hebrew: 'ספרים', russian: 'Манускрипты', chinese: '手稿', french: 'Manuscrits', spanish: 'Manuscritos'};
 				case 'Messages':
-					return {english: 'Messages', dutch: 'Berichten', german: 'Meldungen', hebrew: 'הודעות', russian: 'Сообщения', chinese: '消息', french: 'Messages'};
+					return {english: 'Messages', dutch: 'Berichten', german: 'Meldungen', hebrew: 'הודעות', russian: 'Сообщения', chinese: '消息', french: 'Messages', spanish: 'Mensajes'};
 				case 'MinimumPrice':
 					var formattedPrice = A2(_Gizra$circuit_bid$Amount$showAmountWithCurrencyText, _p4._1, _p4._0);
 					return {
@@ -35088,12 +35194,13 @@ var _Gizra$circuit_bid$Translate$translateString = F2(
 						hebrew: A2(_elm_lang$core$Basics_ops['++'], 'מחיר מינימלי ', formattedPrice),
 						russian: A2(_elm_lang$core$Basics_ops['++'], 'Минимальная цена ', formattedPrice),
 						chinese: A2(_elm_lang$core$Basics_ops['++'], '最低价格 ', formattedPrice),
-						french: A2(_elm_lang$core$Basics_ops['++'], 'Prix minimum ', formattedPrice)
+						french: A2(_elm_lang$core$Basics_ops['++'], 'Prix minimum ', formattedPrice),
+						spanish: A2(_elm_lang$core$Basics_ops['++'], 'Precio mínimo ', formattedPrice)
 					};
 				case 'Minutes':
-					return {english: 'Minutes', dutch: 'Minuten', german: 'Minutten', hebrew: 'דקות', russian: 'Минуты', chinese: '分钟', french: 'Minutes'};
+					return {english: 'Minutes', dutch: 'Minuten', german: 'Minutten', hebrew: 'דקות', russian: 'Минуты', chinese: '分钟', french: 'Minutes', spanish: 'Minutos'};
 				case 'MyAccount':
-					return {english: 'My Account', dutch: 'Mijn rekening', german: 'Mein Konto', hebrew: 'החשבון שלי', russian: 'Мой аккаунт', chinese: '我的账户', french: 'Mon compte'};
+					return {english: 'My Account', dutch: 'Mijn rekening', german: 'Mein Konto', hebrew: 'החשבון שלי', russian: 'Мой аккаунт', chinese: '我的账户', french: 'Mon compte', spanish: 'Mi cuenta'};
 				case 'MyBid':
 					var value = A2(_Gizra$circuit_bid$Amount$showAmountWithCurrencyText, _p4._0, _p4._1);
 					return {
@@ -35103,36 +35210,37 @@ var _Gizra$circuit_bid$Translate$translateString = F2(
 						hebrew: A2(_elm_lang$core$Basics_ops['++'], 'ההצעה שלי: ', value),
 						russian: A2(_elm_lang$core$Basics_ops['++'], 'Моя ставка: ', value),
 						chinese: A2(_elm_lang$core$Basics_ops['++'], '我的出价: ', value),
-						french: A2(_elm_lang$core$Basics_ops['++'], 'Mon offre: ', value)
+						french: A2(_elm_lang$core$Basics_ops['++'], 'Mon offre: ', value),
+						spanish: A2(_elm_lang$core$Basics_ops['++'], 'Mi puja: ', value)
 					};
 				case 'MyBids':
-					return {english: 'My Bids', dutch: 'Mijn biedingen', german: 'Meine Gebote', hebrew: 'ההצעות שלי', russian: 'Мои ставки', chinese: '我的出价', french: 'Mes offres'};
+					return {english: 'My Bids', dutch: 'Mijn biedingen', german: 'Meine Gebote', hebrew: 'ההצעות שלי', russian: 'Мои ставки', chinese: '我的出价', french: 'Mes offres', spanish: 'Mis pujas'};
 				case 'MyBidTitle':
-					return {english: 'My Bid', dutch: 'Mijn bod', german: 'Mein Gebot', hebrew: 'ההצעה שלי', russian: 'Моя ставка', chinese: '我的出价', french: 'Mon offre'};
+					return {english: 'My Bid', dutch: 'Mijn bod', german: 'Mein Gebot', hebrew: 'ההצעה שלי', russian: 'Моя ставка', chinese: '我的出价', french: 'Mon offre', spanish: 'Mi puja'};
 				case 'Name':
-					return {english: 'Name', dutch: 'Naam', german: 'Name', hebrew: 'שם', russian: 'Имя', chinese: '名称', french: 'Nom'};
+					return {english: 'Name', dutch: 'Naam', german: 'Name', hebrew: 'שם', russian: 'Имя', chinese: '名称', french: 'Nom', spanish: 'Nombre'};
 				case 'NoBidsPlaced':
-					return {english: 'No bids placed', dutch: 'Geen biedingen geplaatst', german: 'Keine Gebote gegeben', hebrew: 'לא הוגשו הצעות', russian: 'Ставок не было сделано', chinese: '没有出价', french: 'Aucune offre placée'};
+					return {english: 'No bids placed', dutch: 'Geen biedingen geplaatst', german: 'Keine Gebote gegeben', hebrew: 'לא הוגשו הצעות', russian: 'Ставок не было сделано', chinese: '没有出价', french: 'Aucune offre placée', spanish: 'No se han realizado pujas'};
 				case 'NoClosed':
-					return {english: 'No item is closed yet', dutch: 'Er is nog geen kavel gesloten', german: 'Kein Los ist bereits versteigert', hebrew: 'אין פריטים שנסגרו', russian: 'Предметы еще не закрыты', chinese: '尚无关闭的项目', french: 'Aucun article n\'est encore fermé'};
+					return {english: 'No item is closed yet', dutch: 'Er is nog geen kavel gesloten', german: 'Kein Los ist bereits versteigert', hebrew: 'אין פריטים שנסגרו', russian: 'Предметы еще не закрыты', chinese: '尚无关闭的项目', french: 'Aucun article n\'est encore fermé', spanish: 'Todavía no se ha cerrado ningún lote'};
 				case 'NoConnectedSales':
-					return {english: 'No connected sales', dutch: 'No connected sales', german: 'No connected sales', hebrew: 'אין מכירות מקושרות', russian: 'Нет связанных продаж', chinese: '没有关联的销售', french: 'Aucune vente connectée'};
+					return {english: 'No connected sales', dutch: 'No connected sales', german: 'No connected sales', hebrew: 'אין מכירות מקושרות', russian: 'Нет связанных продаж', chinese: '没有关联的销售', french: 'Aucune vente connectée', spanish: 'No hay subastas conectadas'};
 				case 'MyCredit':
-					return {english: 'Bidding Limits', dutch: 'Mijn tegoed', german: 'Mein Kredit', hebrew: 'האשראי שלי', russian: 'Мой кредит', chinese: '我的信用', french: 'Mon crédit'};
+					return {english: 'Bidding Limits', dutch: 'Mijn tegoed', german: 'Mein Kredit', hebrew: 'האשראי שלי', russian: 'Мой кредит', chinese: '我的信用', french: 'Mon crédit', spanish: 'Límites de puja'};
 				case 'BelowMinPrice':
-					return {english: 'Below min', dutch: 'Onder minimum', german: 'Unter Minimum', hebrew: 'מתחת למינימום', russian: 'Ниже мин.', chinese: '低于最低价', french: 'Sous minimum'};
+					return {english: 'Below min', dutch: 'Onder minimum', german: 'Unter Minimum', hebrew: 'מתחת למינימום', russian: 'Ниже мин.', chinese: '低于最低价', french: 'Sous minimum', spanish: 'Bajo el mínimo'};
 				case 'MinPriceLabel':
-					return {english: 'Min price', dutch: 'Minimum prijs', german: 'Mindestpreis', hebrew: 'מחיר מינימלי', russian: 'Мин. цена', chinese: '最低价格', french: 'Prix minimum'};
+					return {english: 'Min price', dutch: 'Minimum prijs', german: 'Mindestpreis', hebrew: 'מחיר מינימלי', russian: 'Мин. цена', chinese: '最低价格', french: 'Prix minimum', spanish: 'Precio mín.'};
 				case 'NextBid':
-					return {english: 'Next bid', dutch: 'Volgend bod', german: 'Nächstes Gebot', hebrew: 'הצעה הבאה', russian: 'Следующая ставка', chinese: '下一个出价', french: 'Prochaine offre'};
+					return {english: 'Next bid', dutch: 'Volgend bod', german: 'Nächstes Gebot', hebrew: 'הצעה הבאה', russian: 'Следующая ставка', chinese: '下一个出价', french: 'Prochaine offre', spanish: 'Siguiente puja'};
 				case 'NoSelectedItem':
-					return {english: 'No selected item', dutch: 'Geen geselecteerd item', german: 'No selected item', hebrew: 'אין פריט נבחר', russian: 'Пункт не выбран', chinese: '未选择的项目', french: 'Aucun article sélectionné'};
+					return {english: 'No selected item', dutch: 'Geen geselecteerd item', german: 'No selected item', hebrew: 'אין פריט נבחר', russian: 'Пункт не выбран', chinese: '未选择的项目', french: 'Aucun article sélectionné', spanish: 'Ningún lote seleccionado'};
 				case 'NotConnected':
-					return {english: 'Not Connected', dutch: 'Niet verbonden', german: 'nicht verbunden', hebrew: 'לא מחובר', russian: 'Не подключен', chinese: '未连接', french: 'Non connecté'};
+					return {english: 'Not Connected', dutch: 'Niet verbonden', german: 'nicht verbunden', hebrew: 'לא מחובר', russian: 'Не подключен', chinese: '未连接', french: 'Non connecté', spanish: 'No conectado'};
 				case 'BidNotSentLiveFeedStale':
-					return {english: 'Your bid was not sent: the live feed is reconnecting. Please try again in a moment.', dutch: 'Uw bod is niet verzonden: de liveverbinding wordt hersteld. Probeer het zo opnieuw.', german: 'Ihr Gebot wurde nicht gesendet: die Live-Verbindung wird wiederhergestellt. Bitte versuchen Sie es gleich noch einmal.', hebrew: 'הצעתך לא נשלחה: החיבור החי מתחבר מחדש. נסו שוב בעוד רגע.', russian: 'Ваша ставка не отправлена: восстанавливается прямое соединение. Повторите попытку через мгновение.', chinese: '您的出价未发送：正在重新连接实时数据。请稍后再试。', french: 'Votre offre n\'a pas été envoyée : la connexion en direct se rétablit. Veuillez réessayer dans un instant.'};
+					return {english: 'Your bid was not sent: the live feed is reconnecting. Please try again in a moment.', dutch: 'Uw bod is niet verzonden: de liveverbinding wordt hersteld. Probeer het zo opnieuw.', german: 'Ihr Gebot wurde nicht gesendet: die Live-Verbindung wird wiederhergestellt. Bitte versuchen Sie es gleich noch einmal.', hebrew: 'הצעתך לא נשלחה: החיבור החי מתחבר מחדש. נסו שוב בעוד רגע.', russian: 'Ваша ставка не отправлена: восстанавливается прямое соединение. Повторите попытку через мгновение.', chinese: '您的出价未发送：正在重新连接实时数据。请稍后再试。', french: 'Votre offre n\'a pas été envoyée : la connexion en direct se rétablit. Veuillez réessayer dans un instant.', spanish: 'Su puja no se ha enviado: la transmisión en vivo se está reconectando. Inténtelo de nuevo en un momento.'};
 				case 'BidOutcomeCheckingMessage':
-					return {english: 'We have not received a confirmation for your bid yet. Checking with the server…', dutch: 'We hebben nog geen bevestiging van uw bod ontvangen. We controleren het bij de server…', german: 'Wir haben noch keine Bestätigung für Ihr Gebot erhalten. Wir prüfen beim Server…', hebrew: 'טרם התקבל אישור להצעתך. בודקים מול השרת…', russian: 'Подтверждение вашей ставки ещё не получено. Проверяем на сервере…', chinese: '尚未收到您出价的确认。正在向服务器核实…', french: 'Nous n\'avons pas encore reçu de confirmation pour votre offre. Vérification auprès du serveur…'};
+					return {english: 'We have not received a confirmation for your bid yet. Checking with the server…', dutch: 'We hebben nog geen bevestiging van uw bod ontvangen. We controleren het bij de server…', german: 'Wir haben noch keine Bestätigung für Ihr Gebot erhalten. Wir prüfen beim Server…', hebrew: 'טרם התקבל אישור להצעתך. בודקים מול השרת…', russian: 'Подтверждение вашей ставки ещё не получено. Проверяем на сервере…', chinese: '尚未收到您出价的确认。正在向服务器核实…', french: 'Nous n\'avons pas encore reçu de confirmation pour votre offre. Vérification auprès du serveur…', spanish: 'Todavía no hemos recibido la confirmación de su puja. Comprobando con el servidor…'};
 				case 'BidOutcomeUnknownMessage':
 					var amountWithCurrency = A2(_Gizra$circuit_bid$Amount$showAmountWithCurrencyText, _p4._0, _p4._1);
 					return {
@@ -35163,40 +35271,44 @@ var _Gizra$circuit_bid$Translate$translateString = F2(
 						french: A2(
 							_elm_lang$core$Basics_ops['++'],
 							'Nous n\'avons pas pu confirmer votre offre de ',
-							A2(_elm_lang$core$Basics_ops['++'], amountWithCurrency, '. Vérifiez le prix actuel et enchérissez de nouveau si nécessaire.'))
+							A2(_elm_lang$core$Basics_ops['++'], amountWithCurrency, '. Vérifiez le prix actuel et enchérissez de nouveau si nécessaire.')),
+						spanish: A2(
+							_elm_lang$core$Basics_ops['++'],
+							'No hemos podido confirmar su puja de ',
+							A2(_elm_lang$core$Basics_ops['++'], amountWithCurrency, '. Compruebe el precio actual y vuelva a pujar si es necesario.'))
 					};
 				case 'BiddingPausedLiveFeed':
-					return {english: 'Bidding is paused while we reconnect to the live feed', dutch: 'Bieden is gepauzeerd terwijl we de liveverbinding herstellen', german: 'Das Bieten ist pausiert, während die Live-Verbindung wiederhergestellt wird', hebrew: 'ההצעות מושהות בזמן שהחיבור החי מתחבר מחדש', russian: 'Ставки приостановлены, пока восстанавливается прямое соединение', chinese: '正在重新连接实时数据，出价暂停', french: 'Les enchères sont en pause pendant le rétablissement de la connexion en direct'};
+					return {english: 'Bidding is paused while we reconnect to the live feed', dutch: 'Bieden is gepauzeerd terwijl we de liveverbinding herstellen', german: 'Das Bieten ist pausiert, während die Live-Verbindung wiederhergestellt wird', hebrew: 'ההצעות מושהות בזמן שהחיבור החי מתחבר מחדש', russian: 'Ставки приостановлены, пока восстанавливается прямое соединение', chinese: '正在重新连接实时数据，出价暂停', french: 'Les enchères sont en pause pendant le rétablissement de la connexion en direct', spanish: 'Las pujas están en pausa mientras nos reconectamos a la transmisión en vivo'};
 				case 'BiddingResumesShortly':
-					return {english: 'Bidding resumes as soon as the feed is back.', dutch: 'Bieden gaat verder zodra de verbinding terug is.', german: 'Das Bieten geht weiter, sobald die Verbindung wieder steht.', hebrew: 'ההצעות יתחדשו ברגע שהחיבור יחזור.', russian: 'Ставки возобновятся, как только соединение восстановится.', chinese: '连接恢复后即可继续出价。', french: 'Les enchères reprennent dès que la connexion est rétablie.'};
+					return {english: 'Bidding resumes as soon as the feed is back.', dutch: 'Bieden gaat verder zodra de verbinding terug is.', german: 'Das Bieten geht weiter, sobald die Verbindung wieder steht.', hebrew: 'ההצעות יתחדשו ברגע שהחיבור יחזור.', russian: 'Ставки возобновятся, как только соединение восстановится.', chinese: '连接恢复后即可继续出价。', french: 'Les enchères reprennent dès que la connexion est rétablie.', spanish: 'Las pujas se reanudarán en cuanto vuelva la transmisión.'};
 				case 'LiveFeedCatchingUp':
-					return {english: 'Catching up with the live feed…', dutch: 'De liveverbinding wordt bijgewerkt…', german: 'Live-Daten werden nachgeladen…', hebrew: 'מתעדכנים מהשידור החי…', russian: 'Обновляем данные…', chinese: '正在同步实时数据…', french: 'Mise à jour du direct…'};
+					return {english: 'Catching up with the live feed…', dutch: 'De liveverbinding wordt bijgewerkt…', german: 'Live-Daten werden nachgeladen…', hebrew: 'מתעדכנים מהשידור החי…', russian: 'Обновляем данные…', chinese: '正在同步实时数据…', french: 'Mise à jour du direct…', spanish: 'Poniéndose al día con la transmisión en vivo…'};
 				case 'LiveFeedReconnecting':
-					return {english: 'Reconnecting to the live feed…', dutch: 'Opnieuw verbinden met de liveverbinding…', german: 'Verbindung zum Live-Feed wird wiederhergestellt…', hebrew: 'מתחברים מחדש לשידור החי…', russian: 'Восстанавливаем прямое соединение…', chinese: '正在重新连接实时数据…', french: 'Reconnexion au direct…'};
+					return {english: 'Reconnecting to the live feed…', dutch: 'Opnieuw verbinden met de liveverbinding…', german: 'Verbindung zum Live-Feed wird wiederhergestellt…', hebrew: 'מתחברים מחדש לשידור החי…', russian: 'Восстанавливаем прямое соединение…', chinese: '正在重新连接实时数据…', french: 'Reconnexion au direct…', spanish: 'Reconectando con la transmisión en vivo…'};
 				case 'LiveFeedSlow':
-					return {english: 'The live feed is slow right now. Bids may take longer to be confirmed.', dutch: 'De liveverbinding is nu traag. Het bevestigen van biedingen kan langer duren.', german: 'Die Live-Verbindung ist gerade langsam. Gebote werden möglicherweise später bestätigt.', hebrew: 'השידור החי איטי כרגע. אישור ההצעות עשוי להתעכב.', russian: 'Прямое соединение сейчас работает медленно. Подтверждение ставок может занять больше времени.', chinese: '实时数据目前较慢，出价确认可能需要更长时间。', french: 'Le direct est lent en ce moment. La confirmation des offres peut prendre plus de temps.'};
+					return {english: 'The live feed is slow right now. Bids may take longer to be confirmed.', dutch: 'De liveverbinding is nu traag. Het bevestigen van biedingen kan langer duren.', german: 'Die Live-Verbindung ist gerade langsam. Gebote werden möglicherweise später bestätigt.', hebrew: 'השידור החי איטי כרגע. אישור ההצעות עשוי להתעכב.', russian: 'Прямое соединение сейчас работает медленно. Подтверждение ставок может занять больше времени.', chinese: '实时数据目前较慢，出价确认可能需要更长时间。', french: 'Le direct est lent en ce moment. La confirmation des offres peut prendre plus de temps.', spanish: 'La transmisión en vivo va lenta en este momento. Las pujas pueden tardar más en confirmarse.'};
 				case 'LiveFeedUpToDate':
-					return {english: 'Up to date — the live feed caught up.', dutch: 'Bijgewerkt — de liveverbinding is weer actueel.', german: 'Auf dem neuesten Stand — der Live-Feed hat aufgeholt.', hebrew: 'מעודכן — השידור החי הדביק את הפער.', russian: 'Данные актуальны — прямое соединение восстановлено.', chinese: '已同步——实时数据已更新。', french: 'À jour — le direct a rattrapé son retard.'};
+					return {english: 'Up to date — the live feed caught up.', dutch: 'Bijgewerkt — de liveverbinding is weer actueel.', german: 'Auf dem neuesten Stand — der Live-Feed hat aufgeholt.', hebrew: 'מעודכן — השידור החי הדביק את הפער.', russian: 'Данные актуальны — прямое соединение восстановлено.', chinese: '已同步——实时数据已更新。', french: 'À jour — le direct a rattrapé son retard.', spanish: 'Al día: la transmisión en vivo se ha actualizado.'};
 				case 'LiveFeedSlowTitle':
-					return {english: 'Live feed: slow connection', dutch: 'Liveverbinding: trage verbinding', german: 'Live-Verbindung: langsame Verbindung', hebrew: 'שידור חי: חיבור איטי', russian: 'Прямое соединение: медленная связь', chinese: '实时数据：连接缓慢', french: 'Direct : connexion lente'};
+					return {english: 'Live feed: slow connection', dutch: 'Liveverbinding: trage verbinding', german: 'Live-Verbindung: langsame Verbindung', hebrew: 'שידור חי: חיבור איטי', russian: 'Прямое соединение: медленная связь', chinese: '实时数据：连接缓慢', french: 'Direct : connexion lente', spanish: 'Transmisión en vivo: conexión lenta'};
 				case 'NotSold':
-					return {english: 'Not Sold', dutch: 'Niet verkocht', german: 'Nicht verkauft', hebrew: 'לא נמכר', russian: 'Не продано', chinese: '未出售', french: 'Non vendu'};
+					return {english: 'Not Sold', dutch: 'Niet verkocht', german: 'Nicht verkauft', hebrew: 'לא נמכר', russian: 'Не продано', chinese: '未出售', french: 'Non vendu', spanish: 'No vendido'};
 				case 'NowBidding':
-					return {english: 'Now Bidding', dutch: 'Nu bieden', german: 'Aktives Los', hebrew: 'עכשיו במכירה', russian: 'Текущий лот', chinese: '正在出价', french: 'En cours d\'enchère'};
+					return {english: 'Now Bidding', dutch: 'Nu bieden', german: 'Aktives Los', hebrew: 'עכשיו במכירה', russian: 'Текущий лот', chinese: '正在出价', french: 'En cours d\'enchère', spanish: 'Pujando ahora'};
 				case 'Numismatics':
-					return {english: 'Numismatics', dutch: 'Numismatics', german: 'Numismatics', hebrew: 'מטבעות', russian: 'Нумизматика', chinese: '钱币学', french: 'Numismatique'};
+					return {english: 'Numismatics', dutch: 'Numismatics', german: 'Numismatics', hebrew: 'מטבעות', russian: 'Нумизматика', chinese: '钱币学', french: 'Numismatique', spanish: 'Numismática'};
 				case 'NumberInput':
-					return {english: 'Please type in the number without thousands separator and decimal places.', dutch: 'Typ het getal in zonder scheidingsteken voor duizendtallen en decimalen.', german: 'Bitte geben Sie die Zahl ohne Tausendertrennzeichen und Dezimalstellen ein.', hebrew: 'אנא הזן מספר ללא סימון לאלפים או נקודה עשרונית', russian: 'Пожалуйста, введите число без разделителя тысяч и десятичных знаков.', chinese: '请不要使用千位分隔符和小数点输入数字。', french: 'Veuillez taper le nombre sans séparateur de milliers et sans décimales.'};
+					return {english: 'Please type in the number without thousands separator and decimal places.', dutch: 'Typ het getal in zonder scheidingsteken voor duizendtallen en decimalen.', german: 'Bitte geben Sie die Zahl ohne Tausendertrennzeichen und Dezimalstellen ein.', hebrew: 'אנא הזן מספר ללא סימון לאלפים או נקודה עשרונית', russian: 'Пожалуйста, введите число без разделителя тысяч и десятичных знаков.', chinese: '请不要使用千位分隔符和小数点输入数字。', french: 'Veuillez taper le nombre sans séparateur de milliers et sans décimales.', spanish: 'Escriba el número sin separador de miles ni decimales.'};
 				case 'Offer':
-					return {english: 'Offer', dutch: 'Aanbod', german: 'Gebot', hebrew: 'הצעה', russian: 'Предложение', chinese: '报价', french: 'Offre'};
+					return {english: 'Offer', dutch: 'Aanbod', german: 'Gebot', hebrew: 'הצעה', russian: 'Предложение', chinese: '报价', french: 'Offre', spanish: 'Puja'};
 				case 'Online':
-					return {english: 'Online', dutch: 'Online', german: 'Online', hebrew: 'מחובר', russian: 'Онлайн', chinese: '在线', french: 'En ligne'};
+					return {english: 'Online', dutch: 'Online', german: 'Online', hebrew: 'מחובר', russian: 'Онлайн', chinese: '在线', french: 'En ligne', spanish: 'En línea'};
 				case 'OnlineAgent':
-					return {english: 'Online agent', dutch: 'Autobod', german: 'Autogebot', hebrew: 'סוכן חכם', russian: 'Онлайн-агент', chinese: '在线代理', french: 'Agent en ligne'};
+					return {english: 'Online agent', dutch: 'Autobod', german: 'Autogebot', hebrew: 'סוכן חכם', russian: 'Онлайн-агент', chinese: '在线代理', french: 'Agent en ligne', spanish: 'Agente en línea'};
 				case 'Opening':
-					return {english: 'Opening', dutch: 'Inzet', german: 'Ausruf', hebrew: 'פתיחה', russian: 'Открытие', chinese: '开盘', french: 'Ouverture'};
+					return {english: 'Opening', dutch: 'Inzet', german: 'Ausruf', hebrew: 'פתיחה', russian: 'Открытие', chinese: '开盘', french: 'Ouverture', spanish: 'Salida'};
 				case 'OpeningPrice':
-					return {english: 'Opening price', dutch: 'Inzet', german: 'Ausruf', hebrew: 'מחיר פתיחה', russian: 'Начальная цена', chinese: '开盘价', french: 'Prix d\'ouverture'};
+					return {english: 'Opening price', dutch: 'Inzet', german: 'Ausruf', hebrew: 'מחיר פתיחה', russian: 'Начальная цена', chinese: '开盘价', french: 'Prix d\'ouverture', spanish: 'Precio de salida'};
 				case 'OpeningPriceAmount':
 					var value = A2(_Gizra$circuit_bid$Amount$showAmountWithCurrencyText, _p4._0, _p4._1);
 					return {
@@ -35206,10 +35318,11 @@ var _Gizra$circuit_bid$Translate$translateString = F2(
 						hebrew: A2(_elm_lang$core$Basics_ops['++'], 'מחיר פתיחה ', value),
 						russian: A2(_elm_lang$core$Basics_ops['++'], 'Начальная цена ', value),
 						chinese: A2(_elm_lang$core$Basics_ops['++'], '开盘价 ', value),
-						french: A2(_elm_lang$core$Basics_ops['++'], 'Prix d\'ouverture ', value)
+						french: A2(_elm_lang$core$Basics_ops['++'], 'Prix d\'ouverture ', value),
+						spanish: A2(_elm_lang$core$Basics_ops['++'], 'Precio de salida ', value)
 					};
 				case 'Or':
-					return {english: 'Or', dutch: 'of', german: 'oder', hebrew: 'או', russian: 'или', chinese: '或', french: 'Ou'};
+					return {english: 'Or', dutch: 'of', german: 'oder', hebrew: 'או', russian: 'или', chinese: '或', french: 'Ou', spanish: 'O'};
 				case 'OtherBidRevokedMessage':
 					var value = A2(_Gizra$circuit_bid$Amount$showAmountWithCurrencyText, _p4._0, _p4._1);
 					return {
@@ -35237,10 +35350,14 @@ var _Gizra$circuit_bid$Translate$translateString = F2(
 						french: A2(
 							_elm_lang$core$Basics_ops['++'],
 							'Une offre de ',
-							A2(_elm_lang$core$Basics_ops['++'], value, ' a été révoquée'))
+							A2(_elm_lang$core$Basics_ops['++'], value, ' a été révoquée')),
+						spanish: A2(
+							_elm_lang$core$Basics_ops['++'],
+							'Una puja de ',
+							A2(_elm_lang$core$Basics_ops['++'], value, ' ha sido cancelada'))
 					};
 				case 'OwnBidLabel':
-					return {english: 'Your bid', dutch: 'Uw bod', german: 'Ihr Gebot', hebrew: 'ההצעה שלך', russian: 'Ваша ставка', chinese: '您的出价', french: 'Votre enchère'};
+					return {english: 'Your bid', dutch: 'Uw bod', german: 'Ihr Gebot', hebrew: 'ההצעה שלך', russian: 'Ваша ставка', chinese: '您的出价', french: 'Votre enchère', spanish: 'Su puja'};
 				case 'OwnBidRevokedMessage':
 					var value = A2(_Gizra$circuit_bid$Amount$showAmountWithCurrencyText, _p4._0, _p4._1);
 					return {
@@ -35271,7 +35388,11 @@ var _Gizra$circuit_bid$Translate$translateString = F2(
 						french: A2(
 							_elm_lang$core$Basics_ops['++'],
 							'Votre offre de ',
-							A2(_elm_lang$core$Basics_ops['++'], value, ' a été révoquée'))
+							A2(_elm_lang$core$Basics_ops['++'], value, ' a été révoquée')),
+						spanish: A2(
+							_elm_lang$core$Basics_ops['++'],
+							'Su puja de ',
+							A2(_elm_lang$core$Basics_ops['++'], value, ' ha sido cancelada'))
 					};
 				case 'OwnBidRevokedToFloorMessage':
 					var value = A2(_Gizra$circuit_bid$Amount$showAmountWithCurrencyText, _p4._0, _p4._1);
@@ -35303,32 +35424,36 @@ var _Gizra$circuit_bid$Translate$translateString = F2(
 						french: A2(
 							_elm_lang$core$Basics_ops['++'],
 							'L\'enchérisseur a révoqué votre offre de ',
-							A2(_elm_lang$core$Basics_ops['++'], value, ' pour une enchère au sol'))
+							A2(_elm_lang$core$Basics_ops['++'], value, ' pour une enchère au sol')),
+						spanish: A2(
+							_elm_lang$core$Basics_ops['++'],
+							'El subastador ha cancelado su puja de ',
+							A2(_elm_lang$core$Basics_ops['++'], value, ' en favor de una puja de sala'))
 					};
 				case 'PageNotFound':
-					return {english: 'Sorry, nothing found in this URL.', dutch: 'Sorry, nothing found in this URL', german: 'Entschuldigung, unter dieser URL konnten wir nichts finden', hebrew: 'טעות, הדף לא נמצא', russian: 'Извините, по этому URL ничего не найдено.', chinese: '抱歉，此链接未找到任何内容。', french: 'Désolé, rien n\'a été trouvé à cette URL.'};
+					return {english: 'Sorry, nothing found in this URL.', dutch: 'Sorry, nothing found in this URL', german: 'Entschuldigung, unter dieser URL konnten wir nichts finden', hebrew: 'טעות, הדף לא נמצא', russian: 'Извините, по этому URL ничего не найдено.', chinese: '抱歉，此链接未找到任何内容。', french: 'Désolé, rien n\'a été trouvé à cette URL.', spanish: 'Lo sentimos, no se ha encontrado nada en esta URL.'};
 				case 'Password':
-					return {english: 'Password', dutch: 'Wachtwoord', german: 'Passwort', hebrew: 'סיסמא', russian: 'Пароль', chinese: '密码', french: 'Mot de passe'};
+					return {english: 'Password', dutch: 'Wachtwoord', german: 'Passwort', hebrew: 'סיסמא', russian: 'Пароль', chinese: '密码', french: 'Mot de passe', spanish: 'Contraseña'};
 				case 'PasswordsDontMatch':
-					return {english: 'Passwords don\'t match', dutch: 'Wachtwoorden komen niet overeen', german: 'Passwörter stimmen nicht überein', hebrew: 'הסיסמאות אינן זהות', russian: 'Пароли не совпадают', chinese: '密码不匹配', french: 'Les mots de passe ne correspondent pas'};
+					return {english: 'Passwords don\'t match', dutch: 'Wachtwoorden komen niet overeen', german: 'Passwörter stimmen nicht überein', hebrew: 'הסיסמאות אינן זהות', russian: 'Пароли не совпадают', chinese: '密码不匹配', french: 'Les mots de passe ne correspondent pas', spanish: 'Las contraseñas no coinciden'};
 				case 'Paused':
-					return {english: 'Stand By', dutch: 'Stand-by', german: 'Bitte warten', hebrew: 'המתנה', russian: 'Ожидание', chinese: '待命', french: 'Stand-by'};
+					return {english: 'Stand By', dutch: 'Stand-by', german: 'Bitte warten', hebrew: 'המתנה', russian: 'Ожидание', chinese: '待命', french: 'Stand-by', spanish: 'En espera'};
 				case 'PausedBackShortly':
-					return {english: 'Paused - back shortly', dutch: 'Gepauzeerd - binnenkort terug', german: 'Pause - gleich geht es weiter!', hebrew: 'בהפסקה - תשוב בקרוב', russian: 'Пауза - скоро продолжим', chinese: '暂停 - 即将回来', french: 'Pause - de retour sous peu'};
+					return {english: 'Paused - back shortly', dutch: 'Gepauzeerd - binnenkort terug', german: 'Pause - gleich geht es weiter!', hebrew: 'בהפסקה - תשוב בקרוב', russian: 'Пауза - скоро продолжим', chinese: '暂停 - 即将回来', french: 'Pause - de retour sous peu', spanish: 'En pausa - volvemos enseguida'};
 				case 'PausedBackShortlyMessage':
-					return {english: 'Auction is paused. We will be back shortly.', dutch: 'Veiling is gepauzeerd. We zullen snel terug zijn.', german: 'PAUSE. Es geht in Kürze weiter.', hebrew: 'המכירה בהפסקה. נשוב בקרוב.', russian: 'Аукцион приостановлен. Мы скоро вернемся.', chinese: '拍卖已暂停。我们很快会回来。', french: 'L\'enchère est en pause. Nous serons de retour sous peu.'};
+					return {english: 'Auction is paused. We will be back shortly.', dutch: 'Veiling is gepauzeerd. We zullen snel terug zijn.', german: 'PAUSE. Es geht in Kürze weiter.', hebrew: 'המכירה בהפסקה. נשוב בקרוב.', russian: 'Аукцион приостановлен. Мы скоро вернемся.', chinese: '拍卖已暂停。我们很快会回来。', french: 'L\'enchère est en pause. Nous serons de retour sous peu.', spanish: 'La subasta está en pausa. Volveremos enseguida.'};
 				case 'PausedStartingSoon':
-					return {english: 'Starting soon', dutch: 'Begint binnenkort', german: 'Bald geht es los!', hebrew: 'בהמתנה - מתחילה בקרוב', russian: 'Скоро начнется', chinese: '即将开始', french: 'Commence bientôt'};
+					return {english: 'Starting soon', dutch: 'Begint binnenkort', german: 'Bald geht es los!', hebrew: 'בהמתנה - מתחילה בקרוב', russian: 'Скоро начнется', chinese: '即将开始', french: 'Commence bientôt', spanish: 'Comienza pronto'};
 				case 'PausedStartingSoonMessage':
-					return {english: 'The auction will start shortly.', dutch: 'De veiling start binnenkort.', german: 'Die Auktion beginnt in Kürze.', hebrew: 'המכירה תתחיל בקרוב.', russian: 'Аукцион скоро начнется.', chinese: '拍卖即将开始。', french: 'L\'enchère commencera sous peu.'};
+					return {english: 'The auction will start shortly.', dutch: 'De veiling start binnenkort.', german: 'Die Auktion beginnt in Kürze.', hebrew: 'המכירה תתחיל בקרוב.', russian: 'Аукцион скоро начнется.', chinese: '拍卖即将开始。', french: 'L\'enchère commencera sous peu.', spanish: 'La subasta comenzará en breve.'};
 				case 'Philately':
-					return {english: 'Philately', dutch: 'Philately', german: 'Philately', hebrew: 'בולים', russian: 'Филателия', chinese: '邮票收藏', french: 'Philatélie'};
+					return {english: 'Philately', dutch: 'Philately', german: 'Philately', hebrew: 'בולים', russian: 'Филателия', chinese: '邮票收藏', french: 'Philatélie', spanish: 'Filatelia'};
 				case 'Phone':
-					return {english: 'Phone', dutch: '', german: '', hebrew: '', russian: '', chinese: '', french: ''};
+					return {english: 'Phone', dutch: '', german: '', hebrew: '', russian: '', chinese: '', french: '', spanish: 'Teléfono'};
 				case 'PhoneNumber':
-					return {english: 'Phone number', dutch: 'Telefoonnummer', german: 'Telefonnummer', hebrew: 'טלפון', russian: 'Номер телефона', chinese: '电话号码', french: 'Numéro de téléphone'};
+					return {english: 'Phone number', dutch: 'Telefoonnummer', german: 'Telefonnummer', hebrew: 'טלפון', russian: 'Номер телефона', chinese: '电话号码', french: 'Numéro de téléphone', spanish: 'Número de teléfono'};
 				case 'PriceExcludesTaxesAndShipping':
-					return {english: '*Price does not include taxes or shipping fees.', dutch: '*Prijs is exclusief belastingen en verzendkosten.', german: '*Preis ohne Steuern und Versandkosten.', hebrew: '*המחיר אינו כולל מיסים או דמי משלוח.', russian: '*Цена не включает налоги и стоимость доставки.', chinese: '*价格不含税费和运费。', french: '*Prix hors taxes et frais d\'expédition.'};
+					return {english: '*Price does not include taxes or shipping fees.', dutch: '*Prijs is exclusief belastingen en verzendkosten.', german: '*Preis ohne Steuern und Versandkosten.', hebrew: '*המחיר אינו כולל מיסים או דמי משלוח.', russian: '*Цена не включает налоги и стоимость доставки.', chinese: '*价格不含税费和运费。', french: '*Prix hors taxes et frais d\'expédition.', spanish: '*El precio no incluye impuestos ni gastos de envío.'};
 				case 'PriceWithPremiumBreakdown':
 					var _p23 = _p4._1;
 					var _p22 = _p4._0;
@@ -35381,7 +35506,14 @@ var _Gizra$circuit_bid$Translate$translateString = F2(
 							A2(
 								_elm_lang$core$Basics_ops['++'],
 								' + ',
-								A2(_elm_lang$core$Basics_ops['++'], _p23, ' frais acheteur*')))
+								A2(_elm_lang$core$Basics_ops['++'], _p23, ' frais acheteur*'))),
+						spanish: A2(
+							_elm_lang$core$Basics_ops['++'],
+							_p22,
+							A2(
+								_elm_lang$core$Basics_ops['++'],
+								' + ',
+								A2(_elm_lang$core$Basics_ops['++'], _p23, ' com.*')))
 					};
 				case 'PriceWithPremiumBreakdownLong':
 					var _p25 = _p4._1;
@@ -35435,10 +35567,17 @@ var _Gizra$circuit_bid$Translate$translateString = F2(
 							A2(
 								_elm_lang$core$Basics_ops['++'],
 								' + ',
-								A2(_elm_lang$core$Basics_ops['++'], _p25, ' frais acheteur*')))
+								A2(_elm_lang$core$Basics_ops['++'], _p25, ' frais acheteur*'))),
+						spanish: A2(
+							_elm_lang$core$Basics_ops['++'],
+							_p24,
+							A2(
+								_elm_lang$core$Basics_ops['++'],
+								' + ',
+								A2(_elm_lang$core$Basics_ops['++'], _p25, ' de comisión del comprador*')))
 					};
 				case 'PlaceBid':
-					return {english: 'Place Bid', dutch: 'Bod plaatsen', german: 'Gebot abgeben', hebrew: 'הגש הצעה', russian: 'Сделать ставку', chinese: '出价', french: 'Placer une offre'};
+					return {english: 'Place Bid', dutch: 'Bod plaatsen', german: 'Gebot abgeben', hebrew: 'הגש הצעה', russian: 'Сделать ставку', chinese: '出价', french: 'Placer une offre', spanish: 'Pujar'};
 				case 'PlaceBidAmount':
 					var value = A2(_Gizra$circuit_bid$Amount$showAmountWithCurrencyText, _p4._0, _p4._1);
 					return {
@@ -35448,96 +35587,97 @@ var _Gizra$circuit_bid$Translate$translateString = F2(
 						hebrew: A2(_elm_lang$core$Basics_ops['++'], 'הגש הצעה ', value),
 						russian: A2(_elm_lang$core$Basics_ops['++'], 'Сделать ставку ', value),
 						chinese: A2(_elm_lang$core$Basics_ops['++'], '出价 ', value),
-						french: A2(_elm_lang$core$Basics_ops['++'], 'Faire une offre ', value)
+						french: A2(_elm_lang$core$Basics_ops['++'], 'Faire une offre ', value),
+						spanish: A2(_elm_lang$core$Basics_ops['++'], 'Pujar ', value)
 					};
 				case 'PleaseLogInToPlaceBids':
-					return {english: 'Please log in to place bids', dutch: 'Log in om te bieden', german: 'Bitte anmelden, um zu bieten', hebrew: 'התחבר כדי להציע הצעות', russian: 'Войдите, чтобы делать ставки', chinese: '请登录以出价', french: 'Connectez-vous pour enchérir'};
+					return {english: 'Please log in to place bids', dutch: 'Log in om te bieden', german: 'Bitte anmelden, um zu bieten', hebrew: 'התחבר כדי להציע הצעות', russian: 'Войдите, чтобы делать ставки', chinese: '请登录以出价', french: 'Connectez-vous pour enchérir', spanish: 'Inicie sesión para pujar'};
 				case 'PleaseWait':
-					return {english: 'Please wait...', dutch: 'Even geduld aub...', german: 'Die Auktion beginnt am ', hebrew: 'נא להמתין...', russian: 'Пожалуйста, подождите...', chinese: '请稍候...', french: 'Veuillez patienter...'};
+					return {english: 'Please wait...', dutch: 'Even geduld aub...', german: 'Die Auktion beginnt am ', hebrew: 'נא להמתין...', russian: 'Пожалуйста, подождите...', chinese: '请稍候...', french: 'Veuillez patienter...', spanish: 'Espere, por favor...'};
 				case 'PostSale':
-					return {english: 'Post Sale', dutch: 'Na verkoop', german: 'Post Verkauf', hebrew: 'לאחר המכירה', russian: 'После продажи', chinese: '售后', french: 'Après vente'};
+					return {english: 'Post Sale', dutch: 'Na verkoop', german: 'Post Verkauf', hebrew: 'לאחר המכירה', russian: 'После продажи', chinese: '售后', french: 'Après vente', spanish: 'Posventa'};
 				case 'Public':
-					return {english: 'Public', dutch: 'Openbaar', german: 'Öffentlichkeit', hebrew: 'פומבי', russian: 'Публичный', chinese: '公共的', french: 'Public'};
+					return {english: 'Public', dutch: 'Openbaar', german: 'Öffentlichkeit', hebrew: 'פומבי', russian: 'Публичный', chinese: '公共的', french: 'Public', spanish: 'Público'};
 				case 'PublicMessage':
-					return {english: 'Public Message', dutch: 'Openbaar bericht', german: 'Öffentliche Nachricht', hebrew: 'הודעה לציבור', russian: 'Публичное сообщение', chinese: '公开消息', french: 'Message public'};
+					return {english: 'Public Message', dutch: 'Openbaar bericht', german: 'Öffentliche Nachricht', hebrew: 'הודעה לציבור', russian: 'Публичное сообщение', chinese: '公开消息', french: 'Message public', spanish: 'Mensaje público'};
 				case 'MessageTheClerk':
-					return {english: 'Message the clerk', dutch: 'Stuur een bericht naar de veilingmeester', german: 'Nachricht an den Auktionator', hebrew: 'שלח הודעה לכרוז', russian: 'Написать аукционисту', chinese: '给拍卖师发消息', french: 'Envoyer un message au commissaire'};
+					return {english: 'Message the clerk', dutch: 'Stuur een bericht naar de veilingmeester', german: 'Nachricht an den Auktionator', hebrew: 'שלח הודעה לכרוז', russian: 'Написать аукционисту', chinese: '给拍卖师发消息', french: 'Envoyer un message au commissaire', spanish: 'Enviar un mensaje al operador'};
 				case 'NoPrivateMessages':
-					return {english: 'No private messages yet', dutch: 'Nog geen privéberichten', german: 'Noch keine privaten Nachrichten', hebrew: 'אין עדיין הודעות פרטיות', russian: 'Личных сообщений пока нет', chinese: '暂无私信', french: 'Pas encore de messages privés'};
+					return {english: 'No private messages yet', dutch: 'Nog geen privéberichten', german: 'Noch keine privaten Nachrichten', hebrew: 'אין עדיין הודעות פרטיות', russian: 'Личных сообщений пока нет', chinese: '暂无私信', french: 'Pas encore de messages privés', spanish: 'Todavía no hay mensajes privados'};
 				case 'SelectBidder':
-					return {english: 'Select a bidder…', dutch: 'Selecteer een bieder…', german: 'Bieter auswählen…', hebrew: 'בחר מציע…', russian: 'Выберите участника…', chinese: '选择竞买人…', french: 'Sélectionner un enchérisseur…'};
+					return {english: 'Select a bidder…', dutch: 'Selecteer een bieder…', german: 'Bieter auswählen…', hebrew: 'בחר מציע…', russian: 'Выберите участника…', chinese: '选择竞买人…', french: 'Sélectionner un enchérisseur…', spanish: 'Seleccione un pujador…'};
 				case 'TypeAMessage':
-					return {english: 'Type a message…', dutch: 'Typ een bericht…', german: 'Nachricht eingeben…', hebrew: 'הקלד הודעה…', russian: 'Введите сообщение…', chinese: '输入消息…', french: 'Saisissez un message…'};
+					return {english: 'Type a message…', dutch: 'Typ een bericht…', german: 'Nachricht eingeben…', hebrew: 'הקלד הודעה…', russian: 'Введите сообщение…', chinese: '输入消息…', french: 'Saisissez un message…', spanish: 'Escriba un mensaje…'};
 				case 'Private':
-					return {english: 'Private', dutch: 'Privaat', german: 'Privatgelände', hebrew: 'פרטי', russian: 'Частный', chinese: '私人的', french: 'Privé'};
+					return {english: 'Private', dutch: 'Privaat', german: 'Privatgelände', hebrew: 'פרטי', russian: 'Частный', chinese: '私人的', french: 'Privé', spanish: 'Privado'};
 				case 'Register':
-					return {english: 'Register', dutch: 'Register', german: 'Registrieren', hebrew: 'הרשמה', russian: 'Регистрация', chinese: '注册', french: 'S\'inscrire'};
+					return {english: 'Register', dutch: 'Register', german: 'Registrieren', hebrew: 'הרשמה', russian: 'Регистрация', chinese: '注册', french: 'S\'inscrire', spanish: 'Registrarse'};
 				case 'RegisterVerb':
-					return {english: 'Register', dutch: 'Register', german: 'Registrieren', hebrew: 'הרשם', russian: 'Зарегистрироваться', chinese: '注册', french: 'S\'inscrire'};
+					return {english: 'Register', dutch: 'Register', german: 'Registrieren', hebrew: 'הרשם', russian: 'Зарегистрироваться', chinese: '注册', french: 'S\'inscrire', spanish: 'Registrarse'};
 				case 'RejectedBidderMax':
-					return {english: 'Maxed out (Bidder max)', dutch: 'Limiet bereikt (Bidder max)', german: 'Maximalgeböt erschöpft!', hebrew: 'סכום מעבר ליתרה (יתרת מגישה)', russian: 'Достигнут предел (Максимум для участника)', chinese: '已达最大限制（出价者最大）', french: 'Limite atteinte (Max de l\'enchérisseur)'};
+					return {english: 'Maxed out (Bidder max)', dutch: 'Limiet bereikt (Bidder max)', german: 'Maximalgeböt erschöpft!', hebrew: 'סכום מעבר ליתרה (יתרת מגישה)', russian: 'Достигнут предел (Максимум для участника)', chinese: '已达最大限制（出价者最大）', french: 'Limite atteinte (Max de l\'enchérisseur)', spanish: 'Límite alcanzado (máximo del pujador)'};
 				case 'RejectedCreditLimit':
-					return {english: 'Maxed out (Bidding limit)', dutch: 'Limiet bereikt (Bidding limiet)', german: 'Bidding Limit erschöpft', hebrew: 'סכום מעבר ליתרה (הקצאת אשראי)', russian: 'Достигнут лимит ставки', chinese: '已达信用额度上限', french: 'Limite de crédit atteinte'};
+					return {english: 'Maxed out (Bidding limit)', dutch: 'Limiet bereikt (Bidding limiet)', german: 'Bidding Limit erschöpft', hebrew: 'סכום מעבר ליתרה (הקצאת אשראי)', russian: 'Достигнут лимит ставки', chinese: '已达信用额度上限', french: 'Limite de crédit atteinte', spanish: 'Límite alcanzado (límite de puja)'};
 				case 'Requested':
-					return {english: 'Requested', dutch: '', german: '', hebrew: '', russian: '', chinese: '', french: ''};
+					return {english: 'Requested', dutch: '', german: '', hebrew: '', russian: '', chinese: '', french: '', spanish: 'Solicitado'};
 				case 'References':
-					return {english: 'References/Areas of interest', dutch: 'Referenties/Interessegebieden', german: 'Referenzen/Interessengebiete', hebrew: 'הפניות', russian: 'Рекомендации/Области интереса', chinese: '参考/感兴趣的领域', french: 'Références/Zones d\'intérêt'};
+					return {english: 'References/Areas of interest', dutch: 'Referenties/Interessegebieden', german: 'Referenzen/Interessengebiete', hebrew: 'הפניות', russian: 'Рекомендации/Области интереса', chinese: '参考/感兴趣的领域', french: 'Références/Zones d\'intérêt', spanish: 'Referencias/Áreas de interés'};
 				case 'ReloadClients':
-					return {english: 'Reload clients', dutch: 'Clients herladen', german: 'Clients neu laden', hebrew: 'טען מחדש את הלקוחות', russian: 'Перезагрузить клиентов', chinese: '重新加载客户端', french: 'Recharger les clients'};
+					return {english: 'Reload clients', dutch: 'Clients herladen', german: 'Clients neu laden', hebrew: 'טען מחדש את הלקוחות', russian: 'Перезагрузить клиентов', chinese: '重新加载客户端', french: 'Recharger les clients', spanish: 'Recargar clientes'};
 				case 'ReloadClientsConfirm':
-					return {english: 'Reload every connected client? All bidder, clerk and room pages of this sale will reload within ~20 seconds — including this one.', dutch: 'Alle verbonden clients herladen? Alle bieder-, clerk- en zaalpagina\'s van deze veiling worden binnen ~20 seconden herladen — ook deze.', german: 'Alle verbundenen Clients neu laden? Alle Bieter-, Clerk- und Saalseiten dieser Auktion werden innerhalb von ~20 Sekunden neu geladen — auch diese.', hebrew: 'לטעון מחדש את כל הלקוחות המחוברים? כל דפי המציעים, הפקידים והאולם של מכירה זו ייטענו מחדש תוך כ-20 שניות — כולל דף זה.', russian: 'Перезагрузить всех подключённых клиентов? Все страницы участников, клерков и зала этой продажи перезагрузятся в течение ~20 секунд — включая эту.', chinese: '重新加载所有已连接的客户端？此销售的所有竞买人、记录员和拍卖厅页面将在约 20 秒内重新加载——包括本页面。', french: 'Recharger tous les clients connectés ? Toutes les pages enchérisseur, clerc et salle de cette vente seront rechargées sous ~20 secondes — y compris celle-ci.'};
+					return {english: 'Reload every connected client? All bidder, clerk and room pages of this sale will reload within ~20 seconds — including this one.', dutch: 'Alle verbonden clients herladen? Alle bieder-, clerk- en zaalpagina\'s van deze veiling worden binnen ~20 seconden herladen — ook deze.', german: 'Alle verbundenen Clients neu laden? Alle Bieter-, Clerk- und Saalseiten dieser Auktion werden innerhalb von ~20 Sekunden neu geladen — auch diese.', hebrew: 'לטעון מחדש את כל הלקוחות המחוברים? כל דפי המציעים, הפקידים והאולם של מכירה זו ייטענו מחדש תוך כ-20 שניות — כולל דף זה.', russian: 'Перезагрузить всех подключённых клиентов? Все страницы участников, клерков и зала этой продажи перезагрузятся в течение ~20 секунд — включая эту.', chinese: '重新加载所有已连接的客户端？此销售的所有竞买人、记录员和拍卖厅页面将在约 20 秒内重新加载——包括本页面。', french: 'Recharger tous les clients connectés ? Toutes les pages enchérisseur, clerc et salle de cette vente seront rechargées sous ~20 secondes — y compris celle-ci.', spanish: '¿Recargar todos los clientes conectados? Todas las páginas de pujador, operador y sala de esta subasta se recargarán en unos 20 segundos, incluida esta.'};
 				case 'ReloadClientsConfirmYes':
-					return {english: 'Yes, reload all', dutch: 'Ja, alles herladen', german: 'Ja, alle neu laden', hebrew: 'כן, טען הכל מחדש', russian: 'Да, перезагрузить все', chinese: '是，全部重新加载', french: 'Oui, tout recharger'};
+					return {english: 'Yes, reload all', dutch: 'Ja, alles herladen', german: 'Ja, alle neu laden', hebrew: 'כן, טען הכל מחדש', russian: 'Да, перезагрузить все', chinese: '是，全部重新加载', french: 'Oui, tout recharger', spanish: 'Sí, recargar todo'};
 				case 'ReloadClientsTooltip':
-					return {english: 'Reloads every bidder, clerk and room page of this sale within about 20 seconds — including this one.', dutch: 'Herlaadt elke bieder-, clerk- en zaalpagina van deze veiling binnen ongeveer 20 seconden — ook deze.', german: 'Lädt jede Bieter-, Clerk- und Saalseite dieser Auktion innerhalb von etwa 20 Sekunden neu — auch diese.', hebrew: 'טוען מחדש כל דף מציע, פקיד ואולם של מכירה זו תוך כ-20 שניות — כולל דף זה.', russian: 'Перезагружает каждую страницу участника, клерка и зала этой продажи примерно за 20 секунд — включая эту.', chinese: '约 20 秒内重新加载此销售的所有竞买人、记录员和拍卖厅页面——包括本页面。', french: 'Recharge chaque page enchérisseur, clerc et salle de cette vente en environ 20 secondes — y compris celle-ci.'};
+					return {english: 'Reloads every bidder, clerk and room page of this sale within about 20 seconds — including this one.', dutch: 'Herlaadt elke bieder-, clerk- en zaalpagina van deze veiling binnen ongeveer 20 seconden — ook deze.', german: 'Lädt jede Bieter-, Clerk- und Saalseite dieser Auktion innerhalb von etwa 20 Sekunden neu — auch diese.', hebrew: 'טוען מחדש כל דף מציע, פקיד ואולם של מכירה זו תוך כ-20 שניות — כולל דף זה.', russian: 'Перезагружает каждую страницу участника, клерка и зала этой продажи примерно за 20 секунд — включая эту.', chinese: '约 20 秒内重新加载此销售的所有竞买人、记录员和拍卖厅页面——包括本页面。', french: 'Recharge chaque page enchérisseur, clerc et salle de cette vente en environ 20 secondes — y compris celle-ci.', spanish: 'Recarga todas las páginas de pujador, operador y sala de esta subasta en unos 20 segundos, incluida esta.'};
 				case 'ReloadSale':
-					return {english: 'Re-load Sale', dutch: 'Uitverkoop opnieuw laden', german: 'Auktion neu laden', hebrew: 'טען מכירה מחדש', russian: 'Перезагрузить продажу', chinese: '重新加载销售', french: 'Recharger la vente'};
+					return {english: 'Re-load Sale', dutch: 'Uitverkoop opnieuw laden', german: 'Auktion neu laden', hebrew: 'טען מכירה מחדש', russian: 'Перезагрузить продажу', chinese: '重新加载销售', french: 'Recharger la vente', spanish: 'Recargar la subasta'};
 				case 'RequestMoreCredit':
-					return {english: 'Request Bidding Limit', dutch: 'Kredietlimiet aanvragen', german: 'Kreditlimit beantragen', hebrew: 'בקש אשראי', russian: 'Запросить кредит', chinese: '申请信用额度', french: 'Demander un crédit'};
+					return {english: 'Request Bidding Limit', dutch: 'Kredietlimiet aanvragen', german: 'Kreditlimit beantragen', hebrew: 'בקש אשראי', russian: 'Запросить кредит', chinese: '申请信用额度', french: 'Demander un crédit', spanish: 'Solicitar un límite de puja'};
 				case 'ResetPassword':
-					return {english: 'Reset password', dutch: 'Wachtwoord opnieuw instellen', german: 'Schicke mein Passwort', hebrew: 'שלח את הסיסמא שלי', russian: 'Сбросить пароль', chinese: '重设密码', french: 'Réinitialiser le mot de passe'};
+					return {english: 'Reset password', dutch: 'Wachtwoord opnieuw instellen', german: 'Schicke mein Passwort', hebrew: 'שלח את הסיסמא שלי', russian: 'Сбросить пароль', chinese: '重设密码', french: 'Réinitialiser le mot de passe', spanish: 'Restablecer contraseña'};
 				case 'Retry':
-					return {english: 'Retry', dutch: 'Opnieuw proberen', german: 'Nochmal', hebrew: 'נסה שנית', russian: 'Повторить', chinese: '重试', french: 'Réessayer'};
+					return {english: 'Retry', dutch: 'Opnieuw proberen', german: 'Nochmal', hebrew: 'נסה שנית', russian: 'Повторить', chinese: '重试', french: 'Réessayer', spanish: 'Reintentar'};
 				case 'SaleCreateMessage':
-					return {english: 'Sale created', dutch: 'Veiling gemaakt', german: 'Auktion angelegt', hebrew: 'מכירה נוצרה', russian: 'Продажа создана', chinese: '销售已创建', french: 'Vente créée'};
+					return {english: 'Sale created', dutch: 'Veiling gemaakt', german: 'Auktion angelegt', hebrew: 'מכירה נוצרה', russian: 'Продажа создана', chinese: '销售已创建', french: 'Vente créée', spanish: 'Subasta creada'};
 				case 'SaleUpdateMessage':
-					return {english: 'Sale updated', dutch: 'Veiling bijgewerkt', german: 'Auktion aktualisiert', hebrew: 'מכירה עודכנה', russian: 'Продажа обновлена', chinese: '销售已更新', french: 'Vente mise à jour'};
+					return {english: 'Sale updated', dutch: 'Veiling bijgewerkt', german: 'Auktion aktualisiert', hebrew: 'מכירה עודכנה', russian: 'Продажа обновлена', chinese: '销售已更新', french: 'Vente mise à jour', spanish: 'Subasta actualizada'};
 				case 'SaleIsClosed':
-					return {english: 'Sale is closed', dutch: 'Veiling is gesloten', german: 'Die Auktion ist beendet', hebrew: 'מכירה סגורה', russian: 'Продажа закрыта', chinese: '销售已关闭', french: 'La vente est fermée'};
+					return {english: 'Sale is closed', dutch: 'Veiling is gesloten', german: 'Die Auktion ist beendet', hebrew: 'מכירה סגורה', russian: 'Продажа закрыта', chinese: '销售已关闭', french: 'La vente est fermée', spanish: 'La subasta está cerrada'};
 				case 'SaleIsClosedMessage':
-					return {english: 'The auction has ended. Thank you for participating.', dutch: 'De veiling is afgelopen. bedankt voor het meedoen', german: 'Die Auktion ist beendet. Vielen Dank für Ihre Teilnahme.', hebrew: 'המכירה הסתיימה. תודה על השתתפותך.', russian: 'Аукцион завершен. Спасибо за участие.', chinese: '拍卖已结束。感谢您的参与。', french: 'La vente aux enchères est terminée. Merci de votre participation.'};
+					return {english: 'The auction has ended. Thank you for participating.', dutch: 'De veiling is afgelopen. bedankt voor het meedoen', german: 'Die Auktion ist beendet. Vielen Dank für Ihre Teilnahme.', hebrew: 'המכירה הסתיימה. תודה על השתתפותך.', russian: 'Аукцион завершен. Спасибо за участие.', chinese: '拍卖已结束。感谢您的参与。', french: 'La vente aux enchères est terminée. Merci de votre participation.', spanish: 'La subasta ha finalizado. Gracias por participar.'};
 				case 'SaleIsPending':
-					return {english: 'Sale is pending', dutch: 'Veiling in behandeling', german: 'Die Auktion startet am', hebrew: 'מכירה בהמתנה', russian: 'Продажа в ожидании', chinese: '销售待定', french: 'Vente en attente'};
+					return {english: 'Sale is pending', dutch: 'Veiling in behandeling', german: 'Die Auktion startet am', hebrew: 'מכירה בהמתנה', russian: 'Продажа в ожидании', chinese: '销售待定', french: 'Vente en attente', spanish: 'La subasta está pendiente'};
 				case 'SaleStatus':
-					return {english: 'Sale status', dutch: 'Veilingstatus', german: 'Auktionsstatus', hebrew: 'מצב המכירה', russian: 'Статус продажи', chinese: '销售状态', french: 'Statut de vente'};
+					return {english: 'Sale status', dutch: 'Veilingstatus', german: 'Auktionsstatus', hebrew: 'מצב המכירה', russian: 'Статус продажи', chinese: '销售状态', french: 'Statut de vente', spanish: 'Estado de la subasta'};
 				case 'Save':
-					return {english: 'Save', dutch: 'Opslaan', german: 'Speichern', hebrew: 'שמירה', russian: 'Сохранить', chinese: '保存', french: 'Sauvegarder'};
+					return {english: 'Save', dutch: 'Opslaan', german: 'Speichern', hebrew: 'שמירה', russian: 'Сохранить', chinese: '保存', french: 'Sauvegarder', spanish: 'Guardar'};
 				case 'Send':
-					return {english: 'Send', dutch: 'Versturen', german: 'Senden', hebrew: 'שליחה', russian: 'Отправить', chinese: '发送', french: 'Envoyer'};
+					return {english: 'Send', dutch: 'Versturen', german: 'Senden', hebrew: 'שליחה', russian: 'Отправить', chinese: '发送', french: 'Envoyer', spanish: 'Enviar'};
 				case 'SignInNow':
-					return {english: 'Sign In Now', dutch: 'Meld u nu aan', german: 'Jetzt anmelden', hebrew: 'הכנס עכשיו', russian: 'Войти сейчас', chinese: '现在登录', french: 'Se connecter'};
+					return {english: 'Sign In Now', dutch: 'Meld u nu aan', german: 'Jetzt anmelden', hebrew: 'הכנס עכשיו', russian: 'Войти сейчас', chinese: '现在登录', french: 'Se connecter', spanish: 'Iniciar sesión ahora'};
 				case 'SignInToYourAccount':
-					return {english: 'Sign in to your account', dutch: 'Log in op uw account', german: 'Melden Sie sich bei Ihrem Konto an', hebrew: 'כניסה לחשבונך', russian: 'Войти в ваш аккаунт', chinese: '登录到您的帐户', french: 'Connectez-vous à votre compte'};
+					return {english: 'Sign in to your account', dutch: 'Log in op uw account', german: 'Melden Sie sich bei Ihrem Konto an', hebrew: 'כניסה לחשבונך', russian: 'Войти в ваш аккаунт', chinese: '登录到您的帐户', french: 'Connectez-vous à votre compte', spanish: 'Inicie sesión en su cuenta'};
 				case 'SelectACountry':
-					return {english: 'Select a country...', dutch: 'Selecteer een land...', german: 'Land auswählen...', hebrew: 'בחר מדינה', russian: 'Выберите страну...', chinese: '选择一个国家...', french: 'Sélectionnez un pays...'};
+					return {english: 'Select a country...', dutch: 'Selecteer een land...', german: 'Land auswählen...', hebrew: 'בחר מדינה', russian: 'Выберите страну...', chinese: '选择一个国家...', french: 'Sélectionnez un pays...', spanish: 'Seleccione un país...'};
 				case 'SelectAState':
-					return {english: 'Select a state...', dutch: 'Selecteer een staat...', german: 'Bundesland auswählen...', hebrew: 'בחר אזור', russian: 'Выберите штат...', chinese: '选择一个州...', french: 'Sélectionnez un état...'};
+					return {english: 'Select a state...', dutch: 'Selecteer een staat...', german: 'Bundesland auswählen...', hebrew: 'בחר אזור', russian: 'Выберите штат...', chinese: '选择一个州...', french: 'Sélectionnez un état...', spanish: 'Seleccione un estado...'};
 				case 'SignOut':
-					return {english: 'Sign Out', dutch: 'Afmelden', german: 'Ausloggen', hebrew: 'התנתק', russian: 'Выход', chinese: '登出', french: 'Se déconnecter'};
+					return {english: 'Sign Out', dutch: 'Afmelden', german: 'Ausloggen', hebrew: 'התנתק', russian: 'Выход', chinese: '登出', french: 'Se déconnecter', spanish: 'Cerrar sesión'};
 				case 'ShowMore':
-					return {english: 'Read more', dutch: 'Lees meer', german: 'Mehr anzeigen', hebrew: 'קרא עוד', russian: 'Подробнее', chinese: '查看更多', french: 'Lire la suite'};
+					return {english: 'Read more', dutch: 'Lees meer', german: 'Mehr anzeigen', hebrew: 'קרא עוד', russian: 'Подробнее', chinese: '查看更多', french: 'Lire la suite', spanish: 'Leer más'};
 				case 'ShowLess':
-					return {english: 'Show less', dutch: 'Toon minder', german: 'Weniger anzeigen', hebrew: 'הצג פחות', russian: 'Свернуть', chinese: '收起', french: 'Afficher moins'};
+					return {english: 'Show less', dutch: 'Toon minder', german: 'Weniger anzeigen', hebrew: 'הצג פחות', russian: 'Свернуть', chinese: '收起', french: 'Afficher moins', spanish: 'Mostrar menos'};
 				case 'Sold':
-					return {english: 'Sold', dutch: 'Verkocht', german: 'verkauft', hebrew: 'נמכר', russian: 'Продано', chinese: '已售出', french: 'Vendu'};
+					return {english: 'Sold', dutch: 'Verkocht', german: 'verkauft', hebrew: 'נמכר', russian: 'Продано', chinese: '已售出', french: 'Vendu', spanish: 'Vendido'};
 				case 'SoldForTitle':
-					return {english: 'Sold For', dutch: 'Verkocht voor', german: 'Verkauft für', hebrew: 'נמכר', russian: 'Продано за', chinese: '售价', french: 'Vendu pour'};
+					return {english: 'Sold For', dutch: 'Verkocht voor', german: 'Verkauft für', hebrew: 'נמכר', russian: 'Продано за', chinese: '售价', french: 'Vendu pour', spanish: 'Vendido por'};
 				case 'SoldForCurrentPriceTitle':
-					return {english: 'Sold For / Current Price', dutch: 'Verkocht voor / Huidige prijs', german: 'Verkauft für / Aktueller Preis', hebrew: 'נמכר / מחיר נוכחי', russian: 'Продано за / Текущая цена', chinese: '售价 / 当前价格', french: 'Vendu pour / Prix actuel'};
+					return {english: 'Sold For / Current Price', dutch: 'Verkocht voor / Huidige prijs', german: 'Verkauft für / Aktueller Preis', hebrew: 'נמכר / מחיר נוכחי', russian: 'Продано за / Текущая цена', chinese: '售价 / 当前价格', french: 'Vendu pour / Prix actuel', spanish: 'Vendido por / Precio actual'};
 				case 'SignUp':
-					return {english: 'Sign up', dutch: 'Inschrijven', german: 'Anmeleden', hebrew: 'הרשמה', russian: 'Регистрация', chinese: '注册', french: 'S\'inscrire'};
+					return {english: 'Sign up', dutch: 'Inschrijven', german: 'Anmeleden', hebrew: 'הרשמה', russian: 'Регистрация', chinese: '注册', french: 'S\'inscrire', spanish: 'Registrarse'};
 				case 'SignUpNow':
-					return {english: 'Sign Up Now', dutch: 'Meld u nu aan', german: 'Anmelden jetzt', hebrew: 'הרשם עכשיו', russian: 'Зарегистрироваться сейчас', chinese: '现在注册', french: 'Inscrivez-vous maintenant'};
+					return {english: 'Sign Up Now', dutch: 'Meld u nu aan', german: 'Anmelden jetzt', hebrew: 'הרשם עכשיו', russian: 'Зарегистрироваться сейчас', chinese: '现在注册', french: 'Inscrivez-vous maintenant', spanish: 'Registrarse ahora'};
 				case 'SoldFor':
 					var value = A2(_Gizra$circuit_bid$Amount$showAmountWithCurrencyText, _p4._0, _p4._1);
 					return {
@@ -35547,18 +35687,19 @@ var _Gizra$circuit_bid$Translate$translateString = F2(
 						hebrew: A2(_elm_lang$core$Basics_ops['++'], 'נמכר ב ', value),
 						russian: A2(_elm_lang$core$Basics_ops['++'], 'Продано за ', value),
 						chinese: A2(_elm_lang$core$Basics_ops['++'], '售价 ', value),
-						french: A2(_elm_lang$core$Basics_ops['++'], 'Vendu pour ', value)
+						french: A2(_elm_lang$core$Basics_ops['++'], 'Vendu pour ', value),
+						spanish: A2(_elm_lang$core$Basics_ops['++'], 'Vendido por ', value)
 					};
 				case 'StandByStatus':
-					return {english: 'Stand By', dutch: 'Standby', german: 'Bereit', hebrew: 'המתנה', russian: 'Ожидание', chinese: '待机', french: 'En attente'};
+					return {english: 'Stand By', dutch: 'Standby', german: 'Bereit', hebrew: 'המתנה', russian: 'Ожидание', chinese: '待机', french: 'En attente', spanish: 'En espera'};
 				case 'Standby':
-					return {english: 'Standby...', dutch: 'Standby...', german: 'Warten...', hebrew: 'נא להמתין...', russian: 'Ожидание...', chinese: '待机...', french: 'En attente...'};
+					return {english: 'Standby...', dutch: 'Standby...', german: 'Warten...', hebrew: 'נא להמתין...', russian: 'Ожидание...', chinese: '待机...', french: 'En attente...', spanish: 'En espera...'};
 				case 'StartLabel':
-					return {english: 'Start', dutch: 'Inzet', german: 'Ausruf', hebrew: 'פתיחה', russian: 'Старт', chinese: '起拍', french: 'Départ'};
+					return {english: 'Start', dutch: 'Inzet', german: 'Ausruf', hebrew: 'פתיחה', russian: 'Старт', chinese: '起拍', french: 'Départ', spanish: 'Salida'};
 				case 'StartingPriceLabel':
-					return {english: 'Starting Price', dutch: 'Startprijs', german: 'Startpreis', hebrew: 'מחיר התחלתי', russian: 'Начальная цена', chinese: '起始价格', french: 'Prix de départ'};
+					return {english: 'Starting Price', dutch: 'Startprijs', german: 'Startpreis', hebrew: 'מחיר התחלתי', russian: 'Начальная цена', chinese: '起始价格', french: 'Prix de départ', spanish: 'Precio de salida'};
 				case 'StartPrice':
-					return {english: 'Start Price', dutch: 'Inzet', german: 'Ausruf', hebrew: 'מחיר פתיחה', russian: 'Начальная цена', chinese: '起始价格', french: 'Prix de départ'};
+					return {english: 'Start Price', dutch: 'Inzet', german: 'Ausruf', hebrew: 'מחיר פתיחה', russian: 'Начальная цена', chinese: '起始价格', french: 'Prix de départ', spanish: 'Precio de salida'};
 				case 'StartWithAmount':
 					var _p27 = _p4._0;
 					var _p26 = _p4._1;
@@ -35590,6 +35731,10 @@ var _Gizra$circuit_bid$Translate$translateString = F2(
 						french: A2(
 							_elm_lang$core$Basics_ops['++'],
 							'Début ',
+							A2(_Gizra$circuit_bid$Amount$showAmountWithCurrencyText, _p26, _p27)),
+						spanish: A2(
+							_elm_lang$core$Basics_ops['++'],
+							'Salida ',
 							A2(_Gizra$circuit_bid$Amount$showAmountWithCurrencyText, _p26, _p27))
 					};
 				case 'StartingPrice':
@@ -35601,36 +35746,37 @@ var _Gizra$circuit_bid$Translate$translateString = F2(
 						hebrew: A2(_elm_lang$core$Basics_ops['++'], 'מחיר התחלתי ', value),
 						russian: A2(_elm_lang$core$Basics_ops['++'], 'Начальная цена ', value),
 						chinese: A2(_elm_lang$core$Basics_ops['++'], '起始价 ', value),
-						french: A2(_elm_lang$core$Basics_ops['++'], 'Prix de départ ', value)
+						french: A2(_elm_lang$core$Basics_ops['++'], 'Prix de départ ', value),
+						spanish: A2(_elm_lang$core$Basics_ops['++'], 'Precio de salida ', value)
 					};
 				case 'State':
-					return {english: 'State', dutch: 'Staat', german: 'Staat', hebrew: 'מדינה', russian: 'Штат', chinese: '州', french: 'État'};
+					return {english: 'State', dutch: 'Staat', german: 'Staat', hebrew: 'מדינה', russian: 'Штат', chinese: '州', french: 'État', spanish: 'Estado'};
 				case 'SubscribeToNewsletter':
-					return {english: 'Subscribe to our newsletter', dutch: 'Abonneer op onze nieuwsbrief', german: 'für den Newsletter anmelden', hebrew: 'הרשם לרשימת תפוצה', russian: 'Подписаться на нашу рассылку', chinese: '订阅我们的新闻简报', french: 'S\'abonner à notre newsletter'};
+					return {english: 'Subscribe to our newsletter', dutch: 'Abonneer op onze nieuwsbrief', german: 'für den Newsletter anmelden', hebrew: 'הרשם לרשימת תפוצה', russian: 'Подписаться на нашу рассылку', chinese: '订阅我们的新闻简报', french: 'S\'abonner à notre newsletter', spanish: 'Suscribirse a nuestro boletín'};
 				case 'ToPlaceBid':
-					return {english: 'To Place Bid', dutch: 'Om bod te plaatsen', german: 'Um ein Gebot bieten', hebrew: 'להגשת הצעה', russian: 'Сделать ставку', chinese: '出价', french: 'Placer une offre'};
+					return {english: 'To Place Bid', dutch: 'Om bod te plaatsen', german: 'Um ein Gebot bieten', hebrew: 'להגשת הצעה', russian: 'Сделать ставку', chinese: '出价', french: 'Placer une offre', spanish: 'Para pujar'};
 				case 'TotalWon':
-					return {english: 'Total Won', dutch: 'Totaal gekocht', german: 'Insgesamt gewonnen', hebrew: 'סך זכיות', russian: 'Всего выиграно', chinese: '总共赢得', french: 'Total gagné'};
+					return {english: 'Total Won', dutch: 'Totaal gekocht', german: 'Insgesamt gewonnen', hebrew: 'סך זכיות', russian: 'Всего выиграно', chinese: '总共赢得', french: 'Total gagné', spanish: 'Total adjudicado'};
 				case 'ToUpdateBid':
-					return {english: 'To Update Bid', dutch: 'Bod bijwerken', german: 'Um das Gebot aktualisieren', hebrew: 'לעדכון ההצעה', russian: 'Обновить ставку', chinese: '更新出价', french: 'Mettre à jour l\'enchère'};
+					return {english: 'To Update Bid', dutch: 'Bod bijwerken', german: 'Um das Gebot aktualisieren', hebrew: 'לעדכון ההצעה', russian: 'Обновить ставку', chinese: '更新出价', french: 'Mettre à jour l\'enchère', spanish: 'Para actualizar la puja'};
 				case 'UpdatePausedMessage':
-					return {english: 'Update Paused Message', dutch: 'Update onderbroken bericht', german: 'Pausierte Auktion Nachricht aktualisieren', hebrew: 'עדכון הודעת מכירה בהפסקה', russian: 'Обновить сообщение о паузе', chinese: '更新暂停消息', french: 'Mettre à jour le message en pause'};
+					return {english: 'Update Paused Message', dutch: 'Update onderbroken bericht', german: 'Pausierte Auktion Nachricht aktualisieren', hebrew: 'עדכון הודעת מכירה בהפסקה', russian: 'Обновить сообщение о паузе', chinese: '更新暂停消息', french: 'Mettre à jour le message en pause', spanish: 'Actualizar el mensaje de pausa'};
 				case 'Website':
-					return {english: 'Website', dutch: '', german: '', hebrew: '', russian: '', chinese: '', french: ''};
+					return {english: 'Website', dutch: '', german: '', hebrew: '', russian: '', chinese: '', french: '', spanish: 'Sitio web'};
 				case 'UnknownBidder':
-					return {english: 'Unknown Bidder!', dutch: 'Onbekende bieder!', german: 'Unknown Bidder!', hebrew: 'מציע לא ידוע!', russian: 'Неизвестный участник!', chinese: '未知出价者！', french: 'Enchérisseur inconnu!'};
+					return {english: 'Unknown Bidder!', dutch: 'Onbekende bieder!', german: 'Unknown Bidder!', hebrew: 'מציע לא ידוע!', russian: 'Неизвестный участник!', chinese: '未知出价者！', french: 'Enchérisseur inconnu!', spanish: '¡Pujador desconocido!'};
 				case 'UnrecognizedCredentialsMessage':
-					return {english: 'Sorry, unrecognized username or password', dutch: 'Sorry, niet-herkende gebruikersnaam of wachtwoord', german: 'Benutzername oder Passwort ist falsch', hebrew: 'שם משתמש או סיסמה אינם מזוהים', russian: 'Извините, неузнаваемое имя пользователя или пароль', chinese: '对不起，无法识别的用户名或密码', french: 'Désolé, nom d\'utilisateur ou mot de passe non reconnu'};
+					return {english: 'Sorry, unrecognized username or password', dutch: 'Sorry, niet-herkende gebruikersnaam of wachtwoord', german: 'Benutzername oder Passwort ist falsch', hebrew: 'שם משתמש או סיסמה אינם מזוהים', russian: 'Извините, неузнаваемое имя пользователя или пароль', chinese: '对不起，无法识别的用户名或密码', french: 'Désolé, nom d\'utilisateur ou mot de passe non reconnu', spanish: 'Lo sentimos, nombre de usuario o contraseña no reconocidos'};
 				case 'Unsold':
-					return {english: 'Unsold', dutch: 'Niet verkocht', german: 'unverkauft', hebrew: 'לא נמכר', russian: 'Не продано', chinese: '未售出', french: 'Non vendu'};
+					return {english: 'Unsold', dutch: 'Niet verkocht', german: 'unverkauft', hebrew: 'לא נמכר', russian: 'Не продано', chinese: '未售出', french: 'Non vendu', spanish: 'No vendido'};
 				case 'UnsoldDidNotClearReserve':
-					return {english: 'Unsold - did not clear reserve', dutch: 'Niet verkocht - reserveprijs niet gehaald', german: 'Unverkauft - Mindestpreis nicht erreicht', hebrew: 'לא נמכר - לא עבר את מחיר המינימום', russian: 'Не продано - резервная цена не достигнута', chinese: '未售出 - 未达到底价', french: 'Non vendu - prix de réserve non atteint'};
+					return {english: 'Unsold - did not clear reserve', dutch: 'Niet verkocht - reserveprijs niet gehaald', german: 'Unverkauft - Mindestpreis nicht erreicht', hebrew: 'לא נמכר - לא עבר את מחיר המינימום', russian: 'Не продано - резервная цена не достигнута', chinese: '未售出 - 未达到底价', french: 'Non vendu - prix de réserve non atteint', spanish: 'No vendido - no alcanzó la reserva'};
 				case 'UpdateMyAccount':
-					return {english: 'Update My Account', dutch: 'Mijn account bijwerken', german: 'Meinen Account aktualisieren', hebrew: 'עדכן חשבון', russian: 'Обновить мой аккаунт', chinese: '更新我的账户', french: 'Mettre à jour mon compte'};
+					return {english: 'Update My Account', dutch: 'Mijn account bijwerken', german: 'Meinen Account aktualisieren', hebrew: 'עדכן חשבון', russian: 'Обновить мой аккаунт', chinese: '更新我的账户', french: 'Mettre à jour mon compte', spanish: 'Actualizar mi cuenta'};
 				case 'Username':
-					return {english: 'Username', dutch: 'Username', german: 'Benutzername', hebrew: 'שם משתמש', russian: 'Имя пользователя', chinese: '用户名', french: 'Nom d\'utilisateur'};
+					return {english: 'Username', dutch: 'Username', german: 'Benutzername', hebrew: 'שם משתמש', russian: 'Имя пользователя', chinese: '用户名', french: 'Nom d\'utilisateur', spanish: 'Nombre de usuario'};
 				case 'UsernameEmail':
-					return {english: 'Email', dutch: 'Email', german: 'E-Mail', hebrew: 'אימייל', russian: 'Электронная почта', chinese: '电子邮件', french: 'Email'};
+					return {english: 'Email', dutch: 'Email', german: 'E-Mail', hebrew: 'אימייל', russian: 'Электронная почта', chinese: '电子邮件', french: 'Email', spanish: 'Correo electrónico'};
 				case 'Welcome':
 					var _p28 = _p4._0;
 					return {
@@ -35640,7 +35786,8 @@ var _Gizra$circuit_bid$Translate$translateString = F2(
 						hebrew: A2(_elm_lang$core$Basics_ops['++'], 'שלום ', _p28),
 						russian: A2(_elm_lang$core$Basics_ops['++'], 'Добро пожаловать, ', _p28),
 						chinese: A2(_elm_lang$core$Basics_ops['++'], '欢迎 ', _p28),
-						french: A2(_elm_lang$core$Basics_ops['++'], 'Bienvenue ', _p28)
+						french: A2(_elm_lang$core$Basics_ops['++'], 'Bienvenue ', _p28),
+						spanish: A2(_elm_lang$core$Basics_ops['++'], 'Bienvenido/a ', _p28)
 					};
 				case 'WelcomeMessage':
 					var _p31 = _p4._2;
@@ -35716,20 +35863,30 @@ var _Gizra$circuit_bid$Translate$translateString = F2(
 								A2(
 									_elm_lang$core$Basics_ops['++'],
 									_p29,
+									A2(_elm_lang$core$Basics_ops['++'], ' - ', _p31)))),
+						spanish: A2(
+							_elm_lang$core$Basics_ops['++'],
+							_p30,
+							A2(
+								_elm_lang$core$Basics_ops['++'],
+								' #',
+								A2(
+									_elm_lang$core$Basics_ops['++'],
+									_p29,
 									A2(_elm_lang$core$Basics_ops['++'], ' - ', _p31))))
 					};
 				case 'WillBeUsedAsYourUsername':
-					return {english: '(Will be used as your username)', dutch: '(Wordt gebruikt als uw gebruikersnaam)', german: '(Wird als Benutzernamen verwendet)', hebrew: '(ישמש כשם משתמש)', russian: '(Будет использоваться в качестве вашего имени пользователя)', chinese: '(将用作您的用户名)', french: '(Sera utilisé comme votre nom d\'utilisateur)'};
+					return {english: '(Will be used as your username)', dutch: '(Wordt gebruikt als uw gebruikersnaam)', german: '(Wird als Benutzernamen verwendet)', hebrew: '(ישמש כשם משתמש)', russian: '(Будет использоваться в качестве вашего имени пользователя)', chinese: '(将用作您的用户名)', french: '(Sera utilisé comme votre nom d\'utilisateur)', spanish: '(Se utilizará como su nombre de usuario)'};
 				case 'WithdrawnUseButtonToAdvance':
-					return {english: 'This lot is withdrawn — use the button to move to the next lot.', dutch: 'Dit kavel is teruggetrokken — gebruik de knop om verder te gaan naar het volgende kavel.', german: 'Dieses Los wurde zurückgezogen — verwenden Sie die Schaltfläche, um zum nächsten Los zu wechseln.', hebrew: 'פריט זה הוצא מהמכירה — לחץ על הכפתור למעבר לפריט הבא.', russian: 'Этот лот отозван — используйте кнопку, чтобы перейти к следующему лоту.', chinese: '此批次已撤销 — 请使用按钮前往下一批次。', french: 'Ce lot est retiré — utilisez le bouton pour passer au lot suivant.'};
+					return {english: 'This lot is withdrawn — use the button to move to the next lot.', dutch: 'Dit kavel is teruggetrokken — gebruik de knop om verder te gaan naar het volgende kavel.', german: 'Dieses Los wurde zurückgezogen — verwenden Sie die Schaltfläche, um zum nächsten Los zu wechseln.', hebrew: 'פריט זה הוצא מהמכירה — לחץ על הכפתור למעבר לפריט הבא.', russian: 'Этот лот отозван — используйте кнопку, чтобы перейти к следующему лоту.', chinese: '此批次已撤销 — 请使用按钮前往下一批次。', french: 'Ce lot est retiré — utilisez le bouton pour passer au lot suivant.', spanish: 'Este lote ha sido retirado: utilice el botón para pasar al siguiente lote.'};
 				case 'YouAreTheHighestBidder':
-					return {english: 'You are the highest bidder!', dutch: 'U bent de hoogste bieder!', german: 'Sie sind der Höchstbietende', hebrew: '!ההצעה שלך היא הגבוה ביותר', russian: 'Вы высший участник!', chinese: '您是最高出价者！', french: 'Vous êtes le plus offrant!'};
+					return {english: 'You are the highest bidder!', dutch: 'U bent de hoogste bieder!', german: 'Sie sind der Höchstbietende', hebrew: '!ההצעה שלך היא הגבוה ביותר', russian: 'Вы высший участник!', chinese: '您是最高出价者！', french: 'Vous êtes le plus offrant!', spanish: '¡Usted es el mejor postor!'};
 				case 'YouMustAgreeToTheTerms':
-					return {english: 'You must agree to the terms and conditions', dutch: 'U moet akkoord gaan met de algemene voorwaarden', german: 'Sie müssen die AGB zustimmen', hebrew: 'יש להסכים לתנאי השימוש', russian: 'Вы должны согласиться с условиями и положениями', chinese: '您必须同意条款和条件', french: 'Vous devez accepter les termes et conditions'};
+					return {english: 'You must agree to the terms and conditions', dutch: 'U moet akkoord gaan met de algemene voorwaarden', german: 'Sie müssen die AGB zustimmen', hebrew: 'יש להסכים לתנאי השימוש', russian: 'Вы должны согласиться с условиями и положениями', chinese: '您必须同意条款和条件', french: 'Vous devez accepter les termes et conditions', spanish: 'Debe aceptar los términos y condiciones'};
 				case 'YourAccountDetailsHaveBeenUpdated':
-					return {english: 'Your account details have been updated', dutch: 'Uw accountgegevens zijn bijgewerkt', german: 'Ihre Accountdetails wurden erfolgreich aktualisiert', hebrew: 'חשבונך עודכן', russian: 'Данные вашего аккаунта были обновлены', chinese: '您的账户详情已更新', french: 'Les détails de votre compte ont été mis à jour'};
+					return {english: 'Your account details have been updated', dutch: 'Uw accountgegevens zijn bijgewerkt', german: 'Ihre Accountdetails wurden erfolgreich aktualisiert', hebrew: 'חשבונך עודכן', russian: 'Данные вашего аккаунта были обновлены', chinese: '您的账户详情已更新', french: 'Les détails de votre compte ont été mis à jour', spanish: 'Los datos de su cuenta se han actualizado'};
 				case 'YourAccountIsPendingApproval':
-					return {english: 'Your account is pending approval for bidding.', dutch: 'Uw account wacht op goedkeuring voor bieden', german: 'Ihr Kundenkonto wird geprüft und in Kürze freigegeben.', hebrew: 'חשבונך טרם אושר להגשת הצעות.', russian: 'Ваш аккаунт ожидает одобрения для участия в торгах.', chinese: '您的账户正在等待出价审批。', french: 'Votre compte est en attente d\'approbation pour enchérir.'};
+					return {english: 'Your account is pending approval for bidding.', dutch: 'Uw account wacht op goedkeuring voor bieden', german: 'Ihr Kundenkonto wird geprüft und in Kürze freigegeben.', hebrew: 'חשבונך טרם אושר להגשת הצעות.', russian: 'Ваш аккаунт ожидает одобрения для участия в торгах.', chinese: '您的账户正在等待出价审批。', french: 'Votre compte est en attente d\'approbation pour enchérir.', spanish: 'Su cuenta está pendiente de aprobación para pujar.'};
 				case 'YourMaxBid':
 					var value = A2(_Gizra$circuit_bid$Amount$showAmountWithCurrencyText, _p4._0, _p4._1);
 					return {
@@ -35739,12 +35896,13 @@ var _Gizra$circuit_bid$Translate$translateString = F2(
 						hebrew: A2(_elm_lang$core$Basics_ops['++'], 'ההצעה המקסימלית שלך: ', value),
 						russian: A2(_elm_lang$core$Basics_ops['++'], 'Ваша максимальная ставка: ', value),
 						chinese: A2(_elm_lang$core$Basics_ops['++'], '您的最高出价：', value),
-						french: A2(_elm_lang$core$Basics_ops['++'], 'Votre enchère maximale : ', value)
+						french: A2(_elm_lang$core$Basics_ops['++'], 'Votre enchère maximale : ', value),
+						spanish: A2(_elm_lang$core$Basics_ops['++'], 'Su puja máxima: ', value)
 					};
 				case 'YourPasswordHasBeenChanged':
-					return {english: 'Your password has been changed.', dutch: 'Je wachtwoord is gewijzigd', german: 'Ihr Passwort wurde geändert.', hebrew: 'הסיסמא שונתה.', russian: 'Ваш пароль был изменен.', chinese: '您的密码已更改。', french: 'Votre mot de passe a été changé.'};
+					return {english: 'Your password has been changed.', dutch: 'Je wachtwoord is gewijzigd', german: 'Ihr Passwort wurde geändert.', hebrew: 'הסיסמא שונתה.', russian: 'Ваш пароль был изменен.', chinese: '您的密码已更改。', french: 'Votre mot de passe a été changé.', spanish: 'Su contraseña ha sido cambiada.'};
 				case 'YouWillReceiveEmail':
-					return {english: 'A password reset email will be sent to you.', dutch: 'Er wordt een e-mail voor het opnieuw instellen van uw wachtwoord naar u verzonden', german: 'Ein Passwort zurücksetzen Email wird Ihnen zugesandt.', hebrew: 'אימייל לאיפוס סיסמא ישלח אליך.', russian: 'Вам будет отправлено письмо с инструкциями по сбросу пароля.', chinese: '将向您发送密码重置邮件。', french: 'Un e-mail de réinitialisation de mot de passe vous sera envoyé.'};
+					return {english: 'A password reset email will be sent to you.', dutch: 'Er wordt een e-mail voor het opnieuw instellen van uw wachtwoord naar u verzonden', german: 'Ein Passwort zurücksetzen Email wird Ihnen zugesandt.', hebrew: 'אימייל לאיפוס סיסמא ישלח אליך.', russian: 'Вам будет отправлено письмо с инструкциями по сбросу пароля.', chinese: '将向您发送密码重置邮件。', french: 'Un e-mail de réinitialisation de mot de passe vous sera envoyé.', spanish: 'Se le enviará un correo electrónico para restablecer la contraseña.'};
 				case 'YouWon':
 					var value = A2(_Gizra$circuit_bid$Amount$showAmountWithCurrencyText, _p4._0, _p4._1);
 					return {
@@ -35760,12 +35918,13 @@ var _Gizra$circuit_bid$Translate$translateString = F2(
 							_elm_lang$core$Basics_ops['++'],
 							'您以 ',
 							A2(_elm_lang$core$Basics_ops['++'], value, ' 赢得了这个批次')),
-						french: A2(_elm_lang$core$Basics_ops['++'], 'Vous avez remporté ce lot pour ', value)
+						french: A2(_elm_lang$core$Basics_ops['++'], 'Vous avez remporté ce lot pour ', value),
+						spanish: A2(_elm_lang$core$Basics_ops['++'], 'Ha ganado este lote por ', value)
 					};
 				case 'YouWonThisLot':
-					return {english: 'You won this lot!', dutch: 'Je hebt dit kavel gekocht', german: 'Sie haben dieses Los gewonnen!', hebrew: 'זכית בפריט זה!', russian: 'Вы выиграли этот лот!', chinese: '您赢得了这个批次！', french: 'Vous avez remporté ce lot !'};
+					return {english: 'You won this lot!', dutch: 'Je hebt dit kavel gekocht', german: 'Sie haben dieses Los gewonnen!', hebrew: 'זכית בפריט זה!', russian: 'Вы выиграли этот лот!', chinese: '您赢得了这个批次！', french: 'Vous avez remporté ce lot !', spanish: '¡Ha ganado este lote!'};
 				default:
-					return {english: 'Zip code', dutch: 'Postcode', german: 'PLZ', hebrew: 'מיקוד', russian: 'Почтовый индекс', chinese: '邮编', french: 'Code postal'};
+					return {english: 'Zip code', dutch: 'Postcode', german: 'PLZ', hebrew: 'מיקוד', russian: 'Почтовый индекс', chinese: '邮编', french: 'Code postal', spanish: 'Código postal'};
 			}
 		}();
 		return A2(_Gizra$circuit_bid$Translate$selectTranslation, language, translationSet);
@@ -35926,6 +36085,26 @@ var _Gizra$circuit_bid$Translate$translateHtml = F2(
 									_1: {ctor: '[]'}
 								}
 							}
+						},
+						spanish: {
+							ctor: '::',
+							_0: _elm_lang$html$Html$text('He leído y acepto los '),
+							_1: {
+								ctor: '::',
+								_0: A2(
+									_elm_lang$html$Html$a,
+									aAttr,
+									{
+										ctor: '::',
+										_0: _elm_lang$html$Html$text('Términos y condiciones'),
+										_1: {ctor: '[]'}
+									}),
+								_1: {
+									ctor: '::',
+									_0: _elm_lang$html$Html$text(' de la casa de subastas y me comprometo a cumplirlos.'),
+									_1: {ctor: '[]'}
+								}
+							}
 						}
 					};
 				case 'BidderLimitWithAmount':
@@ -36072,6 +36251,26 @@ var _Gizra$circuit_bid$Translate$translateHtml = F2(
 											}),
 										_1: {ctor: '[]'}
 									}
+								},
+								spanish: {
+									ctor: '::',
+									_0: _elm_lang$html$Html$text('Límite personal'),
+									_1: {
+										ctor: '::',
+										_0: A2(
+											_elm_lang$html$Html$span,
+											{
+												ctor: '::',
+												_0: _elm_lang$html$Html_Attributes$class('amount'),
+												_1: {ctor: '[]'}
+											},
+											{
+												ctor: '::',
+												_0: _elm_lang$html$Html$text('Ninguno'),
+												_1: {ctor: '[]'}
+											}),
+										_1: {ctor: '[]'}
+									}
 								}
 							};
 						case 'Regular':
@@ -36145,6 +36344,15 @@ var _Gizra$circuit_bid$Translate$translateHtml = F2(
 								french: {
 									ctor: '::',
 									_0: _elm_lang$html$Html$text('Limite des enchérisseurs'),
+									_1: {
+										ctor: '::',
+										_0: amountHtml,
+										_1: {ctor: '[]'}
+									}
+								},
+								spanish: {
+									ctor: '::',
+									_0: _elm_lang$html$Html$text('Límite personal'),
 									_1: {
 										ctor: '::',
 										_0: amountHtml,
@@ -36289,6 +36497,26 @@ var _Gizra$circuit_bid$Translate$translateHtml = F2(
 											{
 												ctor: '::',
 												_0: _elm_lang$html$Html$text('Non défini'),
+												_1: {ctor: '[]'}
+											}),
+										_1: {ctor: '[]'}
+									}
+								},
+								spanish: {
+									ctor: '::',
+									_0: _elm_lang$html$Html$text('Límite personal'),
+									_1: {
+										ctor: '::',
+										_0: A2(
+											_elm_lang$html$Html$span,
+											{
+												ctor: '::',
+												_0: _elm_lang$html$Html_Attributes$class('amount'),
+												_1: {ctor: '[]'}
+											},
+											{
+												ctor: '::',
+												_0: _elm_lang$html$Html$text('Sin definir'),
 												_1: {ctor: '[]'}
 											}),
 										_1: {ctor: '[]'}
@@ -36452,6 +36680,26 @@ var _Gizra$circuit_bid$Translate$translateHtml = F2(
 									_0: amountHtml,
 									_1: {ctor: '[]'}
 								}
+							},
+							spanish: {
+								ctor: '::',
+								_0: A2(
+									_elm_lang$html$Html$span,
+									{
+										ctor: '::',
+										_0: _elm_lang$html$Html_Attributes$class('label'),
+										_1: {ctor: '[]'}
+									},
+									{
+										ctor: '::',
+										_0: _elm_lang$html$Html$text('Actual'),
+										_1: {ctor: '[]'}
+									}),
+								_1: {
+									ctor: '::',
+									_0: amountHtml,
+									_1: {ctor: '[]'}
+								}
 							}
 						};
 					} else {
@@ -36607,6 +36855,26 @@ var _Gizra$circuit_bid$Translate$translateHtml = F2(
 									_0: amountHtml,
 									_1: {ctor: '[]'}
 								}
+							},
+							spanish: {
+								ctor: '::',
+								_0: A2(
+									_elm_lang$html$Html$span,
+									{
+										ctor: '::',
+										_0: _elm_lang$html$Html_Attributes$class('label'),
+										_1: {ctor: '[]'}
+									},
+									{
+										ctor: '::',
+										_0: _elm_lang$html$Html$text('Salida'),
+										_1: {ctor: '[]'}
+									}),
+								_1: {
+									ctor: '::',
+									_0: amountHtml,
+									_1: {ctor: '[]'}
+								}
 							}
 						};
 					}
@@ -36681,6 +36949,15 @@ var _Gizra$circuit_bid$Translate$translateHtml = F2(
 						french: {
 							ctor: '::',
 							_0: _elm_lang$html$Html$text('Expéditeur - '),
+							_1: {
+								ctor: '::',
+								_0: nameHtml,
+								_1: {ctor: '[]'}
+							}
+						},
+						spanish: {
+							ctor: '::',
+							_0: _elm_lang$html$Html$text('Consignador - '),
 							_1: {
 								ctor: '::',
 								_0: nameHtml,
@@ -36768,6 +37045,15 @@ var _Gizra$circuit_bid$Translate$translateHtml = F2(
 										_0: amountHtml,
 										_1: {ctor: '[]'}
 									}
+								},
+								spanish: {
+									ctor: '::',
+									_0: _elm_lang$html$Html$text('Mi límite de puja'),
+									_1: {
+										ctor: '::',
+										_0: amountHtml,
+										_1: {ctor: '[]'}
+									}
 								}
 							};
 						case 'Regular':
@@ -36841,6 +37127,15 @@ var _Gizra$circuit_bid$Translate$translateHtml = F2(
 								french: {
 									ctor: '::',
 									_0: _elm_lang$html$Html$text('Crédit'),
+									_1: {
+										ctor: '::',
+										_0: amountHtml,
+										_1: {ctor: '[]'}
+									}
+								},
+								spanish: {
+									ctor: '::',
+									_0: _elm_lang$html$Html$text('Mi límite de puja'),
 									_1: {
 										ctor: '::',
 										_0: amountHtml,
@@ -36966,6 +37261,26 @@ var _Gizra$circuit_bid$Translate$translateHtml = F2(
 											{
 												ctor: '::',
 												_0: _elm_lang$html$Html$text('Illimité'),
+												_1: {ctor: '[]'}
+											}),
+										_1: {ctor: '[]'}
+									}
+								},
+								spanish: {
+									ctor: '::',
+									_0: _elm_lang$html$Html$text('Mi límite de puja'),
+									_1: {
+										ctor: '::',
+										_0: A2(
+											_elm_lang$html$Html$span,
+											{
+												ctor: '::',
+												_0: _elm_lang$html$Html_Attributes$class('amount'),
+												_1: {ctor: '[]'}
+											},
+											{
+												ctor: '::',
+												_0: _elm_lang$html$Html$text('Ilimitado'),
 												_1: {ctor: '[]'}
 											}),
 										_1: {ctor: '[]'}
@@ -37196,6 +37511,37 @@ var _Gizra$circuit_bid$Translate$translateHtml = F2(
 									}
 								}
 							}
+						},
+						spanish: {
+							ctor: '::',
+							_0: A2(
+								_elm_lang$html$Html$h2,
+								{ctor: '[]'},
+								{
+									ctor: '::',
+									_0: _elm_lang$html$Html$text('¡No tiene límite de puja!'),
+									_1: {ctor: '[]'}
+								}),
+							_1: {
+								ctor: '::',
+								_0: _elm_lang$html$Html$text('Para poder pujar deberá '),
+								_1: {
+									ctor: '::',
+									_0: A2(
+										_elm_lang$html$Html$a,
+										aAttrs,
+										{
+											ctor: '::',
+											_0: _elm_lang$html$Html$text('Solicitar un límite de puja'),
+											_1: {ctor: '[]'}
+										}),
+									_1: {
+										ctor: '::',
+										_0: _elm_lang$html$Html$text(' y esperar a que sea aprobado.'),
+										_1: {ctor: '[]'}
+									}
+								}
+							}
 						}
 					};
 				case 'NoBiddingLimitMessage':
@@ -37280,6 +37626,18 @@ var _Gizra$circuit_bid$Translate$translateHtml = F2(
 								{
 									ctor: '::',
 									_0: _elm_lang$html$Html$text('Vous n\'avez pas encore de crédit'),
+									_1: {ctor: '[]'}
+								}),
+							_1: {ctor: '[]'}
+						},
+						spanish: {
+							ctor: '::',
+							_0: A2(
+								_elm_lang$html$Html$h2,
+								{ctor: '[]'},
+								{
+									ctor: '::',
+									_0: _elm_lang$html$Html$text('Todavía no tiene un límite de puja'),
 									_1: {ctor: '[]'}
 								}),
 							_1: {ctor: '[]'}
@@ -37370,6 +37728,18 @@ var _Gizra$circuit_bid$Translate$translateHtml = F2(
 									_1: {ctor: '[]'}
 								}),
 							_1: {ctor: '[]'}
+						},
+						spanish: {
+							ctor: '::',
+							_0: A2(
+								_elm_lang$html$Html$h2,
+								{ctor: '[]'},
+								{
+									ctor: '::',
+									_0: _elm_lang$html$Html$text('Su límite de puja se está agotando'),
+									_1: {ctor: '[]'}
+								}),
+							_1: {ctor: '[]'}
 						}
 					};
 				case 'CriticalBiddingLimitMessage':
@@ -37457,6 +37827,18 @@ var _Gizra$circuit_bid$Translate$translateHtml = F2(
 									_1: {ctor: '[]'}
 								}),
 							_1: {ctor: '[]'}
+						},
+						spanish: {
+							ctor: '::',
+							_0: A2(
+								_elm_lang$html$Html$h2,
+								{ctor: '[]'},
+								{
+									ctor: '::',
+									_0: _elm_lang$html$Html$text('Límite de puja casi agotado: solicite una ampliación ahora'),
+									_1: {ctor: '[]'}
+								}),
+							_1: {ctor: '[]'}
 						}
 					};
 				case 'BiddingLimitSpent':
@@ -37530,6 +37912,15 @@ var _Gizra$circuit_bid$Translate$translateHtml = F2(
 						french: {
 							ctor: '::',
 							_0: _elm_lang$html$Html$text('Dépensé '),
+							_1: {
+								ctor: '::',
+								_0: amountHtml,
+								_1: {ctor: '[]'}
+							}
+						},
+						spanish: {
+							ctor: '::',
+							_0: _elm_lang$html$Html$text('Gastado '),
 							_1: {
 								ctor: '::',
 								_0: amountHtml,
@@ -37611,6 +38002,15 @@ var _Gizra$circuit_bid$Translate$translateHtml = F2(
 							_1: {
 								ctor: '::',
 								_0: _elm_lang$html$Html$text(' restant'),
+								_1: {ctor: '[]'}
+							}
+						},
+						spanish: {
+							ctor: '::',
+							_0: amountHtml,
+							_1: {
+								ctor: '::',
+								_0: _elm_lang$html$Html$text(' disponible'),
 								_1: {ctor: '[]'}
 							}
 						}
@@ -37740,6 +38140,26 @@ var _Gizra$circuit_bid$Translate$translateHtml = F2(
 							}
 						},
 						french: {
+							ctor: '::',
+							_0: _elm_lang$html$Html$text('Est. '),
+							_1: {
+								ctor: '::',
+								_0: A2(
+									_elm_lang$html$Html$span,
+									{
+										ctor: '::',
+										_0: _elm_lang$html$Html_Attributes$class('med estimated-price'),
+										_1: {ctor: '[]'}
+									},
+									{
+										ctor: '::',
+										_0: A2(_Gizra$circuit_bid$Amount$showAmountWithCurrency, _p38, _p39),
+										_1: {ctor: '[]'}
+									}),
+								_1: {ctor: '[]'}
+							}
+						},
+						spanish: {
 							ctor: '::',
 							_0: _elm_lang$html$Html$text('Est. '),
 							_1: {
@@ -38027,6 +38447,44 @@ var _Gizra$circuit_bid$Translate$translateHtml = F2(
 									_1: {ctor: '[]'}
 								}
 							}
+						},
+						spanish: {
+							ctor: '::',
+							_0: A2(
+								_elm_lang$html$Html$p,
+								{
+									ctor: '::',
+									_0: _elm_lang$html$Html_Attributes$class('user-message-title'),
+									_1: {ctor: '[]'}
+								},
+								{
+									ctor: '::',
+									_0: _elm_lang$html$Html$text('Gracias por registrarse con nosotros.'),
+									_1: {ctor: '[]'}
+								}),
+							_1: {
+								ctor: '::',
+								_0: A2(
+									_elm_lang$html$Html$p,
+									{ctor: '[]'},
+									{
+										ctor: '::',
+										_0: _elm_lang$html$Html$text('Su cuenta está pendiente de aprobación para pujar. Un miembro de nuestro equipo se pondrá en contacto con usted cuando haya sido autorizado a pujar.'),
+										_1: {ctor: '[]'}
+									}),
+								_1: {
+									ctor: '::',
+									_0: A2(
+										_elm_lang$html$Html$p,
+										{ctor: '[]'},
+										{
+											ctor: '::',
+											_0: _elm_lang$html$Html$text('¡Mucha suerte!'),
+											_1: {ctor: '[]'}
+										}),
+									_1: {ctor: '[]'}
+								}
+							}
 						}
 					};
 				case 'LoginOrRegister':
@@ -38237,6 +38695,33 @@ var _Gizra$circuit_bid$Translate$translateHtml = F2(
 									_1: {ctor: '[]'}
 								}
 							}
+						},
+						spanish: {
+							ctor: '::',
+							_0: A2(
+								_elm_lang$html$Html$a,
+								loginAttrs,
+								{
+									ctor: '::',
+									_0: _elm_lang$html$Html$text('Iniciar sesión'),
+									_1: {ctor: '[]'}
+								}),
+							_1: {
+								ctor: '::',
+								_0: _elm_lang$html$Html$text(' o '),
+								_1: {
+									ctor: '::',
+									_0: A2(
+										_elm_lang$html$Html$a,
+										registerAttrs,
+										{
+											ctor: '::',
+											_0: _elm_lang$html$Html$text('Registrarse'),
+											_1: {ctor: '[]'}
+										}),
+									_1: {ctor: '[]'}
+								}
+							}
 						}
 					};
 				case 'MailCurrentPriceAmount':
@@ -38382,6 +38867,26 @@ var _Gizra$circuit_bid$Translate$translateHtml = F2(
 									}),
 								_1: {ctor: '[]'}
 							}
+						},
+						spanish: {
+							ctor: '::',
+							_0: _elm_lang$html$Html$text('Precio actual '),
+							_1: {
+								ctor: '::',
+								_0: A2(
+									_elm_lang$html$Html$span,
+									{
+										ctor: '::',
+										_0: _elm_lang$html$Html_Attributes$class('med'),
+										_1: {ctor: '[]'}
+									},
+									{
+										ctor: '::',
+										_0: A2(_Gizra$circuit_bid$Amount$showAmountWithCurrency, _p40, _p41),
+										_1: {ctor: '[]'}
+									}),
+								_1: {ctor: '[]'}
+							}
 						}
 					};
 				case 'MailOpeningPriceAmount':
@@ -38455,6 +38960,15 @@ var _Gizra$circuit_bid$Translate$translateHtml = F2(
 						french: {
 							ctor: '::',
 							_0: _elm_lang$html$Html$text('Prix d\'ouverture '),
+							_1: {
+								ctor: '::',
+								_0: amountHtml,
+								_1: {ctor: '[]'}
+							}
+						},
+						spanish: {
+							ctor: '::',
+							_0: _elm_lang$html$Html$text('Precio de salida '),
 							_1: {
 								ctor: '::',
 								_0: amountHtml,
@@ -38538,6 +39052,15 @@ var _Gizra$circuit_bid$Translate$translateHtml = F2(
 								_0: amountHtml,
 								_1: {ctor: '[]'}
 							}
+						},
+						spanish: {
+							ctor: '::',
+							_0: _elm_lang$html$Html$text('Mín. '),
+							_1: {
+								ctor: '::',
+								_0: amountHtml,
+								_1: {ctor: '[]'}
+							}
 						}
 					};
 				case 'NextBidWithAmount':
@@ -38616,6 +39139,15 @@ var _Gizra$circuit_bid$Translate$translateHtml = F2(
 								_0: amountHtml,
 								_1: {ctor: '[]'}
 							}
+						},
+						spanish: {
+							ctor: '::',
+							_0: _elm_lang$html$Html$text('Siguiente '),
+							_1: {
+								ctor: '::',
+								_0: amountHtml,
+								_1: {ctor: '[]'}
+							}
 						}
 					};
 				case 'PendingRequest':
@@ -38648,7 +39180,16 @@ var _Gizra$circuit_bid$Translate$translateHtml = F2(
 							hebrew: {ctor: '[]'},
 							russian: {ctor: '[]'},
 							chinese: {ctor: '[]'},
-							french: {ctor: '[]'}
+							french: {ctor: '[]'},
+							spanish: {
+								ctor: '::',
+								_0: _elm_lang$html$Html$text('Solicitud pendiente '),
+								_1: {
+									ctor: '::',
+									_0: amountHtml,
+									_1: {ctor: '[]'}
+								}
+							}
 						};
 					} else {
 						return {
@@ -38658,7 +39199,8 @@ var _Gizra$circuit_bid$Translate$translateHtml = F2(
 							hebrew: {ctor: '[]'},
 							russian: {ctor: '[]'},
 							chinese: {ctor: '[]'},
-							french: {ctor: '[]'}
+							french: {ctor: '[]'},
+							spanish: {ctor: '[]'}
 						};
 					}
 				case 'ReservePriceWithType':
@@ -38939,6 +39481,42 @@ var _Gizra$circuit_bid$Translate$translateHtml = F2(
 									}
 								}),
 							_1: {ctor: '[]'}
+						},
+						spanish: {
+							ctor: '::',
+							_0: A2(
+								_elm_lang$html$Html$span,
+								{
+									ctor: '::',
+									_0: _elm_lang$html$Html_Attributes$class('reserve-price'),
+									_1: {ctor: '[]'}
+								},
+								{
+									ctor: '::',
+									_0: icon,
+									_1: {
+										ctor: '::',
+										_0: _elm_lang$html$Html$text('Reserva '),
+										_1: {
+											ctor: '::',
+											_0: amountHtml,
+											_1: {
+												ctor: '::',
+												_0: _elm_lang$html$Html$text(' ('),
+												_1: {
+													ctor: '::',
+													_0: _elm_lang$html$Html$text(_p43),
+													_1: {
+														ctor: '::',
+														_0: _elm_lang$html$Html$text(')'),
+														_1: {ctor: '[]'}
+													}
+												}
+											}
+										}
+									}
+								}),
+							_1: {ctor: '[]'}
 						}
 					};
 				case 'RoomCurrentPriceAmount':
@@ -39110,6 +39688,33 @@ var _Gizra$circuit_bid$Translate$translateHtml = F2(
 						french: {
 							ctor: '::',
 							_0: _elm_lang$html$Html$text('Actuel'),
+							_1: {
+								ctor: '::',
+								_0: A2(
+									_elm_lang$html$Html$br,
+									{ctor: '[]'},
+									{ctor: '[]'}),
+								_1: {
+									ctor: '::',
+									_0: A2(
+										_elm_lang$html$Html$span,
+										{
+											ctor: '::',
+											_0: _elm_lang$html$Html_Attributes$class('price-value'),
+											_1: {ctor: '[]'}
+										},
+										{
+											ctor: '::',
+											_0: A2(_Gizra$circuit_bid$Amount$showAmountWithCurrency, _p44, _p45),
+											_1: {ctor: '[]'}
+										}),
+									_1: {ctor: '[]'}
+								}
+							}
+						},
+						spanish: {
+							ctor: '::',
+							_0: _elm_lang$html$Html$text('Actual'),
 							_1: {
 								ctor: '::',
 								_0: A2(
@@ -39327,6 +39932,33 @@ var _Gizra$circuit_bid$Translate$translateHtml = F2(
 									_1: {ctor: '[]'}
 								}
 							}
+						},
+						spanish: {
+							ctor: '::',
+							_0: _elm_lang$html$Html$text('Salida'),
+							_1: {
+								ctor: '::',
+								_0: A2(
+									_elm_lang$html$Html$br,
+									{ctor: '[]'},
+									{ctor: '[]'}),
+								_1: {
+									ctor: '::',
+									_0: A2(
+										_elm_lang$html$Html$span,
+										{
+											ctor: '::',
+											_0: _elm_lang$html$Html_Attributes$class('price-value'),
+											_1: {ctor: '[]'}
+										},
+										{
+											ctor: '::',
+											_0: A2(_Gizra$circuit_bid$Amount$showAmountWithCurrency, _p46, _p47),
+											_1: {ctor: '[]'}
+										}),
+									_1: {ctor: '[]'}
+								}
+							}
 						}
 					};
 				case 'Seconds':
@@ -39376,7 +40008,8 @@ var _Gizra$circuit_bid$Translate$translateHtml = F2(
 						hebrew: getText('שניות'),
 						russian: getText('секунда'),
 						chinese: getText('秒'),
-						french: getText('seconde')
+						french: getText('seconde'),
+						spanish: getText('segundo')
 					} : {
 						english: getText('seconds'),
 						dutch: getText('seconden'),
@@ -39384,7 +40017,8 @@ var _Gizra$circuit_bid$Translate$translateHtml = F2(
 						hebrew: getText('שניות'),
 						russian: getText('секунды'),
 						chinese: getText('秒'),
-						french: getText('secondes')
+						french: getText('secondes'),
+						spanish: getText('segundos')
 					};
 				case 'Start':
 					var amountHtml = A2(
@@ -39457,6 +40091,15 @@ var _Gizra$circuit_bid$Translate$translateHtml = F2(
 						french: {
 							ctor: '::',
 							_0: _elm_lang$html$Html$text('Commencer à '),
+							_1: {
+								ctor: '::',
+								_0: amountHtml,
+								_1: {ctor: '[]'}
+							}
+						},
+						spanish: {
+							ctor: '::',
+							_0: _elm_lang$html$Html$text('Salida '),
 							_1: {
 								ctor: '::',
 								_0: amountHtml,
@@ -39625,6 +40268,26 @@ var _Gizra$circuit_bid$Translate$translateHtml = F2(
 									_1: {ctor: '[]'}
 								}
 							}
+						},
+						spanish: {
+							ctor: '::',
+							_0: _elm_lang$html$Html$text('Para pujar, por favor'),
+							_1: {
+								ctor: '::',
+								_0: _elm_lang$html$Html$text(' '),
+								_1: {
+									ctor: '::',
+									_0: A2(
+										_elm_lang$html$Html$a,
+										loginAttrs,
+										{
+											ctor: '::',
+											_0: _elm_lang$html$Html$text('inicie sesión'),
+											_1: {ctor: '[]'}
+										}),
+									_1: {ctor: '[]'}
+								}
+							}
 						}
 					};
 				case 'TotalSpentAmount':
@@ -39699,6 +40362,15 @@ var _Gizra$circuit_bid$Translate$translateHtml = F2(
 						french: {
 							ctor: '::',
 							_0: _elm_lang$html$Html$text('Total remporté '),
+							_1: {
+								ctor: '::',
+								_0: amountHtml,
+								_1: {ctor: '[]'}
+							}
+						},
+						spanish: {
+							ctor: '::',
+							_0: _elm_lang$html$Html$text('Total adjudicado '),
 							_1: {
 								ctor: '::',
 								_0: amountHtml,
@@ -39819,6 +40491,19 @@ var _Gizra$circuit_bid$Translate$translateHtml = F2(
 									_1: {ctor: '[]'}
 								}
 							}
+						},
+						spanish: {
+							ctor: '::',
+							_0: icon,
+							_1: {
+								ctor: '::',
+								_0: _elm_lang$html$Html$text('Su puja actual del agente en línea es '),
+								_1: {
+									ctor: '::',
+									_0: amountHtml,
+									_1: {ctor: '[]'}
+								}
+							}
 						}
 					};
 				default:
@@ -39898,6 +40583,15 @@ var _Gizra$circuit_bid$Translate$translateHtml = F2(
 								_0: amountHtml,
 								_1: {ctor: '[]'}
 							}
+						},
+						spanish: {
+							ctor: '::',
+							_0: _elm_lang$html$Html$text('Su puja actual es '),
+							_1: {
+								ctor: '::',
+								_0: amountHtml,
+								_1: {ctor: '[]'}
+							}
 						}
 					};
 			}
@@ -39912,10 +40606,11 @@ var _Gizra$circuit_bid$Translate$translateText = F2(
 		return _elm_lang$html$Html$text(
 			A2(_Gizra$circuit_bid$Translate$translateString, language, transId));
 	});
-var _Gizra$circuit_bid$Translate$TranslationSet = F7(
-	function (a, b, c, d, e, f, g) {
-		return {english: a, chinese: b, dutch: c, german: d, hebrew: e, russian: f, french: g};
+var _Gizra$circuit_bid$Translate$TranslationSet = F8(
+	function (a, b, c, d, e, f, g, h) {
+		return {english: a, chinese: b, dutch: c, german: d, hebrew: e, russian: f, french: g, spanish: h};
 	});
+var _Gizra$circuit_bid$Translate$Spanish = {ctor: 'Spanish'};
 var _Gizra$circuit_bid$Translate$French = {ctor: 'French'};
 var _Gizra$circuit_bid$Translate$Russian = {ctor: 'Russian'};
 var _Gizra$circuit_bid$Translate$Hebrew = {ctor: 'Hebrew'};
@@ -39944,7 +40639,11 @@ var _Gizra$circuit_bid$Translate$allLanguages = {
 						_1: {
 							ctor: '::',
 							_0: _Gizra$circuit_bid$Translate$French,
-							_1: {ctor: '[]'}
+							_1: {
+								ctor: '::',
+								_0: _Gizra$circuit_bid$Translate$Spanish,
+								_1: {ctor: '[]'}
+							}
 						}
 					}
 				}
@@ -39969,6 +40668,8 @@ var _Gizra$circuit_bid$Translate$languageFromString = function (str) {
 			return _elm_lang$core$Result$Ok(_Gizra$circuit_bid$Translate$Russian);
 		case 'French':
 			return _elm_lang$core$Result$Ok(_Gizra$circuit_bid$Translate$French);
+		case 'Spanish':
+			return _elm_lang$core$Result$Ok(_Gizra$circuit_bid$Translate$Spanish);
 		default:
 			return _elm_lang$core$Result$Err('Not a language');
 	}
@@ -39990,6 +40691,8 @@ var _Gizra$circuit_bid$Translate$languageFromCode = function (str) {
 			return _elm_lang$core$Result$Ok(_Gizra$circuit_bid$Translate$Russian);
 		case 'fr':
 			return _elm_lang$core$Result$Ok(_Gizra$circuit_bid$Translate$French);
+		case 'es':
+			return _elm_lang$core$Result$Ok(_Gizra$circuit_bid$Translate$Spanish);
 		default:
 			return _elm_lang$core$Result$Err('Not a language');
 	}
@@ -46510,25 +47213,10 @@ var _Gizra$circuit_bid$App_Utils$isSalePage = function (page) {
 	}
 };
 var _Gizra$circuit_bid$App_Utils$decodeLanguageCode = function (langCode) {
-	var _p4 = langCode;
-	switch (_p4) {
-		case 'en':
-			return _Gizra$circuit_bid$Translate$English;
-		case 'de':
-			return _Gizra$circuit_bid$Translate$German;
-		case 'zh-hans':
-			return _Gizra$circuit_bid$Translate$Chinese;
-		case 'he':
-			return _Gizra$circuit_bid$Translate$Hebrew;
-		case 'nl':
-			return _Gizra$circuit_bid$Translate$Dutch;
-		case 'ru':
-			return _Gizra$circuit_bid$Translate$Russian;
-		case 'fr':
-			return _Gizra$circuit_bid$Translate$French;
-		default:
-			return _Gizra$circuit_bid$Translate$English;
-	}
+	return A2(
+		_elm_lang$core$Result$withDefault,
+		_Gizra$circuit_bid$Translate$English,
+		_Gizra$circuit_bid$Translate$languageFromCode(langCode));
 };
 var _Gizra$circuit_bid$App_Utils$getTickFrequency = function (model) {
 	var getFrequency = F2(
@@ -46541,8 +47229,8 @@ var _Gizra$circuit_bid$App_Utils$getTickFrequency = function (model) {
 				},
 				_krisajenkins$remotedata$RemoteData$toMaybe(page.sale));
 		});
-	var _p5 = model.activePage;
-	switch (_p5.ctor) {
+	var _p4 = model.activePage;
+	switch (_p4.ctor) {
 		case 'Sale':
 			return A2(getFrequency, model.pageSale, 3);
 		case 'SaleAuctioneer':
@@ -46565,7 +47253,7 @@ var _Gizra$circuit_bid$App_Utils$handleErrors = F2(
 			_elm_community$maybe_extra$Maybe_Extra$unwrap,
 			model.errors,
 			function (error) {
-				var _p6 = _Gizra$circuit_bid$Error_Utils$debugLog(error);
+				var _p5 = _Gizra$circuit_bid$Error_Utils$debugLog(error);
 				return {ctor: '::', _0: error, _1: model.errors};
 			},
 			maybeError);
@@ -46575,63 +47263,63 @@ var _Gizra$circuit_bid$App_Utils$handleErrors = F2(
 	});
 var _Gizra$circuit_bid$App_Utils$pageAfterLogout = F2(
 	function (activePage, siteShortName) {
-		var _p7 = activePage;
-		switch (_p7.ctor) {
+		var _p6 = activePage;
+		switch (_p6.ctor) {
 			case 'Sale':
-				return _Gizra$circuit_bid$App_PageType$Sale(_p7._0);
+				return _Gizra$circuit_bid$App_PageType$Sale(_p6._0);
 			case 'SaleAuctioneer':
-				return _Gizra$circuit_bid$App_PageType$Sale(_p7._0);
+				return _Gizra$circuit_bid$App_PageType$Sale(_p6._0);
 			case 'SaleClerk':
-				return _Gizra$circuit_bid$App_PageType$Sale(_p7._0);
+				return _Gizra$circuit_bid$App_PageType$Sale(_p6._0);
 			case 'SaleRoom':
-				return _Gizra$circuit_bid$App_PageType$Sale(_p7._0);
+				return _Gizra$circuit_bid$App_PageType$Sale(_p6._0);
 			case 'SaleV1':
-				return _Gizra$circuit_bid$App_PageType$SaleV1(_p7._0);
+				return _Gizra$circuit_bid$App_PageType$SaleV1(_p6._0);
 			case 'SaleAuctioneerV1':
-				return _Gizra$circuit_bid$App_PageType$SaleV1(_p7._0);
+				return _Gizra$circuit_bid$App_PageType$SaleV1(_p6._0);
 			case 'SaleClerkV1':
-				return _Gizra$circuit_bid$App_PageType$SaleV1(_p7._0);
+				return _Gizra$circuit_bid$App_PageType$SaleV1(_p6._0);
 			case 'SaleRoomV1':
-				return _Gizra$circuit_bid$App_PageType$SaleV1(_p7._0);
+				return _Gizra$circuit_bid$App_PageType$SaleV1(_p6._0);
 			default:
 				return _Gizra$circuit_bid$App_PageType$Dashboard;
 		}
 	});
 var _Gizra$circuit_bid$App_Utils$dispatchKeyboardEvent = F2(
 	function (model, keyEvent) {
-		var _p8 = model.activePage;
-		switch (_p8.ctor) {
+		var _p7 = model.activePage;
+		switch (_p7.ctor) {
 			case 'SaleClerk':
 				return _elm_lang$core$Maybe$Just(
 					_Gizra$circuit_bid$App_Model$MsgPagesClerk(
-						A2(_Gizra$circuit_bid$Pages_Clerk_Model$HandleKeyboardEvent, _p8._0, keyEvent)));
+						A2(_Gizra$circuit_bid$Pages_Clerk_Model$HandleKeyboardEvent, _p7._0, keyEvent)));
 			case 'SaleClerkV1':
 				return _elm_lang$core$Maybe$Just(
 					_Gizra$circuit_bid$App_Model$MsgPagesClerk(
-						A2(_Gizra$circuit_bid$Pages_Clerk_Model$HandleKeyboardEvent, _p8._0, keyEvent)));
+						A2(_Gizra$circuit_bid$Pages_Clerk_Model$HandleKeyboardEvent, _p7._0, keyEvent)));
 			default:
 				return _elm_lang$core$Maybe$Nothing;
 		}
 	});
 var _Gizra$circuit_bid$App_Utils$currentSaleUuid = function (activePage) {
-	var _p9 = activePage;
-	switch (_p9.ctor) {
+	var _p8 = activePage;
+	switch (_p8.ctor) {
 		case 'Sale':
-			return _elm_lang$core$Maybe$Just(_p9._0);
+			return _elm_lang$core$Maybe$Just(_p8._0);
 		case 'SaleClerk':
-			return _elm_lang$core$Maybe$Just(_p9._0);
+			return _elm_lang$core$Maybe$Just(_p8._0);
 		case 'SaleRoom':
-			return _elm_lang$core$Maybe$Just(_p9._0);
+			return _elm_lang$core$Maybe$Just(_p8._0);
 		case 'SaleAuctioneer':
-			return _elm_lang$core$Maybe$Just(_p9._0);
+			return _elm_lang$core$Maybe$Just(_p8._0);
 		case 'SaleV1':
-			return _elm_lang$core$Maybe$Just(_p9._0);
+			return _elm_lang$core$Maybe$Just(_p8._0);
 		case 'SaleClerkV1':
-			return _elm_lang$core$Maybe$Just(_p9._0);
+			return _elm_lang$core$Maybe$Just(_p8._0);
 		case 'SaleRoomV1':
-			return _elm_lang$core$Maybe$Just(_p9._0);
+			return _elm_lang$core$Maybe$Just(_p8._0);
 		case 'SaleAuctioneerV1':
-			return _elm_lang$core$Maybe$Just(_p9._0);
+			return _elm_lang$core$Maybe$Just(_p8._0);
 		default:
 			return _elm_lang$core$Maybe$Nothing;
 	}
@@ -46639,8 +47327,8 @@ var _Gizra$circuit_bid$App_Utils$currentSaleUuid = function (activePage) {
 var _Gizra$circuit_bid$App_Utils$currentSale = function (model) {
 	return _krisajenkins$remotedata$RemoteData$toMaybe(
 		function () {
-			var _p10 = model.activePage;
-			switch (_p10.ctor) {
+			var _p9 = model.activePage;
+			switch (_p9.ctor) {
 				case 'Sale':
 					return model.pageSale.sale;
 				case 'SaleAuctioneer':
