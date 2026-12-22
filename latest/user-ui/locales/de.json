@@ -143,7 +143,6 @@
     "errorSelectCard": "Bitte wählen Sie eine Kreditkarte.",
     "errorInvalidAmount": "Bitte geben Sie einen gültigen Betrag ein.",
     "responseCode": "Antwortcode",
-    "payWithPaypal": "Mit PayPal bezahlen",
     "redirectingButton": "Weiterleitung zu PayPal...",
     "paypalCompleting": "Ihre PayPal-Zahlung wird abgeschlossen...",
     "paypalCancelled": "Die PayPal-Zahlung wurde abgebrochen.",
@@ -305,8 +304,6 @@
     "professionalReferences": "Referenzen",
     "enterProfessionalReferences": "Bei welchen anderen Auktionshäusern/Händlern haben Sie bereits gekauft?",
     "professionalReferencesInstructions": "Sie können mehrere Auktionshäuser oder Firmen aufführen, bei denen Sie bereits an Auktionen teilgenommen haben. Dies hilft uns, Ihre Identität zu überprüfen und ein reibungsloses Bieterlebnis zu gewährleisten.",
-    "optInCommunications": "Marketing-E-Mails und Neuigkeiten erhalten",
-    "optInCommunicationsHelp": "Wenn Sie zustimmen, erhalten Sie per E-Mail Auktionsankündigungen, den Link zum Online-Katalog samt PDF sowie Neuigkeiten und Angebote. Wichtige transaktionsbezogene E-Mails wie Rechnungen, Gebotsbestätigungen und Einlieferungsabrechnungen erhalten Sie unabhängig von dieser Einstellung immer. Für Sondervereinbarungen wenden Sie sich bitte an unser Büro.",
     "receivePrintedMaterials": "Marketing-Einwilligung (Post): Ich möchte gedruckte Kataloge und Werbepost erhalten",
     "receivePrintedMaterialsHelp": "Wenn Sie zustimmen, senden wir Ihnen unseren gedruckten Katalog und weitere Werbematerialien per Post zu. Sie können diese Einwilligung jederzeit widerrufen, indem Sie das Häkchen entfernen.",
     "consentUpdated": "Einwilligungen zuletzt aktualisiert am {{date}}",
@@ -327,9 +324,7 @@
       "errorMessage": "Es scheint ein Problem mit Ihrem Abonnementstatus zu geben. Bitte kontaktieren Sie unser Büro, um dies zu klären.",
       "contactOffice": "Büro kontaktieren",
       "statusActiveNoDate": "Ihr {{type}}-Abonnement ist aktiv."
-    },
-    "consentTitle": "Einwilligung",
-    "saveConsent": "Einwilligung speichern"
+    }
   },
   "addressForm": {
     "firstName": "Vorname",
@@ -565,7 +560,25 @@
     "unlimited": "Unbegrenzt",
     "liveNow": "Live-Auktion läuft",
     "liveFeedCatchingUp": "Live-Daten werden nachgeladen… Das Bieten geht weiter, sobald die Verbindung wieder steht.",
-    "liveFeedUpToDate": "Auf dem neuesten Stand — der Live-Feed hat aufgeholt."
+    "liveFeedUpToDate": "Auf dem neuesten Stand — der Live-Feed hat aufgeholt.",
+    "messages": "Nachrichten",
+    "toAllBidders": "An alle Bieter",
+    "modeBidding": "Bieten",
+    "modeChat": "Chat",
+    "minimizeBidPanel": "Gebotsbereich minimieren",
+    "expandBidPanel": "Gebotsbereich erweitern",
+    "noMessages": "Noch keine Nachrichten",
+    "noBidderNumberCredit": "Ihr Kredit erscheint hier, sobald Sie eine Bieternummer für diese Auktion haben.",
+    "modeMine": "Mein Konto",
+    "lotsWon": "Gewonnene Lose",
+    "noLotsWon": "Sie haben in dieser Auktion noch keine Lose gewonnen.",
+    "wonTotal": "Gesamt",
+    "noActivity": "Noch keine Aktivität.",
+    "creditUsedUp": "Sie haben Ihr gesamtes Bietlimit ausgeschöpft – fordern Sie mehr an, um weiter zu bieten",
+    "modeLive": "LIVE",
+    "modeSoon": "BALD",
+    "modePaused": "PAUSE",
+    "modeEnded": "BEENDET"
   },
   "livebidform": {
     "lot": "Los",
@@ -653,7 +666,16 @@
     "premiumBreakdown": "{{hammer}} + {{premium}} Aufgeld*",
     "premiumFootnote": "*Preis ohne Steuern und Versandkosten.",
     "networkAccountPending": "Ihr Konto bei diesem Auktionshaus wird vorbereitet...",
-    "confirmEmailToBid": "Bitte bestätigen Sie Ihre E-Mail-Adresse, um Gebote abzugeben. Öffnen Sie den Link in der E-Mail, die wir Ihnen gesendet haben."
+    "confirmEmailToBid": "Bitte bestätigen Sie Ihre E-Mail-Adresse, um Gebote abzugeben. Öffnen Sie den Link in der E-Mail, die wir Ihnen gesendet haben.",
+    "title": "Gebot abgeben",
+    "signInToBid": "Melden Sie sich an, um auf dieses Los zu bieten.",
+    "signIn": "Anmelden",
+    "belowMinimum": "Dieser Betrag liegt unter dem Mindestgebot.",
+    "agentNeedsCredit": "Legen Sie unter „Mein Kredit“ ein Bietlimit fest, um Agentengebote abzugeben.",
+    "acceptAndBid": "Akzeptieren und bieten",
+    "mustAcceptTermsPrefix": "Sie müssen die ",
+    "mustAcceptTermsSuffix": " dieser Auktion akzeptieren, bevor Sie bieten.",
+    "bidStep": "Gebotsschritt: +{{amount}}"
   },
   "search": {
     "placeholder": "Durchsuche Lose ..."
@@ -1189,5 +1211,23 @@
     "link": {
       "expired": "Dieser Link ist abgelaufen — melden Sie sich bei Ihrem Konto an"
     }
+  },
+  "nav": {
+    "sales": "Auktionen",
+    "sale": "Auktion",
+    "saleInfo": "Auktionsinfo",
+    "lot": "Los",
+    "liveAuction": "Live-Auktion",
+    "myBids": "Meine Gebote",
+    "favorites": "Favoriten",
+    "account": "Konto",
+    "myAccount": "Mein Konto",
+    "myCredit": "Mein Kredit",
+    "maxBidLimit": "Maximales Gebotslimit",
+    "changePassword": "Passwort ändern",
+    "createAccount": "Konto erstellen",
+    "resetPassword": "Passwort zurücksetzen",
+    "noImage": "Kein Bild",
+    "noSaleInfo": "Keine Auktionsinformationen verfügbar."
   }
 }

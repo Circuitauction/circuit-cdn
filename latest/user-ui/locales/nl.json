@@ -143,7 +143,6 @@
     "errorSelectCard": "Selecteer een creditcard.",
     "errorInvalidAmount": "Voer een geldig bedrag in om af te schrijven.",
     "responseCode": "Responscode",
-    "payWithPaypal": "Betalen met PayPal",
     "redirectingButton": "Doorsturen naar PayPal...",
     "paypalCompleting": "Uw PayPal-betaling wordt afgerond...",
     "paypalCancelled": "De PayPal-betaling is geannuleerd.",
@@ -305,8 +304,6 @@
     "professionalReferences": "Professionele referenties (vermeld alle van toepassing zijnde)",
     "enterProfessionalReferences": "Geef de namen op van andere veilinghuizen waarmee u heeft samengewerkt.",
     "professionalReferencesInstructions": "U kunt meerdere veilinghuizen of bedrijven vermelden waar u eerder aan veilingen heeft deelgenomen. Dit helpt ons uw identiteit te verifiëren en een soepele biedervaring te waarborgen.",
-    "optInCommunications": "Marketing-e-mails en updates ontvangen",
-    "optInCommunicationsHelp": "Als u zich aanmeldt, ontvangt u per e-mail veilingaankondigingen, de link naar de onlinecatalogus & PDF, en promotionele updates. Essentiële transactionele e-mails, zoals facturen, biedbevestigingen en consignatieafrekeningen, ontvangt u altijd, ongeacht deze instelling. Neem voor speciale regelingen contact op met ons kantoor.",
     "receivePrintedMaterials": "Marketingtoestemming (post): ik wil gedrukte catalogi en reclamepost ontvangen",
     "receivePrintedMaterialsHelp": "Als u zich aanmeldt, ontvangt u onze gedrukte catalogus en ander reclamedrukwerk per post. U kunt deze toestemming op elk moment intrekken door het vinkje te verwijderen.",
     "consentUpdated": "Toestemmingsvoorkeuren voor het laatst bijgewerkt op {{date}}",
@@ -327,9 +324,7 @@
       "errorMessage": "Er lijkt een probleem te zijn met uw abonnementsstatus. Neem contact op met ons kantoor om dit op te lossen.",
       "contactOffice": "Contact opnemen met kantoor",
       "statusActiveNoDate": "Uw {{type}}-abonnement is actief."
-    },
-    "consentTitle": "Toestemming",
-    "saveConsent": "Toestemming opslaan"
+    }
   },
   "addressForm": {
     "firstName": "Voornaam",
@@ -565,7 +560,25 @@
     "unlimited": "Onbeperkt",
     "liveNow": "Liveveiling bezig",
     "liveFeedCatchingUp": "De liveverbinding wordt bijgewerkt… Bieden gaat verder zodra de verbinding terug is.",
-    "liveFeedUpToDate": "Bijgewerkt — de liveverbinding is weer actueel."
+    "liveFeedUpToDate": "Bijgewerkt — de liveverbinding is weer actueel.",
+    "messages": "Berichten",
+    "toAllBidders": "Aan alle bieders",
+    "modeBidding": "Bieden",
+    "modeChat": "Chat",
+    "minimizeBidPanel": "Biedpaneel minimaliseren",
+    "expandBidPanel": "Biedpaneel uitvouwen",
+    "noMessages": "Nog geen berichten",
+    "noBidderNumberCredit": "Uw krediet verschijnt hier zodra u een biedernummer voor deze veiling hebt.",
+    "modeMine": "Mijn account",
+    "lotsWon": "Gewonnen kavels",
+    "noLotsWon": "U heeft in deze veiling nog geen kavels gewonnen.",
+    "wonTotal": "Totaal",
+    "noActivity": "Nog geen activiteit.",
+    "creditUsedUp": "U heeft uw volledige biedlimiet gebruikt — vraag meer aan om te blijven bieden",
+    "modeLive": "LIVE",
+    "modeSoon": "STRAKS",
+    "modePaused": "PAUZE",
+    "modeEnded": "AFGELOPEN"
   },
   "livebidform": {
     "lot": "Kavel",
@@ -653,7 +666,16 @@
     "premiumBreakdown": "{{hammer}} + {{premium}} opgeld*",
     "premiumFootnote": "*Prijs is exclusief belastingen en verzendkosten.",
     "networkAccountPending": "Uw account bij dit veilinghuis wordt voorbereid...",
-    "confirmEmailToBid": "Bevestig uw e-mailadres om biedingen te plaatsen. Open de link in de e-mail die we u hebben gestuurd."
+    "confirmEmailToBid": "Bevestig uw e-mailadres om biedingen te plaatsen. Open de link in de e-mail die we u hebben gestuurd.",
+    "title": "Bod plaatsen",
+    "signInToBid": "Log in om op dit kavel te bieden.",
+    "signIn": "Inloggen",
+    "belowMinimum": "Dit bedrag ligt onder het minimumbod.",
+    "agentNeedsCredit": "Stel een biedlimiet in bij Mijn krediet om agentbiedingen te plaatsen.",
+    "acceptAndBid": "Accepteren en bieden",
+    "mustAcceptTermsPrefix": "U moet de ",
+    "mustAcceptTermsSuffix": " van deze veiling accepteren voordat u biedt.",
+    "bidStep": "Biedstap: +{{amount}}"
   },
   "search": {
     "placeholder": "Zoek kavels"
@@ -1189,5 +1211,23 @@
     "link": {
       "expired": "Deze link is verlopen — log in op uw account"
     }
+  },
+  "nav": {
+    "sales": "Veilingen",
+    "sale": "Veiling",
+    "saleInfo": "Veilinginfo",
+    "lot": "Kavel",
+    "liveAuction": "Live veiling",
+    "myBids": "Mijn biedingen",
+    "favorites": "Favorieten",
+    "account": "Account",
+    "myAccount": "Mijn account",
+    "myCredit": "Mijn krediet",
+    "maxBidLimit": "Maximaal biedlimiet",
+    "changePassword": "Wachtwoord wijzigen",
+    "createAccount": "Account aanmaken",
+    "resetPassword": "Wachtwoord opnieuw instellen",
+    "noImage": "Geen afbeelding",
+    "noSaleInfo": "Geen veilinginformatie beschikbaar."
   }
 }

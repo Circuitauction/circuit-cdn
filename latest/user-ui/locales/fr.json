@@ -143,7 +143,6 @@
     "errorSelectCard": "Veuillez sélectionner une carte de crédit.",
     "errorInvalidAmount": "Veuillez saisir un montant valide à débiter.",
     "responseCode": "Code de réponse",
-    "payWithPaypal": "Payer avec PayPal",
     "redirectingButton": "Redirection vers PayPal...",
     "paypalCompleting": "Finalisation de votre paiement PayPal...",
     "paypalCancelled": "Le paiement PayPal a été annulé.",
@@ -305,8 +304,6 @@
     "professionalReferences": "Références professionnelles",
     "enterProfessionalReferences": "Veuillez fournir les noms d'autres sociétés de ventes aux enchères avec lesquelles vous avez travaillé",
     "professionalReferencesInstructions": "Vous pouvez lister plusieurs maisons de ventes ou sociétés où vous avez précédemment participé à des enchères. Cela nous aide à vérifier votre identité et à garantir une expérience d'enchères fluide.",
-    "optInCommunications": "Recevoir les e-mails marketing et les actualités",
-    "optInCommunicationsHelp": "En acceptant, vous recevrez par e-mail les annonces de ventes, le lien vers le catalogue en ligne et le PDF, ainsi que nos actualités promotionnelles. Vous recevrez toujours les e-mails transactionnels essentiels tels que les factures, les confirmations d'enchères et les relevés de consignation, indépendamment de ce paramètre. Pour toute demande particulière, veuillez contacter notre bureau.",
     "receivePrintedMaterials": "Consentement marketing (courrier) : j'accepte de recevoir les catalogues imprimés et le courrier promotionnel",
     "receivePrintedMaterialsHelp": "En acceptant, vous recevrez notre catalogue imprimé ainsi que nos autres documents promotionnels par courrier postal. Vous pouvez retirer ce consentement à tout moment en décochant la case.",
     "consentUpdated": "Préférences de consentement mises à jour le {{date}}",
@@ -327,9 +324,7 @@
       "errorMessage": "Il semble y avoir un problème avec le statut de votre abonnement. Veuillez contacter notre bureau pour résoudre ce problème.",
       "contactOffice": "Contacter le bureau",
       "statusActiveNoDate": "Votre abonnement {{type}} est actif."
-    },
-    "consentTitle": "Consentement",
-    "saveConsent": "Enregistrer le consentement"
+    }
   },
   "addressForm": {
     "firstName": "Prénom",
@@ -565,7 +560,25 @@
     "unlimited": "Illimitée",
     "liveNow": "Vente en direct en cours",
     "liveFeedCatchingUp": "Mise à jour du direct… Les enchères reprennent dès que la connexion est rétablie.",
-    "liveFeedUpToDate": "À jour — le direct a rattrapé son retard."
+    "liveFeedUpToDate": "À jour — le direct a rattrapé son retard.",
+    "messages": "Messages",
+    "toAllBidders": "À tous les enchérisseurs",
+    "modeBidding": "Enchérir",
+    "modeChat": "Messages",
+    "minimizeBidPanel": "Réduire le panneau d'enchères",
+    "expandBidPanel": "Agrandir le panneau d'enchères",
+    "noMessages": "Aucun message pour le moment",
+    "noBidderNumberCredit": "Votre crédit s’affichera ici dès que vous aurez un numéro d’enchérisseur pour cette vente.",
+    "modeMine": "Mon compte",
+    "lotsWon": "Lots remportés",
+    "noLotsWon": "Vous n’avez encore remporté aucun lot dans cette vente.",
+    "wonTotal": "Total",
+    "noActivity": "Aucune activité pour le moment.",
+    "creditUsedUp": "Vous avez utilisé toute votre limite d’enchères — demandez-en davantage pour continuer à enchérir",
+    "modeLive": "EN DIRECT",
+    "modeSoon": "BIENTÔT",
+    "modePaused": "PAUSE",
+    "modeEnded": "TERMINÉE"
   },
   "livebidform": {
     "lot": "Lot",
@@ -653,7 +666,16 @@
     "premiumBreakdown": "{{hammer}} + {{premium}} frais acheteur*",
     "premiumFootnote": "*Prix hors taxes et frais d'expédition.",
     "networkAccountPending": "Préparation de votre compte auprès de cette maison de ventes...",
-    "confirmEmailToBid": "Veuillez confirmer votre adresse e-mail pour placer des enchères. Ouvrez le lien dans l'e-mail que nous vous avons envoyé."
+    "confirmEmailToBid": "Veuillez confirmer votre adresse e-mail pour placer des enchères. Ouvrez le lien dans l'e-mail que nous vous avons envoyé.",
+    "title": "Enchérir",
+    "signInToBid": "Connectez-vous pour enchérir sur ce lot.",
+    "signIn": "Se connecter",
+    "belowMinimum": "Ce montant est inférieur à l’enchère minimale.",
+    "agentNeedsCredit": "Définissez une limite d’enchère dans Mon crédit pour placer des ordres d’agent.",
+    "acceptAndBid": "Accepter et enchérir",
+    "mustAcceptTermsPrefix": "Vous devez accepter les ",
+    "mustAcceptTermsSuffix": " de cette vente avant d’enchérir.",
+    "bidStep": "Pas d’enchère : +{{amount}}"
   },
   "search": {
     "placeholder": "Rechercher des lots..."
@@ -1189,5 +1211,23 @@
     "link": {
       "expired": "Ce lien a expiré — connectez-vous à votre compte"
     }
+  },
+  "nav": {
+    "sales": "Ventes",
+    "sale": "Vente",
+    "saleInfo": "Infos sur la vente",
+    "lot": "Lot",
+    "liveAuction": "Vente en direct",
+    "myBids": "Mes enchères",
+    "favorites": "Favoris",
+    "account": "Compte",
+    "myAccount": "Mon compte",
+    "myCredit": "Mon crédit",
+    "maxBidLimit": "Limite d’enchère maximale",
+    "changePassword": "Changer le mot de passe",
+    "createAccount": "Créer un compte",
+    "resetPassword": "Réinitialiser le mot de passe",
+    "noImage": "Pas d’image",
+    "noSaleInfo": "Aucune information sur la vente."
   }
 }

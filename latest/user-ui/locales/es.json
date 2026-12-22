@@ -143,7 +143,6 @@
     "errorSelectCard": "Seleccione una tarjeta de crédito.",
     "errorInvalidAmount": "Introduzca un importe válido a cobrar.",
     "responseCode": "Código de respuesta",
-    "payWithPaypal": "Pagar con PayPal",
     "redirectingButton": "Redirigiendo a PayPal...",
     "paypalCompleting": "Finalizando su pago con PayPal...",
     "paypalCancelled": "El pago con PayPal se ha cancelado.",
@@ -305,8 +304,6 @@
     "professionalReferences": "Referencias profesionales (indique todas las que correspondan)",
     "enterProfessionalReferences": "Indique los nombres de otras casas de subastas con las que haya trabajado.",
     "professionalReferencesInstructions": "Puede indicar varias casas de subastas o empresas en cuyas subastas haya participado anteriormente. Esto nos ayuda a verificar su identidad y a garantizar que pueda pujar sin contratiempos.",
-    "optInCommunications": "Recibir correos electrónicos comerciales y novedades",
-    "optInCommunicationsHelp": "Si acepta, recibirá por correo electrónico anuncios de subastas, el enlace al catálogo en línea y el PDF, y novedades promocionales. Con independencia de este ajuste, siempre recibirá los correos electrónicos transaccionales esenciales, como facturas, confirmaciones de puja y liquidaciones de consignación. Para acuerdos especiales, póngase en contacto con nuestra oficina.",
     "receivePrintedMaterials": "Consentimiento comercial (correo postal): acepto recibir catálogos impresos y publicidad por correo postal",
     "receivePrintedMaterialsHelp": "Si acepta, recibirá por correo postal nuestro catálogo impreso y otros materiales publicitarios impresos. Puede retirar este consentimiento en cualquier momento desmarcando la casilla.",
     "consentUpdated": "Preferencias de consentimiento actualizadas por última vez el {{date}}",
@@ -327,9 +324,7 @@
       "errorMessage": "Parece que hay un problema con el estado de su suscripción. Póngase en contacto con nuestra oficina para resolverlo.",
       "contactOffice": "Contactar con la oficina",
       "statusActiveNoDate": "Su suscripción {{type}} está activa."
-    },
-    "consentTitle": "Consentimiento",
-    "saveConsent": "Guardar consentimiento"
+    }
   },
   "addressForm": {
     "firstName": "Nombre",
@@ -571,7 +566,25 @@
     "unlimited": "Ilimitado",
     "liveNow": "Subasta en directo en curso",
     "liveFeedCatchingUp": "Poniéndose al día con la retransmisión en directo… Las pujas se reanudarán en cuanto se restablezca.",
-    "liveFeedUpToDate": "Al día: la retransmisión en directo se ha puesto al día."
+    "liveFeedUpToDate": "Al día: la retransmisión en directo se ha puesto al día.",
+    "messages": "Mensajes",
+    "toAllBidders": "A todos los postores",
+    "modeBidding": "Pujar",
+    "modeChat": "Chat",
+    "minimizeBidPanel": "Minimizar el panel de pujas",
+    "expandBidPanel": "Ampliar el panel de pujas",
+    "noMessages": "Aún no hay mensajes",
+    "noBidderNumberCredit": "Su crédito aparecerá aquí cuando tenga un número de postor para esta subasta.",
+    "modeMine": "Mi cuenta",
+    "lotsWon": "Lotes ganados",
+    "noLotsWon": "Aún no ha ganado ningún lote en esta subasta.",
+    "wonTotal": "Total",
+    "noActivity": "Aún no hay actividad.",
+    "creditUsedUp": "Ha agotado todo su límite de puja: solicite más para seguir pujando",
+    "modeLive": "EN VIVO",
+    "modeSoon": "PRONTO",
+    "modePaused": "PAUSA",
+    "modeEnded": "FINALIZADA"
   },
   "livebidform": {
     "lot": "Lote",
@@ -659,7 +672,16 @@
     "networkAccountPending": "Preparando su cuenta con esta casa de subastas...",
     "premiumBreakdown": "{{hammer}} + {{premium}} de comisión*",
     "premiumFootnote": "*El precio no incluye impuestos ni gastos de envío.",
-    "confirmEmailToBid": "Confirme su dirección de correo electrónico para realizar pujas. Abra el enlace del correo electrónico que le hemos enviado."
+    "confirmEmailToBid": "Confirme su dirección de correo electrónico para realizar pujas. Abra el enlace del correo electrónico que le hemos enviado.",
+    "title": "Pujar",
+    "signInToBid": "Inicie sesión para pujar por este lote.",
+    "signIn": "Iniciar sesión",
+    "belowMinimum": "Ese importe es inferior a la puja mínima.",
+    "agentNeedsCredit": "Establezca un límite de puja en Mi crédito para hacer pujas por agente.",
+    "acceptAndBid": "Aceptar y pujar",
+    "mustAcceptTermsPrefix": "Debe aceptar los ",
+    "mustAcceptTermsSuffix": " de esta subasta antes de pujar.",
+    "bidStep": "Incremento de puja: +{{amount}}"
   },
   "search": {
     "placeholder": "Buscar lotes..."
@@ -1189,5 +1211,23 @@
     "link": {
       "expired": "Este enlace ha caducado; inicie sesión en su cuenta"
     }
+  },
+  "nav": {
+    "sales": "Subastas",
+    "sale": "Subasta",
+    "saleInfo": "Información de la subasta",
+    "lot": "Lote",
+    "liveAuction": "Subasta en vivo",
+    "myBids": "Mis pujas",
+    "favorites": "Favoritos",
+    "account": "Cuenta",
+    "myAccount": "Mi cuenta",
+    "myCredit": "Mi crédito",
+    "maxBidLimit": "Límite máximo de puja",
+    "changePassword": "Cambiar contraseña",
+    "createAccount": "Crear cuenta",
+    "resetPassword": "Restablecer contraseña",
+    "noImage": "Sin imagen",
+    "noSaleInfo": "No hay información de la subasta."
   }
 }

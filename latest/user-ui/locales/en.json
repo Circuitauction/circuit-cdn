@@ -143,7 +143,6 @@
     "errorSelectCard": "Please select a credit card.",
     "errorInvalidAmount": "Please enter a valid amount to charge.",
     "responseCode": "Response Code",
-    "payWithPaypal": "Pay with PayPal",
     "redirectingButton": "Redirecting to PayPal...",
     "paypalCompleting": "Finalizing your PayPal payment...",
     "paypalCancelled": "PayPal payment was cancelled.",
@@ -305,8 +304,6 @@
     "professionalReferences": "Professional References (list all applicable)",
     "enterProfessionalReferences": "Please provide names of other auction companies you've worked with.",
     "professionalReferencesInstructions": "You may list multiple auction houses or companies where you have previously participated in auctions. This helps us verify your identity and ensure a smooth bidding experience.",
-    "optInCommunications": "Receive marketing emails and updates",
-    "optInCommunicationsHelp": "By opting in, you will receive sale announcements, online catalog link & PDF, and promotional updates by email. You will always receive essential transactional emails such as invoices, bid confirmations, and consignment statements regardless of this setting. For special arrangements, please contact our office.",
     "receivePrintedMaterials": "Marketing consent (post): I agree to receive printed catalogues and marketing mail",
     "receivePrintedMaterialsHelp": "By opting in, you will receive our printed catalog and other printed marketing materials by post. You can withdraw this consent at any time by unticking the box.",
     "consentUpdated": "Consent preferences last updated on {{date}}",
@@ -327,9 +324,7 @@
       "errorMessage": "There appears to be an issue with your subscription status. Please contact our office to resolve this.",
       "contactOffice": "Contact Office",
       "statusActiveNoDate": "Your {{type}} subscription is active."
-    },
-    "consentTitle": "Consent",
-    "saveConsent": "Save consent"
+    }
   },
   "addressForm": {
     "firstName": "First Name",
@@ -571,7 +566,25 @@
     "unlimited": "Unlimited",
     "liveNow": "Live auction in progress",
     "liveFeedCatchingUp": "Catching up with the live feed… Bidding resumes as soon as the feed is back.",
-    "liveFeedUpToDate": "Up to date — the live feed caught up."
+    "liveFeedUpToDate": "Up to date — the live feed caught up.",
+    "messages": "Messages",
+    "toAllBidders": "To all bidders",
+    "modeBidding": "Bidding",
+    "modeChat": "Chat",
+    "minimizeBidPanel": "Minimize the bid panel",
+    "expandBidPanel": "Expand the bid panel",
+    "noMessages": "No messages yet",
+    "noBidderNumberCredit": "Your credit appears here once you have a bidder number for this sale.",
+    "modeMine": "My account",
+    "lotsWon": "Lots won",
+    "noLotsWon": "You haven’t won any lots in this sale yet.",
+    "wonTotal": "Total",
+    "noActivity": "No activity yet.",
+    "creditUsedUp": "You have used all of your bidding limit — request more to keep bidding",
+    "modeLive": "LIVE",
+    "modeSoon": "SOON",
+    "modePaused": "PAUSED",
+    "modeEnded": "ENDED"
   },
   "livebidform": {
     "lot": "Lot",
@@ -659,7 +672,16 @@
     "networkAccountPending": "Preparing your account with this auction house...",
     "premiumBreakdown": "{{hammer}} + {{premium}} BP*",
     "premiumFootnote": "*Price does not include taxes or shipping fees.",
-    "confirmEmailToBid": "Please confirm your email address to place bids. Open the link in the email we sent you."
+    "confirmEmailToBid": "Please confirm your email address to place bids. Open the link in the email we sent you.",
+    "title": "Place a bid",
+    "signInToBid": "Sign in to place a bid on this lot.",
+    "signIn": "Sign in",
+    "belowMinimum": "That amount is below the minimum bid.",
+    "agentNeedsCredit": "Set a bidding limit in My Credit to place agent bids.",
+    "acceptAndBid": "Accept and place bid",
+    "mustAcceptTermsPrefix": "You must accept the ",
+    "mustAcceptTermsSuffix": " for this sale before placing a bid.",
+    "bidStep": "Bid step: +{{amount}}"
   },
   "search": {
     "placeholder": "Search lots..."
@@ -1189,5 +1211,23 @@
     "link": {
       "expired": "This link has expired — log in to your account"
     }
+  },
+  "nav": {
+    "sales": "Sales",
+    "sale": "Sale",
+    "saleInfo": "Sale info",
+    "lot": "Lot",
+    "liveAuction": "Live Auction",
+    "myBids": "My Bids",
+    "favorites": "Favorites",
+    "account": "Account",
+    "myAccount": "My Account",
+    "myCredit": "My Credit",
+    "maxBidLimit": "Max Bid Limit",
+    "changePassword": "Change Password",
+    "createAccount": "Create account",
+    "resetPassword": "Reset password",
+    "noImage": "No image",
+    "noSaleInfo": "No sale information available."
   }
 }

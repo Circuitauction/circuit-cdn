@@ -132,7 +132,7 @@
     "payByPaypal": "通过 PayPal 付款",
     "paypalFeeConfirm": "通过 PayPal 付款：此发票将加收 {{fee}} 的 PayPal 手续费。PayPal 将在新窗口中打开并显示新的总额。",
     "wayPaypalNote": "PayPal：PayPal 手续费（{{fee}}）已计入总额。",
-    "payWithPaypal": "使用 PayPal 付款",
+    "payWithPaypal": "使用 PayPal 支付",
     "paypalPaidNotice": "谢谢。您的 PayPal 付款稍后将显示在此发票上。",
     "paypalWaitingNote": "* 收到 PayPal 确认后，“未付款”状态将会更新，通常只需几秒钟。",
     "wayTotalDue": "应付金额：{{amount}}",
@@ -143,7 +143,6 @@
     "errorSelectCard": "请选择信用卡。",
     "errorInvalidAmount": "请输入有效的收费金额。",
     "responseCode": "响应代码",
-    "payWithPaypal": "使用 PayPal 支付",
     "redirectingButton": "正在跳转到 PayPal...",
     "paypalCompleting": "正在完成您的 PayPal 付款...",
     "paypalCancelled": "PayPal 付款已取消。",
@@ -305,8 +304,6 @@
     "professionalReferences": "Professional References",
     "enterProfessionalReferences": "Please provide names of other auction companies you've worked with",
     "professionalReferencesInstructions": "您可以列出您曾参加过拍卖的多个拍卖行或公司。这有助于我们验证您的身份并确保顺畅的竞拍体验。",
-    "optInCommunications": "接收营销电子邮件和最新资讯",
-    "optInCommunicationsHelp": "选择接收后，您将通过电子邮件收到拍卖会公告、在线目录链接和 PDF 以及促销信息。无论此设置如何，您始终会收到发票、出价确认和委托结算单等重要交易邮件。如需特殊安排，请联系我们的办公室。",
     "receivePrintedMaterials": "营销同意（邮寄）：我同意接收印刷版目录和营销邮件",
     "receivePrintedMaterialsHelp": "选择接收后，我们将通过邮寄向您寄送印刷版目录及其他营销印刷材料。您可以随时取消勾选以撤回此同意。",
     "consentUpdated": "同意设置最后更新于 {{date}}",
@@ -327,9 +324,7 @@
       "errorMessage": "您的订阅状态似乎存在问题。请联系我们的办公室解决此问题。",
       "contactOffice": "联系办公室",
       "statusActiveNoDate": "您的{{type}}订阅已激活。"
-    },
-    "consentTitle": "同意",
-    "saveConsent": "保存同意设置"
+    }
   },
   "addressForm": {
     "firstName": "名字",
@@ -565,7 +560,25 @@
     "unlimited": "无限额",
     "liveNow": "现场拍卖进行中",
     "liveFeedCatchingUp": "正在同步实时数据… 连接恢复后即可继续出价。",
-    "liveFeedUpToDate": "已同步——实时数据已更新。"
+    "liveFeedUpToDate": "已同步——实时数据已更新。",
+    "messages": "消息",
+    "toAllBidders": "致所有竞买人",
+    "modeBidding": "竞投",
+    "modeChat": "聊天",
+    "minimizeBidPanel": "收起出价面板",
+    "expandBidPanel": "展开出价面板",
+    "noMessages": "暂无消息",
+    "noBidderNumberCredit": "取得本场拍卖的竞投号码后，您的额度将显示在这里。",
+    "modeMine": "我的账户",
+    "lotsWon": "已拍得拍品",
+    "noLotsWon": "您在本场拍卖中尚未拍得任何拍品。",
+    "wonTotal": "总计",
+    "noActivity": "暂无动态。",
+    "creditUsedUp": "您的出价额度已全部用完——请申请更多额度以继续出价",
+    "modeLive": "直播",
+    "modeSoon": "即将开始",
+    "modePaused": "暂停",
+    "modeEnded": "已结束"
   },
   "livebidform": {
     "lot": "拍品",
@@ -653,7 +666,16 @@
     "premiumBreakdown": "{{hammer}} + {{premium}} 买家佣金*",
     "premiumFootnote": "*价格不含税费和运费。",
     "networkAccountPending": "正在为您准备在该拍卖行的账户...",
-    "confirmEmailToBid": "请确认您的电子邮件地址以便出价。请打开我们发送给您的电子邮件中的链接。"
+    "confirmEmailToBid": "请确认您的电子邮件地址以便出价。请打开我们发送给您的电子邮件中的链接。",
+    "title": "出价",
+    "signInToBid": "请登录后对此拍品出价。",
+    "signIn": "登录",
+    "belowMinimum": "该金额低于最低出价。",
+    "agentNeedsCredit": "请在“我的额度”中设置竞投额度，才能进行代理出价。",
+    "acceptAndBid": "接受并出价",
+    "mustAcceptTermsPrefix": "您必须先接受本场拍卖的",
+    "mustAcceptTermsSuffix": "，才能出价。",
+    "bidStep": "加价幅度：+{{amount}}"
   },
   "search": {
     "placeholder": "Search lots..."
@@ -1189,5 +1211,23 @@
     "link": {
       "expired": "此链接已失效 — 请登录您的账户"
     }
+  },
+  "nav": {
+    "sales": "拍卖",
+    "sale": "拍卖会",
+    "saleInfo": "拍卖资讯",
+    "lot": "拍品",
+    "liveAuction": "现场拍卖",
+    "myBids": "我的出价",
+    "favorites": "收藏",
+    "account": "账户",
+    "myAccount": "我的账户",
+    "myCredit": "我的额度",
+    "maxBidLimit": "最高出价限额",
+    "changePassword": "修改密码",
+    "createAccount": "创建账户",
+    "resetPassword": "重设密码",
+    "noImage": "暂无图片",
+    "noSaleInfo": "暂无拍卖资讯。"
   }
 }
