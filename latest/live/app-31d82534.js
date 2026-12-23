@@ -12,10 +12,47 @@ const languageCode = urlParams.get('language') || localStorage.getItem('language
 // right theme before Elm boots, avoiding a light→dark flash.
 const isRoomView = /\/room\//.test(window.location.hash);
 const themeStorageKey = isRoomView ? 'themeCode_room' : 'themeCode';
-const themeCode = localStorage.getItem(themeStorageKey) || 'light';
-if (themeCode === 'dark') {
-    document.body.classList.add('theme-dark');
+const themeCode = localStorage.getItem(themeStorageKey) || 'classic';
+
+// Colour scheme → class on <body>. Anything unknown is Classic, the default;
+// that includes 'light', saved before the schemes existed, when it meant the
+// design that is now Classic. Keep in step with `Theme` in App/Model.elm.
+const themeClasses = { classic: 'theme-classic', crisp: 'theme-crisp', dark: 'theme-dark' };
+function applyThemeClass(code) {
+    const theme = themeClasses[code] ? code : 'classic';
+    document.body.classList.remove(...Object.values(themeClasses));
+    document.body.classList.add(themeClasses[theme]);
+    syncClassicCss(theme === 'classic');
 }
+
+// Classic is the original design, a stylesheet of its own that replaces
+// style.css. Its url is derived from the main one, which is `style.css`
+// locally and `style-<hash>.css` on the CDN. style.css stays on until the
+// Classic file has loaded, so the page is never unstyled.
+let classicCssLink = null;
+function syncClassicCss(isClassic) {
+    const mainCss = Array.from(document.querySelectorAll('link[rel="stylesheet"]'))
+        .find(link => /\/style(-\w+)?\.css$/.test(link.href.split('?')[0]));
+    if (!mainCss) {
+        return;
+    }
+    if (isClassic && !classicCssLink) {
+        classicCssLink = document.createElement('link');
+        classicCssLink.rel = 'stylesheet';
+        classicCssLink.href = mainCss.href.replace(/\/style((-\w+)?\.css)/, '/styleClassic$1');
+        classicCssLink.onload = function() {
+            classicCssLink.loaded = true;
+            syncClassicCss(document.body.classList.contains('theme-classic'));
+        };
+        // Right after style.css, to keep the order against later sheets.
+        mainCss.after(classicCssLink);
+    }
+    if (classicCssLink) {
+        classicCssLink.media = isClassic ? 'all' : 'not all';
+        mainCss.media = isClassic && classicCssLink.loaded ? 'not all' : 'all';
+    }
+}
+applyThemeClass(themeCode);
 
 // `<meta id="circuit-setup">` carries the configured hostname/sitename for the
 // serverless /get-config call. The meta hostname can differ from
@@ -293,8 +330,8 @@ elmApp.ports.clearSentryUser.subscribe(function () {
     Sentry.setUser(null);
 });
 
-// Persist the chosen theme and apply/remove the `theme-dark` class on
-// <body> so the CSS-variable overrides under `body.theme-dark` cascade
+// Persist the chosen theme and set its `theme-*` class on <body> so the
+// CSS-variable overrides under that class cascade
 // into every styled element. Same value gets read back on the next
 // page load via the `themeCode` flag passed into Elm.Main.fullscreen.
 elmApp.ports.saveTheme.subscribe(function(theme) {
@@ -304,11 +341,7 @@ elmApp.ports.saveTheme.subscribe(function(theme) {
     // is the desired behaviour since each tab is typically a dedicated
     // display anyway.
     localStorage.setItem(themeStorageKey, theme);
-    if (theme === 'dark') {
-        document.body.classList.add('theme-dark');
-    } else {
-        document.body.classList.remove('theme-dark');
-    }
+    applyThemeClass(theme);
     syncSiteCssWithTheme();
 });
 
@@ -454,7 +487,7 @@ var siteCssLink = null;
 // The per-site branding stylesheet (loadBackofficeCSS below) is authored
 // against the light theme only — it forces light backgrounds with
 // !important, which would override the `body.theme-dark` variable
-// overrides. Keep it disabled while dark mode is active.
+// overrides. Keep it disabled while Dark is active.
 function syncSiteCssWithTheme() {
   if (siteCssLink) {
     // Toggled via the `media` attribute rather than the `disabled`
@@ -556,6 +589,47 @@ if (elmApp.ports.loadConnectedUsers && elmApp.ports.receiveConnectedUsers) {
     });
 }
 
+// Where the picture of a main item image is drawn. The <img> box fills the
+// panel and the picture sits inside it at the top centre (`object-fit: contain`).
+function pictureRect(img) {
+    const box = img.getBoundingClientRect();
+    if (!img.naturalWidth || !img.naturalHeight || getComputedStyle(img).objectFit !== 'contain') {
+        return box;
+    }
+    const scale = Math.min(box.width / img.naturalWidth, box.height / img.naturalHeight);
+    const width = img.naturalWidth * scale;
+    return { left: box.left + (box.width - width) / 2, top: box.top, width: width, height: img.naturalHeight * scale };
+}
+
+// ── Bidder-page prev/next arrows ──
+// Tells the stylesheet where the picture is, so the arrows centre on it.
+// Runs on every image load (Elm makes a new <img> per slide) and whenever an
+// image is resized. `load` does not bubble, hence the capture listener.
+(function () {
+    function placeArrows(img) {
+        const host = img.closest('.main-image');
+        if (!host) { return; }
+        // During a crossfade there are two slides; the last is the new one.
+        const slides = host.querySelectorAll('.img-carousel-img');
+        const current = slides[slides.length - 1];
+        if (!current.naturalHeight) { return; }
+        const rect = pictureRect(current);
+        host.style.setProperty('--picture-top', (rect.top - host.getBoundingClientRect().top) + 'px');
+        host.style.setProperty('--picture-height', rect.height + 'px');
+    }
+
+    const resizes = window.ResizeObserver
+        ? new ResizeObserver(entries => entries.forEach(entry => placeArrows(entry.target)))
+        : null;
+
+    document.addEventListener('load', function (e) {
+        const img = e.target;
+        if (!img.matches || !img.matches('.main-image .img-carousel-img')) { return; }
+        placeArrows(img);
+        if (resizes) { resizes.observe(img); }
+    }, true);
+})();
+
 // ── Bidder-page image loupe ──
 // A circular magnifier that follows the cursor over the main item
 // image (`.main-image` carousel on the Sale page). Pure DOM: tracking
@@ -597,7 +671,7 @@ if (elmApp.ports.loadConnectedUsers && elmApp.ports.receiveConnectedUsers) {
         var host = img.closest('.main-image');
         if (!host) { hideLens(); return; }
 
-        var rect = img.getBoundingClientRect();
+        var rect = pictureRect(img);
         if (!rect.width || !rect.height) { hideLens(); return; }
         var x = e.clientX - rect.left;
         var y = e.clientY - rect.top;

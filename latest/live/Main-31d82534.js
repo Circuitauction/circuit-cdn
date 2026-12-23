@@ -15820,6 +15820,7 @@ var _Gizra$circuit_bid$Backend_Entities$SiteUuidType = {ctor: 'SiteUuidType'};
 var _Gizra$circuit_bid$Backend_Entities$ItemId = function (a) {
 	return {ctor: 'ItemId', _0: a};
 };
+var _Gizra$circuit_bid$Backend_Entities$noItemId = _Gizra$circuit_bid$Backend_Entities$ItemId(0);
 var _Gizra$circuit_bid$Backend_Entities$ItemUuid = function (a) {
 	return {ctor: 'ItemUuid', _0: a};
 };
@@ -42097,7 +42098,25 @@ var _Gizra$circuit_bid$Backend_ConsignerStats_Model$ConsignerStats = function (a
 									return function (j) {
 										return function (k) {
 											return function (l) {
-												return {consignmentNid: a, consignorName: b, realizedSum: c, totalStartSum: d, totalLowEstimateSum: e, totalInternalEstimateSum: f, totalHighEstimateSum: g, totalLotCount: h, lotsSoldCount: i, lotsUnsoldCount: j, totalStartOffered: k, totalEstimateInternalOffered: l};
+												return function (m) {
+													return function (n) {
+														return function (o) {
+															return function (p) {
+																return function (q) {
+																	return function (r) {
+																		return function (s) {
+																			return function (t) {
+																				return function (u) {
+																					return {consignmentNid: a, consignorName: b, realizedSum: c, totalStartSum: d, totalLowEstimateSum: e, totalInternalEstimateSum: f, totalHighEstimateSum: g, totalLotCount: h, lotsSoldCount: i, lotsUnsoldCount: j, totalStartOffered: k, totalEstimateInternalOffered: l, consignmentTitle: m, reserveLotCount: n, reserveTotal: o, reserveSoldCount: p, reserveSoldReserve: q, reserveSoldHammer: r, reserveUnsoldCount: s, reserveUnsoldReserve: t, lotTimesOffered: u};
+																				};
+																			};
+																		};
+																	};
+																};
+															};
+														};
+													};
+												};
 											};
 										};
 									};
@@ -46500,12 +46519,26 @@ var _Gizra$circuit_bid$Pusher_Health_Model$liveFeedState = function (model) {
 		_Gizra$circuit_bid$Pusher_Health_Model$Green))) ? _Gizra$circuit_bid$Pusher_Health_Model$Degraded : _Gizra$circuit_bid$Pusher_Health_Model$Live))));
 };
 
-var _Gizra$circuit_bid$App_Model$themeToString = function (theme) {
+var _Gizra$circuit_bid$App_Model$themeLabel = function (theme) {
 	var _p0 = theme;
-	if (_p0.ctor === 'Light') {
-		return 'light';
-	} else {
-		return 'dark';
+	switch (_p0.ctor) {
+		case 'Classic':
+			return 'Classic';
+		case 'Crisp':
+			return 'Crisp';
+		default:
+			return 'Night';
+	}
+};
+var _Gizra$circuit_bid$App_Model$themeToString = function (theme) {
+	var _p1 = theme;
+	switch (_p1.ctor) {
+		case 'Classic':
+			return 'classic';
+		case 'Crisp':
+			return 'crisp';
+		default:
+			return 'dark';
 	}
 };
 var _Gizra$circuit_bid$App_Model$Model = function (a) {
@@ -46533,7 +46566,9 @@ var _Gizra$circuit_bid$App_Model$Model = function (a) {
 																						return function (w) {
 																							return function (x) {
 																								return function (y) {
-																									return {accessToken: a, activePage: b, backend: c, config: d, currentDate: e, errors: f, health: g, language: h, offline: i, pusherLog: j, pageAuctioneer: k, pageClerk: l, pageItem: m, pageRoom: n, pageSale: o, pusher: p, parentBaseUrl: q, bootUrl: r, redirectUrl: s, siteShortName: t, theme: u, user: v, login: w, appVersion: x, memberSite: y};
+																									return function (z) {
+																										return {accessToken: a, activePage: b, backend: c, config: d, currentDate: e, errors: f, health: g, language: h, offline: i, pusherLog: j, pageAuctioneer: k, pageClerk: l, pageItem: m, pageRoom: n, pageSale: o, pusher: p, parentBaseUrl: q, bootUrl: r, redirectUrl: s, siteShortName: t, theme: u, themeMenuOpen: v, user: w, login: x, appVersion: y, memberSite: z};
+																									};
 																								};
 																							};
 																						};
@@ -46580,6 +46615,7 @@ var _Gizra$circuit_bid$App_Model$Flags = function (a) {
 		};
 	};
 };
+var _Gizra$circuit_bid$App_Model$ToggleThemeMenu = {ctor: 'ToggleThemeMenu'};
 var _Gizra$circuit_bid$App_Model$Tick = function (a) {
 	return {ctor: 'Tick', _0: a};
 };
@@ -46651,10 +46687,35 @@ var _Gizra$circuit_bid$App_Model$HandleOfflineEvent = function (a) {
 var _Gizra$circuit_bid$App_Model$HandleFetchConfig = function (a) {
 	return {ctor: 'HandleFetchConfig', _0: a};
 };
-var _Gizra$circuit_bid$App_Model$Dark = {ctor: 'Dark'};
-var _Gizra$circuit_bid$App_Model$Light = {ctor: 'Light'};
+var _Gizra$circuit_bid$App_Model$Night = {ctor: 'Night'};
+var _Gizra$circuit_bid$App_Model$Crisp = {ctor: 'Crisp'};
+var _Gizra$circuit_bid$App_Model$Classic = {ctor: 'Classic'};
+var _Gizra$circuit_bid$App_Model$allThemes = {
+	ctor: '::',
+	_0: _Gizra$circuit_bid$App_Model$Classic,
+	_1: {
+		ctor: '::',
+		_0: _Gizra$circuit_bid$App_Model$Crisp,
+		_1: {
+			ctor: '::',
+			_0: _Gizra$circuit_bid$App_Model$Night,
+			_1: {ctor: '[]'}
+		}
+	}
+};
 var _Gizra$circuit_bid$App_Model$themeFromString = function (s) {
-	return _elm_lang$core$Native_Utils.eq(s, 'dark') ? _Gizra$circuit_bid$App_Model$Dark : _Gizra$circuit_bid$App_Model$Light;
+	return A2(
+		_elm_lang$core$Maybe$withDefault,
+		_Gizra$circuit_bid$App_Model$Classic,
+		_elm_lang$core$List$head(
+			A2(
+				_elm_lang$core$List$filter,
+				function (theme) {
+					return _elm_lang$core$Native_Utils.eq(
+						_Gizra$circuit_bid$App_Model$themeToString(theme),
+						s);
+				},
+				_Gizra$circuit_bid$App_Model$allThemes)));
 };
 var _Gizra$circuit_bid$App_Model$emptyModel = {
 	accessToken: '',
@@ -46677,7 +46738,8 @@ var _Gizra$circuit_bid$App_Model$emptyModel = {
 	bootUrl: '',
 	redirectUrl: _elm_lang$core$Maybe$Nothing,
 	siteShortName: '',
-	theme: _Gizra$circuit_bid$App_Model$Light,
+	theme: _Gizra$circuit_bid$App_Model$Classic,
+	themeMenuOpen: false,
 	user: _elm_lang$core$Maybe$Nothing,
 	login: _Gizra$circuit_bid$Login_Model$emptyModel,
 	appVersion: '',
@@ -48512,7 +48574,11 @@ var _Gizra$circuit_bid$ItemManager_Utils$getWindowItemIds = F3(
 	function (count, model, itemId) {
 		var _p4 = A2(_Gizra$elm_dictlist$EveryDictList$indexOfKey, itemId, model.items);
 		if (_p4.ctor === 'Nothing') {
-			return {
+			return _elm_lang$core$Native_Utils.eq(itemId, _Gizra$circuit_bid$Backend_Entities$noItemId) ? _Gizra$elm_dictlist$EveryDictList$keys(
+				A2(
+					_Gizra$elm_dictlist$EveryDictList$take,
+					A2(_elm_lang$core$Basics$max, _Gizra$circuit_bid$ItemManager_Utils$carouselTileCount, count),
+					model.items)) : {
 				ctor: '::',
 				_0: itemId,
 				_1: {ctor: '[]'}
@@ -48567,7 +48633,8 @@ var _Gizra$circuit_bid$ItemManager_Utils$getCurrentAndNextItemIds = F2(
 	function (model, itemId) {
 		var _p6 = A2(_Gizra$elm_dictlist$EveryDictList$indexOfKey, itemId, model.items);
 		if (_p6.ctor === 'Nothing') {
-			return {
+			return _elm_lang$core$Native_Utils.eq(itemId, _Gizra$circuit_bid$Backend_Entities$noItemId) ? _Gizra$elm_dictlist$EveryDictList$keys(
+				A2(_Gizra$elm_dictlist$EveryDictList$take, 2, model.items)) : {
 				ctor: '::',
 				_0: itemId,
 				_1: {ctor: '[]'}
@@ -49184,6 +49251,16 @@ var _Gizra$circuit_bid$Backend_Decoder$decodeUserId = A2(
 	},
 	_Gizra$circuit_bid$Utils_Json$decodeInt);
 var _Gizra$circuit_bid$Backend_Decoder$decodeItemId = A2(_elm_lang$core$Json_Decode$map, _Gizra$circuit_bid$Backend_Entities$ItemId, _Gizra$circuit_bid$Utils_Json$decodeInt);
+var _Gizra$circuit_bid$Backend_Decoder$decodeItemIdOrNone = _elm_lang$core$Json_Decode$oneOf(
+	{
+		ctor: '::',
+		_0: _elm_lang$core$Json_Decode$null(_Gizra$circuit_bid$Backend_Entities$noItemId),
+		_1: {
+			ctor: '::',
+			_0: _Gizra$circuit_bid$Backend_Decoder$decodeItemId,
+			_1: {ctor: '[]'}
+		}
+	});
 var _Gizra$circuit_bid$Backend_Decoder$decodeItemUuid = A2(_elm_lang$core$Json_Decode$map, _Gizra$circuit_bid$Backend_Entities$ItemUuid, _elm_lang$core$Json_Decode$string);
 
 var _NoRedInk$elm_decode_pipeline$Json_Decode_Pipeline$decode = _elm_lang$core$Json_Decode$succeed;
@@ -49430,72 +49507,127 @@ var _Gizra$circuit_bid$Backend_ConsignerStats_Decoder$decodeIntFromFloatString =
 		}
 	},
 	_elm_lang$core$Json_Decode$string);
+var _Gizra$circuit_bid$Backend_ConsignerStats_Decoder$decodeIntFromNumberOrString = _elm_lang$core$Json_Decode$oneOf(
+	{
+		ctor: '::',
+		_0: _Gizra$circuit_bid$Backend_ConsignerStats_Decoder$decodeIntFromFloatString,
+		_1: {
+			ctor: '::',
+			_0: A2(_elm_lang$core$Json_Decode$map, _elm_lang$core$Basics$round, _elm_lang$core$Json_Decode$float),
+			_1: {ctor: '[]'}
+		}
+	});
 var _Gizra$circuit_bid$Backend_ConsignerStats_Decoder$decodeConsignerStats = A4(
 	_NoRedInk$elm_decode_pipeline$Json_Decode_Pipeline$optional,
-	'total_estimate_internal_offered',
-	_elm_lang$core$Json_Decode$int,
+	'lot_times_offered',
+	_Gizra$circuit_bid$Backend_ConsignerStats_Decoder$decodeIntFromNumberOrString,
 	0,
 	A4(
 		_NoRedInk$elm_decode_pipeline$Json_Decode_Pipeline$optional,
-		'total_start_offered',
-		_elm_lang$core$Json_Decode$int,
+		'total_reserve_of_unsold_raw',
+		_Gizra$circuit_bid$Backend_ConsignerStats_Decoder$decodeIntFromNumberOrString,
 		0,
 		A4(
 			_NoRedInk$elm_decode_pipeline$Json_Decode_Pipeline$optional,
-			'item_unsold_net_count',
-			_Gizra$circuit_bid$Backend_ConsignerStats_Decoder$decodeIntFromFloatString,
+			'item_reserve_unsold_count',
+			_Gizra$circuit_bid$Backend_ConsignerStats_Decoder$decodeIntFromNumberOrString,
 			0,
 			A4(
 				_NoRedInk$elm_decode_pipeline$Json_Decode_Pipeline$optional,
-				'item_sold_net_count',
-				_Gizra$circuit_bid$Backend_ConsignerStats_Decoder$decodeIntFromFloatString,
+				'total_hammer_of_reserve_sold_raw',
+				_Gizra$circuit_bid$Backend_ConsignerStats_Decoder$decodeIntFromNumberOrString,
 				0,
 				A4(
 					_NoRedInk$elm_decode_pipeline$Json_Decode_Pipeline$optional,
-					'item_count',
-					_Gizra$circuit_bid$Backend_ConsignerStats_Decoder$decodeIntFromFloatString,
+					'total_reserve_of_sold_raw',
+					_Gizra$circuit_bid$Backend_ConsignerStats_Decoder$decodeIntFromNumberOrString,
 					0,
 					A4(
 						_NoRedInk$elm_decode_pipeline$Json_Decode_Pipeline$optional,
-						'total_estimate_high_raw',
-						_Gizra$circuit_bid$Backend_ConsignerStats_Decoder$decodeIntFromFloatString,
+						'item_reserve_sold_count',
+						_Gizra$circuit_bid$Backend_ConsignerStats_Decoder$decodeIntFromNumberOrString,
 						0,
 						A4(
 							_NoRedInk$elm_decode_pipeline$Json_Decode_Pipeline$optional,
-							'total_estimate_internal_raw',
-							_Gizra$circuit_bid$Backend_ConsignerStats_Decoder$decodeIntFromFloatString,
+							'total_reserve_price_raw',
+							_Gizra$circuit_bid$Backend_ConsignerStats_Decoder$decodeIntFromNumberOrString,
 							0,
 							A4(
 								_NoRedInk$elm_decode_pipeline$Json_Decode_Pipeline$optional,
-								'total_estimate_low_raw',
-								_Gizra$circuit_bid$Backend_ConsignerStats_Decoder$decodeIntFromFloatString,
+								'item_reserve_count',
+								_Gizra$circuit_bid$Backend_ConsignerStats_Decoder$decodeIntFromNumberOrString,
 								0,
 								A4(
 									_NoRedInk$elm_decode_pipeline$Json_Decode_Pipeline$optional,
-									'total_start_price_raw',
-									_Gizra$circuit_bid$Backend_ConsignerStats_Decoder$decodeIntFromFloatString,
-									0,
-									A3(
-										_NoRedInk$elm_decode_pipeline$Json_Decode_Pipeline$required,
-										'total_hammer_raw',
-										_Gizra$circuit_bid$Backend_ConsignerStats_Decoder$decodeIntFromFloatString,
-										A3(
-											_NoRedInk$elm_decode_pipeline$Json_Decode_Pipeline$requiredAt,
-											{
-												ctor: '::',
-												_0: 'owner',
-												_1: {
-													ctor: '::',
-													_0: 'name',
-													_1: {ctor: '[]'}
-												}
-											},
-											_elm_lang$core$Json_Decode$string,
-											A3(
-												_NoRedInk$elm_decode_pipeline$Json_Decode_Pipeline$required,
-												'consignment_nid',
-												_Gizra$circuit_bid$Backend_ConsignerStats_Decoder$decodeIntFromString,
-												_NoRedInk$elm_decode_pipeline$Json_Decode_Pipeline$decode(_Gizra$circuit_bid$Backend_ConsignerStats_Model$ConsignerStats)))))))))))));
+									'consignment_title',
+									_elm_lang$core$Json_Decode$string,
+									'',
+									A4(
+										_NoRedInk$elm_decode_pipeline$Json_Decode_Pipeline$optional,
+										'total_estimate_internal_offered',
+										_elm_lang$core$Json_Decode$int,
+										0,
+										A4(
+											_NoRedInk$elm_decode_pipeline$Json_Decode_Pipeline$optional,
+											'total_start_offered',
+											_elm_lang$core$Json_Decode$int,
+											0,
+											A4(
+												_NoRedInk$elm_decode_pipeline$Json_Decode_Pipeline$optional,
+												'item_unsold_net_count',
+												_Gizra$circuit_bid$Backend_ConsignerStats_Decoder$decodeIntFromFloatString,
+												0,
+												A4(
+													_NoRedInk$elm_decode_pipeline$Json_Decode_Pipeline$optional,
+													'item_sold_net_count',
+													_Gizra$circuit_bid$Backend_ConsignerStats_Decoder$decodeIntFromFloatString,
+													0,
+													A4(
+														_NoRedInk$elm_decode_pipeline$Json_Decode_Pipeline$optional,
+														'item_count',
+														_Gizra$circuit_bid$Backend_ConsignerStats_Decoder$decodeIntFromFloatString,
+														0,
+														A4(
+															_NoRedInk$elm_decode_pipeline$Json_Decode_Pipeline$optional,
+															'total_estimate_high_raw',
+															_Gizra$circuit_bid$Backend_ConsignerStats_Decoder$decodeIntFromFloatString,
+															0,
+															A4(
+																_NoRedInk$elm_decode_pipeline$Json_Decode_Pipeline$optional,
+																'total_estimate_internal_raw',
+																_Gizra$circuit_bid$Backend_ConsignerStats_Decoder$decodeIntFromFloatString,
+																0,
+																A4(
+																	_NoRedInk$elm_decode_pipeline$Json_Decode_Pipeline$optional,
+																	'total_estimate_low_raw',
+																	_Gizra$circuit_bid$Backend_ConsignerStats_Decoder$decodeIntFromFloatString,
+																	0,
+																	A4(
+																		_NoRedInk$elm_decode_pipeline$Json_Decode_Pipeline$optional,
+																		'total_start_price_raw',
+																		_Gizra$circuit_bid$Backend_ConsignerStats_Decoder$decodeIntFromFloatString,
+																		0,
+																		A3(
+																			_NoRedInk$elm_decode_pipeline$Json_Decode_Pipeline$required,
+																			'total_hammer_raw',
+																			_Gizra$circuit_bid$Backend_ConsignerStats_Decoder$decodeIntFromFloatString,
+																			A3(
+																				_NoRedInk$elm_decode_pipeline$Json_Decode_Pipeline$requiredAt,
+																				{
+																					ctor: '::',
+																					_0: 'owner',
+																					_1: {
+																						ctor: '::',
+																						_0: 'name',
+																						_1: {ctor: '[]'}
+																					}
+																				},
+																				_elm_lang$core$Json_Decode$string,
+																				A3(
+																					_NoRedInk$elm_decode_pipeline$Json_Decode_Pipeline$required,
+																					'consignment_nid',
+																					_Gizra$circuit_bid$Backend_ConsignerStats_Decoder$decodeIntFromString,
+																					_NoRedInk$elm_decode_pipeline$Json_Decode_Pipeline$decode(_Gizra$circuit_bid$Backend_ConsignerStats_Model$ConsignerStats))))))))))))))))))))));
 var _Gizra$circuit_bid$Backend_ConsignerStats_Decoder$decodeConsignerStatsFromResponse = A2(
 	_elm_lang$core$Json_Decode$at,
 	{
@@ -50852,11 +50984,11 @@ var _Gizra$circuit_bid$Backend_Session_Decoder$decodeSession = A3(
 		A3(
 			_NoRedInk$elm_decode_pipeline$Json_Decode_Pipeline$required,
 			'last_item',
-			_Gizra$circuit_bid$Backend_Decoder$decodeItemId,
+			_Gizra$circuit_bid$Backend_Decoder$decodeItemIdOrNone,
 			A3(
 				_NoRedInk$elm_decode_pipeline$Json_Decode_Pipeline$required,
 				'first_item',
-				_Gizra$circuit_bid$Backend_Decoder$decodeItemId,
+				_Gizra$circuit_bid$Backend_Decoder$decodeItemIdOrNone,
 				A3(
 					_NoRedInk$elm_decode_pipeline$Json_Decode_Pipeline$required,
 					'label',
@@ -50933,7 +51065,7 @@ var _Gizra$circuit_bid$Sale_Decoder$decodeSaleUpdate = A4(
 			A3(
 				_NoRedInk$elm_decode_pipeline$Json_Decode_Pipeline$required,
 				'item',
-				_Gizra$circuit_bid$Backend_Decoder$decodeItemId,
+				_Gizra$circuit_bid$Backend_Decoder$decodeItemIdOrNone,
 				A4(
 					_NoRedInk$elm_decode_pipeline$Json_Decode_Pipeline$optional,
 					'paused_message',
@@ -51043,7 +51175,7 @@ var _Gizra$circuit_bid$Sale_Decoder$decodeSale = A2(
 																				A3(
 																					_NoRedInk$elm_decode_pipeline$Json_Decode_Pipeline$required,
 																					'item',
-																					_Gizra$circuit_bid$Backend_Decoder$decodeItemId,
+																					_Gizra$circuit_bid$Backend_Decoder$decodeItemIdOrNone,
 																					A3(
 																						_NoRedInk$elm_decode_pipeline$Json_Decode_Pipeline$required,
 																						'status',
@@ -52229,7 +52361,7 @@ var _Gizra$circuit_bid$Pusher_Health_Update$probeCmd = F6(
 						}),
 					_elm_lang$core$Set$empty,
 					itemIds)));
-		var request = _lukewestby$elm_http_builder$HttpBuilder$toTask(
+		var request = _elm_lang$core$List$isEmpty(itemIds) ? _elm_lang$core$Task$succeed(_Gizra$elm_dictlist$EveryDictList$empty) : _lukewestby$elm_http_builder$HttpBuilder$toTask(
 			A2(
 				_lukewestby$elm_http_builder$HttpBuilder$withExpect,
 				_elm_lang$http$Http$expectJson(
@@ -57673,14 +57805,18 @@ var _Gizra$circuit_bid$Backend_Update$updateBackend = F6(
 				var updated = function () {
 					var _p6 = model.consignerStats;
 					if (_p6.ctor === 'Just') {
-						var _p8 = _p6._0;
-						var _p7 = _p8.data;
+						var _p9 = _p6._0;
+						var _p7 = _p9.data;
 						if (_p7.ctor === 'Success') {
-							return _elm_lang$core$Native_Utils.eq(_p7._0.consignmentNid, _p0._0) ? _elm_lang$core$Maybe$Just(
+							var _p8 = _p7._0;
+							return _elm_lang$core$Native_Utils.eq(_p8.consignmentNid, _p0._0) ? _elm_lang$core$Maybe$Just(
 								_elm_lang$core$Native_Utils.update(
-									_p8,
+									_p9,
 									{
-										data: _krisajenkins$remotedata$RemoteData$Success(_p0._1)
+										data: _krisajenkins$remotedata$RemoteData$Success(
+											_elm_lang$core$Native_Utils.update(
+												_p0._1,
+												{lotTimesOffered: _p8.lotTimesOffered}))
 									})) : model.consignerStats;
 						} else {
 							return model.consignerStats;
@@ -57957,7 +58093,7 @@ var _Gizra$circuit_bid$Config_Fetch$jbullConfigLive = {
 	env: 'live',
 	pusherKey: A2(_Gizra$circuit_bid$Pusher_Model$PusherAppKey, '67608a61bc1954f76bf1', 'eu'),
 	debug: false,
-	serverless: 'https://live-serverless.circuit.auction/',
+	serverless: 'https://serverless.jbull.com/',
 	recaptchaKey: '6LdWt6YUAAAAAMdwSJ7vwnvcOtlRWx0nP19iS03Y',
 	siteName: 'backoffice-jbull',
 	affiliates: {ctor: '[]'},
@@ -58006,10 +58142,10 @@ var _Gizra$circuit_bid$Config_Fetch$pickServerless = function (_p0) {
 	if (!_elm_lang$core$String$isEmpty(_p3)) {
 		return _p3;
 	} else {
-		var liveServerless = 'https://live-serverless.circuit.auction/';
+		var liveServerless = 'https://serverless.circuitauction.com/';
 		var testServerless = 'https://test-serverless.circuit.auction/';
-		var testRegex = _elm_lang$core$Regex$regex('test-[a-z-]+\\.circuit\\.auction');
-		var devRegex = _elm_lang$core$Regex$regex('dev-[a-z-]+\\.circuit\\.auction');
+		var testRegex = _elm_lang$core$Regex$regex('test-[a-z-]+\\.app-circuit\\.com');
+		var devRegex = _elm_lang$core$Regex$regex('dev-[a-z-]+\\.app-circuit\\.com');
 		var ddevRegex = _elm_lang$core$Regex$regex('.*\\.ddev\\.site');
 		return _elm_lang$core$Native_Utils.eq(_p2, 'localhost') ? testServerless : (A2(_elm_lang$core$Regex$contains, ddevRegex, _p2) ? testServerless : (A2(_elm_lang$core$Regex$contains, devRegex, _p2) ? testServerless : (A2(_elm_lang$core$Regex$contains, testRegex, _p2) ? testServerless : liveServerless)));
 	}
@@ -58162,7 +58298,7 @@ var _Gizra$circuit_bid$ItemManager_Update$fetchItems = F7(
 					}),
 				_elm_lang$core$Set$empty,
 				itemIds));
-		return A3(
+		return _elm_lang$core$List$isEmpty(itemIds) ? _elm_lang$core$Platform_Cmd$none : A3(
 			_Gizra$circuit_bid$Utils_WebData$sendWithHandler,
 			A2(_Gizra$circuit_bid$ItemManager_Decoder$decodeCalculatedItemsInfoFromResponse, currentDate, user),
 			_Gizra$circuit_bid$ItemManager_Model$HandleFetchedCalculatedItems(itemIds),
@@ -73405,13 +73541,20 @@ var _Gizra$circuit_bid$App_Update$update = F2(
 						_elm_lang$core$Platform_Cmd_ops['!'],
 						_elm_lang$core$Native_Utils.update(
 							model,
-							{theme: _p66}),
+							{theme: _p66, themeMenuOpen: false}),
 						{
 							ctor: '::',
 							_0: _Gizra$circuit_bid$Ports$saveTheme(
 								_Gizra$circuit_bid$App_Model$themeToString(_p66)),
 							_1: {ctor: '[]'}
 						});
+				case 'ToggleThemeMenu':
+					return A2(
+						_elm_lang$core$Platform_Cmd_ops['!'],
+						_elm_lang$core$Native_Utils.update(
+							model,
+							{themeMenuOpen: !model.themeMenuOpen}),
+						{ctor: '[]'});
 				case 'SetBidderLimitDisplay':
 					var _p67 = _p22._0;
 					var backend = model.backend;
@@ -78342,15 +78485,15 @@ var _Gizra$circuit_bid$Pages_Auctioneer_View$callRequestTable = F6(
 var _Gizra$circuit_bid$Pages_Auctioneer_View$auctioneerConsole = F7(
 	function (softBidderLimit, currentDate, language, currency, modelBackend, _p64, _p63) {
 		var _p65 = _p64;
-		var _p92 = _p65._1;
+		var _p93 = _p65._1;
 		var _p66 = _p63;
-		var _p91 = _p66._0;
-		var _p90 = _p66._1;
-		var _p67 = _krisajenkins$remotedata$RemoteData$toMaybe(_p90.calculated);
+		var _p92 = _p66._0;
+		var _p91 = _p66._1;
+		var _p67 = _krisajenkins$remotedata$RemoteData$toMaybe(_p91.calculated);
 		if (_p67.ctor === 'Nothing') {
 			return _Gizra$circuit_bid$Utils_Html$emptyNode;
 		} else {
-			var _p89 = _p67._0;
+			var _p90 = _p67._0;
 			var hasText = function (maybeStr) {
 				return A2(
 					_elm_lang$core$Maybe$withDefault,
@@ -78364,7 +78507,7 @@ var _Gizra$circuit_bid$Pages_Auctioneer_View$auctioneerConsole = F7(
 						maybeStr));
 			};
 			var publicMessageView = function () {
-				var _p69 = _p89.publicMessage;
+				var _p69 = _p90.publicMessage;
 				if (_p69.ctor === 'Just') {
 					var _p70 = _p69._0;
 					return _elm_lang$core$String$isEmpty(
@@ -78400,7 +78543,7 @@ var _Gizra$circuit_bid$Pages_Auctioneer_View$auctioneerConsole = F7(
 				}
 			}();
 			var noteView = function () {
-				var _p71 = _p89.note;
+				var _p71 = _p90.note;
 				if (_p71.ctor === 'Just') {
 					var _p72 = _p71._0;
 					return _elm_lang$core$String$isEmpty(
@@ -78435,7 +78578,7 @@ var _Gizra$circuit_bid$Pages_Auctioneer_View$auctioneerConsole = F7(
 					return _Gizra$circuit_bid$Utils_Html$emptyNode;
 				}
 			}();
-			var messagesRow = (hasText(_p89.note) || hasText(_p89.publicMessage)) ? A2(
+			var messagesRow = (hasText(_p90.note) || hasText(_p90.publicMessage)) ? A2(
 				_elm_lang$html$Html$div,
 				{
 					ctor: '::',
@@ -78613,6 +78756,117 @@ var _Gizra$circuit_bid$Pages_Auctioneer_View$auctioneerConsole = F7(
 						}
 					}
 				};
+				var reserveCell = F3(
+					function (label, amount, sub) {
+						return A2(
+							_elm_lang$html$Html$div,
+							{
+								ctor: '::',
+								_0: _elm_lang$html$Html_Attributes$class('consig-reserve-cell'),
+								_1: {ctor: '[]'}
+							},
+							{
+								ctor: '::',
+								_0: A2(
+									_elm_lang$html$Html$span,
+									{
+										ctor: '::',
+										_0: _elm_lang$html$Html_Attributes$class('consig-label'),
+										_1: {ctor: '[]'}
+									},
+									{
+										ctor: '::',
+										_0: _elm_lang$html$Html$text(label),
+										_1: {ctor: '[]'}
+									}),
+								_1: {
+									ctor: '::',
+									_0: A2(
+										_elm_lang$html$Html$span,
+										{
+											ctor: '::',
+											_0: _elm_lang$html$Html_Attributes$class('consig-reserve-val'),
+											_1: {ctor: '[]'}
+										},
+										{
+											ctor: '::',
+											_0: _elm_lang$html$Html$text(amount),
+											_1: {ctor: '[]'}
+										}),
+									_1: {
+										ctor: '::',
+										_0: A2(
+											_elm_lang$html$Html$span,
+											{
+												ctor: '::',
+												_0: _elm_lang$html$Html_Attributes$class('consig-reserve-sub'),
+												_1: {ctor: '[]'}
+											},
+											{
+												ctor: '::',
+												_0: _elm_lang$html$Html$text(sub),
+												_1: {ctor: '[]'}
+											}),
+										_1: {ctor: '[]'}
+									}
+								}
+							});
+					});
+				var lotsText = function (n) {
+					return _elm_lang$core$Native_Utils.eq(n, 1) ? '1 lot' : A2(
+						_elm_lang$core$Basics_ops['++'],
+						_elm_lang$core$Basics$toString(n),
+						' lots');
+				};
+				var signedPct = function (n) {
+					return (_elm_lang$core$Native_Utils.cmp(n, 0) < 0) ? A2(
+						_elm_lang$core$Basics_ops['++'],
+						'−',
+						A2(
+							_elm_lang$core$Basics_ops['++'],
+							_elm_lang$core$Basics$toString(
+								_elm_lang$core$Basics$abs(n)),
+							'%')) : A2(
+						_elm_lang$core$Basics_ops['++'],
+						'+',
+						A2(
+							_elm_lang$core$Basics_ops['++'],
+							_elm_lang$core$Basics$toString(n),
+							'%'));
+				};
+				var money = function (n) {
+					return A2(
+						_Gizra$circuit_bid$Amount$showAmountWithCurrencyText,
+						_Gizra$circuit_bid$Amount$Amount(n),
+						_p93.currency);
+				};
+				var signedMoney = function (n) {
+					return (_elm_lang$core$Native_Utils.cmp(n, 0) < 0) ? A2(
+						_elm_lang$core$Basics_ops['++'],
+						'−',
+						money(
+							_elm_lang$core$Basics$abs(n))) : A2(
+						_elm_lang$core$Basics_ops['++'],
+						'+',
+						money(n));
+				};
+				var consignmentTitle = A2(
+					_elm_lang$core$Maybe$withDefault,
+					'',
+					A2(
+						_elm_lang$core$Maybe$map,
+						function (_) {
+							return _.consignmentTitle;
+						},
+						A2(
+							_elm_lang$core$Maybe$andThen,
+							function (_p78) {
+								return _krisajenkins$remotedata$RemoteData$toMaybe(
+									function (_) {
+										return _.data;
+									}(_p78));
+							},
+							modelBackend.consignerStats)));
 				var readInt = F2(
 					function (fieldGetter, fallback) {
 						return A2(
@@ -78623,14 +78877,215 @@ var _Gizra$circuit_bid$Pages_Auctioneer_View$auctioneerConsole = F7(
 								fieldGetter,
 								A2(
 									_elm_lang$core$Maybe$andThen,
-									function (_p78) {
+									function (_p79) {
 										return _krisajenkins$remotedata$RemoteData$toMaybe(
 											function (_) {
 												return _.data;
-											}(_p78));
+											}(_p79));
 									},
 									modelBackend.consignerStats)));
 					});
+				var reserveLotCount = A2(
+					readInt,
+					function (_) {
+						return _.reserveLotCount;
+					},
+					0);
+				var reserveTotal = A2(
+					readInt,
+					function (_) {
+						return _.reserveTotal;
+					},
+					0);
+				var reserveSoldCount = A2(
+					readInt,
+					function (_) {
+						return _.reserveSoldCount;
+					},
+					0);
+				var reserveSoldReserve = A2(
+					readInt,
+					function (_) {
+						return _.reserveSoldReserve;
+					},
+					0);
+				var reserveSoldHammer = A2(
+					readInt,
+					function (_) {
+						return _.reserveSoldHammer;
+					},
+					0);
+				var reserveOverSum = reserveSoldHammer - reserveSoldReserve;
+				var reserveOnPar = _elm_lang$core$Native_Utils.cmp(reserveOverSum, 0) > -1;
+				var reserveOverPct = (_elm_lang$core$Native_Utils.cmp(reserveSoldReserve, 0) > 0) ? _elm_lang$core$Basics$round(
+					(_elm_lang$core$Basics$toFloat(reserveOverSum) / _elm_lang$core$Basics$toFloat(reserveSoldReserve)) * 100) : 0;
+				var reserveUnsoldCount = A2(
+					readInt,
+					function (_) {
+						return _.reserveUnsoldCount;
+					},
+					0);
+				var reserveRemainingCount = A2(_elm_lang$core$Basics$max, 0, (reserveLotCount - reserveSoldCount) - reserveUnsoldCount);
+				var reserveUnsoldReserve = A2(
+					readInt,
+					function (_) {
+						return _.reserveUnsoldReserve;
+					},
+					0);
+				var reserveRemainingSum = A2(_elm_lang$core$Basics$max, 0, (reserveTotal - reserveSoldReserve) - reserveUnsoldReserve);
+				var reserveRow = A2(
+					_Gizra$circuit_bid$Utils_Html$showIf,
+					_elm_lang$core$Native_Utils.cmp(reserveLotCount, 0) > 0,
+					A2(
+						_elm_lang$html$Html$div,
+						{
+							ctor: '::',
+							_0: _elm_lang$html$Html_Attributes$class('consig-reserve'),
+							_1: {ctor: '[]'}
+						},
+						{
+							ctor: '::',
+							_0: A2(
+								_elm_lang$html$Html$div,
+								{
+									ctor: '::',
+									_0: _elm_lang$html$Html_Attributes$class('consig-reserve-head'),
+									_1: {ctor: '[]'}
+								},
+								{
+									ctor: '::',
+									_0: A2(
+										_elm_lang$html$Html$span,
+										{
+											ctor: '::',
+											_0: _elm_lang$html$Html_Attributes$class('consig-label'),
+											_1: {ctor: '[]'}
+										},
+										{
+											ctor: '::',
+											_0: _elm_lang$html$Html$text('Reserves'),
+											_1: {ctor: '[]'}
+										}),
+									_1: {
+										ctor: '::',
+										_0: A2(
+											_Gizra$circuit_bid$Utils_Html$showIf,
+											_elm_lang$core$Native_Utils.cmp(reserveSoldCount, 0) > 0,
+											A2(
+												_elm_lang$html$Html$div,
+												{
+													ctor: '::',
+													_0: _elm_lang$html$Html_Attributes$classList(
+														{
+															ctor: '::',
+															_0: {ctor: '_Tuple2', _0: 'pace-pill', _1: true},
+															_1: {
+																ctor: '::',
+																_0: {ctor: '_Tuple2', _0: 'consig-reserve-pill', _1: true},
+																_1: {
+																	ctor: '::',
+																	_0: {ctor: '_Tuple2', _0: 'pace-pill--ahead', _1: reserveOnPar},
+																	_1: {
+																		ctor: '::',
+																		_0: {ctor: '_Tuple2', _0: 'pace-pill--behind', _1: !reserveOnPar},
+																		_1: {ctor: '[]'}
+																	}
+																}
+															}
+														}),
+													_1: {ctor: '[]'}
+												},
+												{
+													ctor: '::',
+													_0: A2(
+														_elm_lang$html$Html$i,
+														{
+															ctor: '::',
+															_0: _elm_lang$html$Html_Attributes$class(
+																reserveOnPar ? 'fa fa-arrow-up' : 'fa fa-arrow-down'),
+															_1: {ctor: '[]'}
+														},
+														{ctor: '[]'}),
+													_1: {
+														ctor: '::',
+														_0: A2(
+															_elm_lang$html$Html$span,
+															{ctor: '[]'},
+															{
+																ctor: '::',
+																_0: _elm_lang$html$Html$text(
+																	A2(
+																		_elm_lang$core$Basics_ops['++'],
+																		signedMoney(reserveOverSum),
+																		A2(
+																			_elm_lang$core$Basics_ops['++'],
+																			' (',
+																			A2(
+																				_elm_lang$core$Basics_ops['++'],
+																				signedPct(reserveOverPct),
+																				A2(
+																					_elm_lang$core$Basics_ops['++'],
+																					') · ',
+																					reserveOnPar ? 'on par' : 'off par'))))),
+																_1: {ctor: '[]'}
+															}),
+														_1: {ctor: '[]'}
+													}
+												})),
+										_1: {ctor: '[]'}
+									}
+								}),
+							_1: {
+								ctor: '::',
+								_0: A2(
+									_elm_lang$html$Html$div,
+									{
+										ctor: '::',
+										_0: _elm_lang$html$Html_Attributes$class('consig-reserve-grid'),
+										_1: {ctor: '[]'}
+									},
+									{
+										ctor: '::',
+										_0: A3(
+											reserveCell,
+											'Total',
+											money(reserveTotal),
+											lotsText(reserveLotCount)),
+										_1: {
+											ctor: '::',
+											_0: (_elm_lang$core$Native_Utils.cmp(reserveSoldCount, 0) > 0) ? A3(
+												reserveCell,
+												'Sold',
+												money(reserveSoldHammer),
+												A2(
+													_elm_lang$core$Basics_ops['++'],
+													lotsText(reserveSoldCount),
+													A2(
+														_elm_lang$core$Basics_ops['++'],
+														' · res. ',
+														money(reserveSoldReserve)))) : A3(reserveCell, 'Sold', '—', '0 lots'),
+											_1: {
+												ctor: '::',
+												_0: (_elm_lang$core$Native_Utils.cmp(reserveUnsoldCount, 0) > 0) ? A3(
+													reserveCell,
+													'Unsold',
+													money(reserveUnsoldReserve),
+													lotsText(reserveUnsoldCount)) : A3(reserveCell, 'Unsold', '—', '0 lots'),
+												_1: {
+													ctor: '::',
+													_0: (_elm_lang$core$Native_Utils.cmp(reserveRemainingCount, 0) > 0) ? A3(
+														reserveCell,
+														'Remaining',
+														money(reserveRemainingSum),
+														lotsText(reserveRemainingCount)) : A3(reserveCell, 'Remaining', '—', '0 lots'),
+													_1: {ctor: '[]'}
+												}
+											}
+										}
+									}),
+								_1: {ctor: '[]'}
+							}
+						}));
 				var totalStartSum = A2(
 					readInt,
 					function (_) {
@@ -78662,9 +79117,9 @@ var _Gizra$circuit_bid$Pages_Auctioneer_View$auctioneerConsole = F7(
 					_elm_lang$core$Tuple$second,
 					A2(
 						_elm_lang$core$List$filter,
-						function (_p79) {
-							var _p80 = _p79;
-							return _elm_lang$core$Native_Utils.cmp(_p80._1, 0) > 0;
+						function (_p80) {
+							var _p81 = _p80;
+							return _elm_lang$core$Native_Utils.cmp(_p81._1, 0) > 0;
 						},
 						{
 							ctor: '::',
@@ -78693,9 +79148,9 @@ var _Gizra$circuit_bid$Pages_Auctioneer_View$auctioneerConsole = F7(
 				var sortedStaticSlots = A3(
 					_elm_lang$core$List$map2,
 					F2(
-						function (_p81, slot) {
-							var _p82 = _p81;
-							return {label: _p82._0, value: _p82._1, slot: slot};
+						function (_p82, slot) {
+							var _p83 = _p82;
+							return {label: _p83._0, value: _p83._1, slot: slot};
 						}),
 					sortedStatic,
 					slots);
@@ -78749,7 +79204,7 @@ var _Gizra$circuit_bid$Pages_Auctioneer_View$auctioneerConsole = F7(
 				var paceRatio = _elm_lang$core$Basics$toFloat(realizedSum) / _elm_lang$core$Basics$toFloat(parSum);
 				var pacePct = _elm_lang$core$Basics$round((paceRatio - 1) * 100);
 				var projectingPaceRatio = (_elm_lang$core$Native_Utils.cmp(parSum, 0) > 0) ? paceRatio : 1.0;
-				var _p83 = (_elm_lang$core$Native_Utils.cmp(paceRatio, 1.05) > -1) ? {
+				var _p84 = (_elm_lang$core$Native_Utils.cmp(paceRatio, 1.05) > -1) ? {
 					ctor: '_Tuple3',
 					_0: 'pace-pill--ahead',
 					_1: 'fa fa-arrow-up',
@@ -78769,9 +79224,9 @@ var _Gizra$circuit_bid$Pages_Auctioneer_View$auctioneerConsole = F7(
 						_elm_lang$core$Basics$toString(pacePct),
 						'% behind par')
 				} : {ctor: '_Tuple3', _0: 'pace-pill--on-par', _1: 'fa fa-minus', _2: 'on par'});
-				var paceClass = _p83._0;
-				var paceIcon = _p83._1;
-				var paceText = _p83._2;
+				var paceClass = _p84._0;
+				var paceIcon = _p84._1;
+				var paceText = _p84._2;
 				var projectingSum = realizedSum + _elm_lang$core$Basics$round(
 					projectingPaceRatio * _elm_lang$core$Basics$toFloat(remainingExpected));
 				var isOverHigh = (_elm_lang$core$Native_Utils.cmp(highestStatic, 0) > 0) && (_elm_lang$core$Native_Utils.cmp(realizedSum, highestStatic) > 0);
@@ -78788,11 +79243,11 @@ var _Gizra$circuit_bid$Pages_Auctioneer_View$auctioneerConsole = F7(
 						},
 						A2(
 							_elm_lang$core$Maybe$andThen,
-							function (_p84) {
+							function (_p85) {
 								return _krisajenkins$remotedata$RemoteData$toMaybe(
 									function (_) {
 										return _.data;
-									}(_p84));
+									}(_p85));
 							},
 							modelBackend.consignerStats)));
 				return A2(
@@ -78848,7 +79303,26 @@ var _Gizra$circuit_bid$Pages_Auctioneer_View$auctioneerConsole = F7(
 													_0: _elm_lang$html$Html$text(consignorName),
 													_1: {ctor: '[]'}
 												}),
-											_1: {ctor: '[]'}
+											_1: {
+												ctor: '::',
+												_0: A2(
+													_Gizra$circuit_bid$Utils_Html$showIf,
+													!_elm_lang$core$String$isEmpty(
+														_elm_lang$core$String$trim(consignmentTitle)),
+													A2(
+														_elm_lang$html$Html$span,
+														{
+															ctor: '::',
+															_0: _elm_lang$html$Html_Attributes$class('consig-consignment'),
+															_1: {ctor: '[]'}
+														},
+														{
+															ctor: '::',
+															_0: _elm_lang$html$Html$text(consignmentTitle),
+															_1: {ctor: '[]'}
+														})),
+												_1: {ctor: '[]'}
+											}
 										}
 									}),
 								_1: {
@@ -79289,7 +79763,7 @@ var _Gizra$circuit_bid$Pages_Auctioneer_View$auctioneerConsole = F7(
 																	A2(
 																		_Gizra$circuit_bid$Amount$showAmountWithCurrencyText,
 																		_Gizra$circuit_bid$Amount$Amount(realizedSum),
-																		_p92.currency)),
+																		_p93.currency)),
 																_1: {ctor: '[]'}
 															}),
 														_1: {ctor: '[]'}
@@ -79333,7 +79807,7 @@ var _Gizra$circuit_bid$Pages_Auctioneer_View$auctioneerConsole = F7(
 																		A2(
 																			_Gizra$circuit_bid$Amount$showAmountWithCurrencyText,
 																			_Gizra$circuit_bid$Amount$Amount(totalUnsold),
-																			_p92.currency)),
+																			_p93.currency)),
 																	_1: {ctor: '[]'}
 																}),
 															_1: {ctor: '[]'}
@@ -79361,7 +79835,11 @@ var _Gizra$circuit_bid$Pages_Auctioneer_View$auctioneerConsole = F7(
 												}
 											}
 										}),
-									_1: {ctor: '[]'}
+									_1: {
+										ctor: '::',
+										_0: reserveRow,
+										_1: {ctor: '[]'}
+									}
 								}
 							}
 						}
@@ -79375,17 +79853,17 @@ var _Gizra$circuit_bid$Pages_Auctioneer_View$auctioneerConsole = F7(
 					_elm_lang$core$Basics$always(true),
 					A2(
 						_elm_lang$core$Maybe$andThen,
-						function (_p85) {
+						function (_p86) {
 							return _krisajenkins$remotedata$RemoteData$toMaybe(
 								function (_) {
 									return _.data;
-								}(_p85));
+								}(_p86));
 						},
 						modelBackend.consignerStats)));
-			var nextAmount = _Gizra$circuit_bid$Item_Utils$getNextPriceAmount(_p89);
+			var nextAmount = _Gizra$circuit_bid$Item_Utils$getNextPriceAmount(_p90);
 			var priceAmount = _Gizra$circuit_bid$Item_Utils$getAmountFromPrice(
-				_Gizra$circuit_bid$Item_Utils$getPrice(_p89));
-			var isOpening = !_Gizra$circuit_bid$Item_Utils$hasWinningBid(_p89);
+				_Gizra$circuit_bid$Item_Utils$getPrice(_p90));
+			var isOpening = !_Gizra$circuit_bid$Item_Utils$hasWinningBid(_p90);
 			var stateLbl = isOpening ? A2(_Gizra$circuit_bid$Translate$translateText, language, _Gizra$circuit_bid$Translate$OpeningPrice) : A2(_Gizra$circuit_bid$Translate$translateText, language, _Gizra$circuit_bid$Translate$CurrentPrice);
 			var priceClass = isOpening ? 'cur-price opening' : 'cur-price';
 			var bidderView = isOpening ? A2(
@@ -79412,16 +79890,16 @@ var _Gizra$circuit_bid$Pages_Auctioneer_View$auctioneerConsole = F7(
 						_Gizra$circuit_bid$Pages_Clerk_Utils$viewWinningBidder,
 						softBidderLimit,
 						language,
-						_p92.currency,
+						_p93.currency,
 						modelBackend,
 						_p65._0,
-						{ctor: '_Tuple2', _0: _p91, _1: _p90},
+						{ctor: '_Tuple2', _0: _p92, _1: _p91},
 						true),
 					_1: {ctor: '[]'}
 				});
-			var _p86 = A2(_Gizra$circuit_bid$Pages_Auctioneer_Utils$getClassAndNameFromStatus, language, _p89.status);
-			var statusClass = _p86._0;
-			var statusName = _p86._1;
+			var _p87 = A2(_Gizra$circuit_bid$Pages_Auctioneer_Utils$getClassAndNameFromStatus, language, _p90.status);
+			var statusClass = _p87._0;
+			var statusName = _p87._1;
 			return A2(
 				_elm_lang$html$Html$div,
 				{
@@ -79431,7 +79909,7 @@ var _Gizra$circuit_bid$Pages_Auctioneer_View$auctioneerConsole = F7(
 				},
 				{
 					ctor: '::',
-					_0: _Gizra$circuit_bid$Item_Utils$isWithdrawn(_p89.status) ? A2(
+					_0: _Gizra$circuit_bid$Item_Utils$isWithdrawn(_p90.status) ? A2(
 						_elm_lang$html$Html$div,
 						{
 							ctor: '::',
@@ -79534,12 +80012,12 @@ var _Gizra$circuit_bid$Pages_Auctioneer_View$auctioneerConsole = F7(
 															},
 															{
 																ctor: '::',
-																_0: A2(_Gizra$circuit_bid$Amount$showAmountWithCurrency, priceAmount, _p92.currency),
+																_0: A2(_Gizra$circuit_bid$Amount$showAmountWithCurrency, priceAmount, _p93.currency),
 																_1: {ctor: '[]'}
 															}),
 														_1: {
 															ctor: '::',
-															_0: _Gizra$circuit_bid$Pages_Clerk_Utils$viewRallyBadge(_p89),
+															_0: _Gizra$circuit_bid$Pages_Clerk_Utils$viewRallyBadge(_p90),
 															_1: {ctor: '[]'}
 														}
 													}),
@@ -79584,7 +80062,7 @@ var _Gizra$circuit_bid$Pages_Auctioneer_View$auctioneerConsole = F7(
 														},
 														{
 															ctor: '::',
-															_0: A2(_Gizra$circuit_bid$Amount$showAmountWithCurrency, nextAmount, _p92.currency),
+															_0: A2(_Gizra$circuit_bid$Amount$showAmountWithCurrency, nextAmount, _p93.currency),
 															_1: {ctor: '[]'}
 														}),
 													_1: {
@@ -79592,10 +80070,10 @@ var _Gizra$circuit_bid$Pages_Auctioneer_View$auctioneerConsole = F7(
 														_0: A2(
 															_Gizra$circuit_bid$Utils_Html$showMaybe,
 															function (minAmount) {
-																var _p87 = priceAmount;
-																var priceInt = _p87._0;
-																var _p88 = minAmount;
-																var minInt = _p88._0;
+																var _p88 = priceAmount;
+																var priceInt = _p88._0;
+																var _p89 = minAmount;
+																var minInt = _p89._0;
 																var belowMin = _elm_lang$core$Native_Utils.cmp(priceInt, minInt) < 0;
 																return A2(
 																	_elm_lang$html$Html$div,
@@ -79638,7 +80116,7 @@ var _Gizra$circuit_bid$Pages_Auctioneer_View$auctioneerConsole = F7(
 																				},
 																				{
 																					ctor: '::',
-																					_0: A2(_Gizra$circuit_bid$Amount$showAmountWithCurrency, minAmount, _p92.currency),
+																					_0: A2(_Gizra$circuit_bid$Amount$showAmountWithCurrency, minAmount, _p93.currency),
 																					_1: {ctor: '[]'}
 																				}),
 																			_1: {
@@ -79660,7 +80138,7 @@ var _Gizra$circuit_bid$Pages_Auctioneer_View$auctioneerConsole = F7(
 																		}
 																	});
 															},
-															_p89.minimumPrice),
+															_p90.minimumPrice),
 														_1: {ctor: '[]'}
 													}
 												}
@@ -79682,11 +80160,11 @@ var _Gizra$circuit_bid$Pages_Auctioneer_View$auctioneerConsole = F7(
 											},
 											{
 												ctor: '::',
-												_0: A4(_Gizra$circuit_bid$Pages_Auctioneer_View$viewReserveStrip, _p92.currency, _p91, _p89.currentPrice, reserve),
+												_0: A4(_Gizra$circuit_bid$Pages_Auctioneer_View$viewReserveStrip, _p93.currency, _p92, _p90.currentPrice, reserve),
 												_1: {ctor: '[]'}
 											});
 									},
-									_p89.reserveBid),
+									_p90.reserveBid),
 								_1: {ctor: '[]'}
 							}
 						}),
@@ -79746,8 +80224,8 @@ var _Gizra$circuit_bid$Pages_Auctioneer_View$auctioneerLotMeta = F3(
 	function (language, currency, item) {
 		var metaRow = F2(
 			function (lbl, maybeVal) {
-				var _p93 = maybeVal;
-				if (_p93.ctor === 'Just') {
+				var _p94 = maybeVal;
+				if (_p94.ctor === 'Just') {
 					return A2(
 						_elm_lang$html$Html$div,
 						{
@@ -79780,7 +80258,7 @@ var _Gizra$circuit_bid$Pages_Auctioneer_View$auctioneerLotMeta = F3(
 									},
 									{
 										ctor: '::',
-										_0: _elm_lang$html$Html$text(_p93._0),
+										_0: _elm_lang$html$Html$text(_p94._0),
 										_1: {ctor: '[]'}
 									}),
 								_1: {ctor: '[]'}
@@ -79812,25 +80290,25 @@ var _Gizra$circuit_bid$Pages_Auctioneer_View$auctioneerLotMeta = F3(
 			return A2(_Gizra$circuit_bid$Amount$showAmountWithCurrencyText, amt, currency);
 		};
 		var estimateText = function () {
-			var _p94 = {ctor: '_Tuple2', _0: item.estimatedLow, _1: item.estimatedHigh};
-			if (_p94._0.ctor === 'Just') {
-				if (_p94._1.ctor === 'Just') {
+			var _p95 = {ctor: '_Tuple2', _0: item.estimatedLow, _1: item.estimatedHigh};
+			if (_p95._0.ctor === 'Just') {
+				if (_p95._1.ctor === 'Just') {
 					return _elm_lang$core$Maybe$Just(
 						A2(
 							_elm_lang$core$Basics_ops['++'],
-							showAmt(_p94._0._0),
+							showAmt(_p95._0._0),
 							A2(
 								_elm_lang$core$Basics_ops['++'],
 								' – ',
-								showAmt(_p94._1._0))));
+								showAmt(_p95._1._0))));
 				} else {
 					return _elm_lang$core$Maybe$Just(
-						showAmt(_p94._0._0));
+						showAmt(_p95._0._0));
 				}
 			} else {
-				if (_p94._1.ctor === 'Just') {
+				if (_p95._1.ctor === 'Just') {
 					return _elm_lang$core$Maybe$Just(
-						showAmt(_p94._1._0));
+						showAmt(_p95._1._0));
 				} else {
 					return A2(_elm_lang$core$Maybe$map, showAmt, item.estimatedPrice);
 				}
@@ -79870,16 +80348,16 @@ var _Gizra$circuit_bid$Pages_Auctioneer_View$auctioneerLotMeta = F3(
 				}
 			});
 	});
-var _Gizra$circuit_bid$Pages_Auctioneer_View$auctioneerLeftCol = F4(
-	function (language, currency, items, _p95) {
-		var _p96 = _p95;
-		var _p99 = _p96._1;
+var _Gizra$circuit_bid$Pages_Auctioneer_View$auctioneerLeftCol = F5(
+	function (language, currency, items, lotTimesOffered, _p96) {
+		var _p97 = _p96;
+		var _p100 = _p97._1;
 		var statusBadge = function () {
-			var _p97 = _krisajenkins$remotedata$RemoteData$toMaybe(_p99.calculated);
-			if (_p97.ctor === 'Just') {
-				var _p98 = A2(_Gizra$circuit_bid$Pages_Auctioneer_Utils$getClassAndNameFromStatus, language, _p97._0.status);
-				var statusClass = _p98._0;
-				var statusName = _p98._1;
+			var _p98 = _krisajenkins$remotedata$RemoteData$toMaybe(_p100.calculated);
+			if (_p98.ctor === 'Just') {
+				var _p99 = A2(_Gizra$circuit_bid$Pages_Auctioneer_Utils$getClassAndNameFromStatus, language, _p98._0.status);
+				var statusClass = _p99._0;
+				var statusName = _p99._1;
 				return A2(
 					_elm_lang$html$Html$div,
 					{
@@ -79918,7 +80396,7 @@ var _Gizra$circuit_bid$Pages_Auctioneer_View$auctioneerLeftCol = F4(
 					function (x, y) {
 						return x + y;
 					})(1),
-				A2(_Gizra$elm_dictlist$EveryDictList$indexOfKey, _p96._0, items)));
+				A2(_Gizra$elm_dictlist$EveryDictList$indexOfKey, _p97._0, items)));
 		var progressPct = _elm_lang$core$Native_Utils.eq(totalCount, 0) ? 0 : ((_elm_lang$core$Basics$toFloat(currentIndex) / _elm_lang$core$Basics$toFloat(totalCount)) * 100);
 		return A2(
 			_elm_lang$html$Html$aside,
@@ -79989,7 +80467,7 @@ var _Gizra$circuit_bid$Pages_Auctioneer_View$auctioneerLeftCol = F4(
 														},
 														{
 															ctor: '::',
-															_0: _elm_lang$html$Html$text(_p99.lotId),
+															_0: _elm_lang$html$Html$text(_p100.lotId),
 															_1: {ctor: '[]'}
 														}),
 													_1: {ctor: '[]'}
@@ -80001,7 +80479,43 @@ var _Gizra$circuit_bid$Pages_Auctioneer_View$auctioneerLeftCol = F4(
 											_1: {ctor: '[]'}
 										}
 									}),
-								_1: {ctor: '[]'}
+								_1: {
+									ctor: '::',
+									_0: A2(
+										_Gizra$circuit_bid$Utils_Html$showIf,
+										_elm_lang$core$Native_Utils.cmp(lotTimesOffered, 1) > 0,
+										A2(
+											_elm_lang$html$Html$div,
+											{
+												ctor: '::',
+												_0: _elm_lang$html$Html_Attributes$class('lnh-offered'),
+												_1: {ctor: '[]'}
+											},
+											{
+												ctor: '::',
+												_0: A2(
+													_elm_lang$html$Html$i,
+													{
+														ctor: '::',
+														_0: _elm_lang$html$Html_Attributes$class('fa fa-repeat'),
+														_1: {ctor: '[]'}
+													},
+													{ctor: '[]'}),
+												_1: {
+													ctor: '::',
+													_0: _elm_lang$html$Html$text(
+														A2(
+															_elm_lang$core$Basics_ops['++'],
+															'Offered ',
+															A2(
+																_elm_lang$core$Basics_ops['++'],
+																_elm_lang$core$Basics$toString(lotTimesOffered),
+																' times'))),
+													_1: {ctor: '[]'}
+												}
+											})),
+									_1: {ctor: '[]'}
+								}
 							}),
 						_1: {
 							ctor: '::',
@@ -80023,7 +80537,7 @@ var _Gizra$circuit_bid$Pages_Auctioneer_View$auctioneerLeftCol = F4(
 										},
 										{
 											ctor: '::',
-											_0: _elm_lang$html$Html$text(_p99.name),
+											_0: _elm_lang$html$Html$text(_p100.name),
 											_1: {ctor: '[]'}
 										}),
 									_1: {
@@ -80044,7 +80558,7 @@ var _Gizra$circuit_bid$Pages_Auctioneer_View$auctioneerLeftCol = F4(
 														_1: {ctor: '[]'}
 													});
 											},
-											_p99.subtitle),
+											_p100.subtitle),
 										_1: {ctor: '[]'}
 									}
 								}),
@@ -80059,7 +80573,7 @@ var _Gizra$circuit_bid$Pages_Auctioneer_View$auctioneerLeftCol = F4(
 									},
 									{
 										ctor: '::',
-										_0: _elm_lang$core$String$isEmpty(_p99.image.big) ? A2(
+										_0: _elm_lang$core$String$isEmpty(_p100.image.big) ? A2(
 											_elm_lang$html$Html$div,
 											{
 												ctor: '::',
@@ -80084,7 +80598,7 @@ var _Gizra$circuit_bid$Pages_Auctioneer_View$auctioneerLeftCol = F4(
 												_0: _elm_lang$html$Html_Attributes$class('lot-svg'),
 												_1: {
 													ctor: '::',
-													_0: _elm_lang$html$Html_Attributes$src(_p99.image.big),
+													_0: _elm_lang$html$Html_Attributes$src(_p100.image.big),
 													_1: {ctor: '[]'}
 												}
 											},
@@ -80102,7 +80616,7 @@ var _Gizra$circuit_bid$Pages_Auctioneer_View$auctioneerLeftCol = F4(
 										},
 										{
 											ctor: '::',
-											_0: A3(_Gizra$circuit_bid$Pages_Auctioneer_View$auctioneerLotMeta, language, currency, _p99),
+											_0: A3(_Gizra$circuit_bid$Pages_Auctioneer_View$auctioneerLotMeta, language, currency, _p100),
 											_1: {
 												ctor: '::',
 												_0: A2(
@@ -80193,7 +80707,7 @@ var _Gizra$circuit_bid$Pages_Auctioneer_View$auctioneerLeftCol = F4(
 																}
 															});
 													},
-													_p99.description),
+													_p100.description),
 												_1: {ctor: '[]'}
 											}
 										}),
@@ -80574,22 +81088,36 @@ var _Gizra$circuit_bid$Pages_Auctioneer_View$wrapAuctioneerCardWith = F3(
 	});
 var _Gizra$circuit_bid$Pages_Auctioneer_View$wrapAuctioneerCard = _Gizra$circuit_bid$Pages_Auctioneer_View$wrapAuctioneerCardWith('');
 var _Gizra$circuit_bid$Pages_Auctioneer_View$viewSaleInfo = F8(
-	function (softBidderLimit, currentDate, language, user, modelBackend, model, _p100, item) {
-		var _p101 = _p100;
-		var _p105 = _p101._0;
-		var _p104 = _p101._1;
-		var _p102 = _krisajenkins$remotedata$RemoteData$toMaybe(item.calculated);
-		if (_p102.ctor === 'Just') {
-			var _p103 = _p102._0;
-			var creditRequests = A5(_Gizra$circuit_bid$Pages_Clerk_Utils$creditRequestTable, language, _p104.currency, _p105, _Gizra$circuit_bid$Pages_Clerk_Model$UpdateCreditRequestStatus, modelBackend);
+	function (softBidderLimit, currentDate, language, user, modelBackend, model, _p101, item) {
+		var _p102 = _p101;
+		var _p106 = _p102._0;
+		var _p105 = _p102._1;
+		var _p103 = _krisajenkins$remotedata$RemoteData$toMaybe(item.calculated);
+		if (_p103.ctor === 'Just') {
+			var _p104 = _p103._0;
+			var creditRequests = A5(_Gizra$circuit_bid$Pages_Clerk_Utils$creditRequestTable, language, _p105.currency, _p106, _Gizra$circuit_bid$Pages_Clerk_Model$UpdateCreditRequestStatus, modelBackend);
+			var lotTimesOffered = A2(
+				_elm_lang$core$Maybe$withDefault,
+				0,
+				A2(
+					_elm_lang$core$Maybe$map,
+					function (_) {
+						return _.lotTimesOffered;
+					},
+					A2(
+						_elm_lang$core$Maybe$andThen,
+						function (cache) {
+							return _elm_lang$core$Native_Utils.eq(cache.itemUuid, item.uuid) ? _krisajenkins$remotedata$RemoteData$toMaybe(cache.data) : _elm_lang$core$Maybe$Nothing;
+						},
+						modelBackend.consignerStats)));
 			var items = model.item.items;
 			var messagesCard = A6(
 				_Gizra$circuit_bid$Pages_Clerk_Utils$viewMessagesCard,
 				language,
 				modelBackend,
-				_p105,
+				_p106,
 				model,
-				A5(_Gizra$circuit_bid$Pages_Clerk_Utils$viewPublicMessageInput, language, _p104.currency, model.publicMessagesSendRequest, model.publicMessageInput, _elm_lang$core$Maybe$Nothing),
+				A5(_Gizra$circuit_bid$Pages_Clerk_Utils$viewPublicMessageInput, language, _p105.currency, model.publicMessagesSendRequest, model.publicMessageInput, _elm_lang$core$Maybe$Nothing),
 				A2(
 					_Gizra$circuit_bid$Utils_Html$showMaybe,
 					A5(
@@ -80597,7 +81125,7 @@ var _Gizra$circuit_bid$Pages_Auctioneer_View$viewSaleInfo = F8(
 						language,
 						user,
 						modelBackend,
-						{ctor: '_Tuple2', _0: _p105, _1: _p104},
+						{ctor: '_Tuple2', _0: _p106, _1: _p105},
 						items),
 					_krisajenkins$remotedata$RemoteData$toMaybe(model.publicMessages)));
 			return A2(
@@ -80618,12 +81146,13 @@ var _Gizra$circuit_bid$Pages_Auctioneer_View$viewSaleInfo = F8(
 						},
 						{
 							ctor: '::',
-							_0: A4(
+							_0: A5(
 								_Gizra$circuit_bid$Pages_Auctioneer_View$auctioneerLeftCol,
 								language,
-								_p104.currency,
+								_p105.currency,
 								items,
-								{ctor: '_Tuple2', _0: _p104.item, _1: item}),
+								lotTimesOffered,
+								{ctor: '_Tuple2', _0: _p105.item, _1: item}),
 							_1: {
 								ctor: '::',
 								_0: A2(
@@ -80640,10 +81169,10 @@ var _Gizra$circuit_bid$Pages_Auctioneer_View$viewSaleInfo = F8(
 											softBidderLimit,
 											currentDate,
 											language,
-											_p104.currency,
+											_p105.currency,
 											modelBackend,
-											{ctor: '_Tuple2', _0: _p105, _1: _p104},
-											{ctor: '_Tuple2', _0: _p104.item, _1: item}),
+											{ctor: '_Tuple2', _0: _p106, _1: _p105},
+											{ctor: '_Tuple2', _0: _p105.item, _1: item}),
 										_1: {
 											ctor: '::',
 											_0: A2(
@@ -80667,7 +81196,7 @@ var _Gizra$circuit_bid$Pages_Auctioneer_View$viewSaleInfo = F8(
 															_0: A2(
 																_Gizra$circuit_bid$Pages_Auctioneer_View$wrapAuctioneerCard,
 																A2(_Gizra$circuit_bid$Translate$translateString, language, _Gizra$circuit_bid$Translate$BookBids),
-																A7(_Gizra$circuit_bid$Pages_Auctioneer_View$bookBidTable, softBidderLimit, language, _p104.currency, modelBackend, _p105, _p104.item, _p103.bookBids)),
+																A7(_Gizra$circuit_bid$Pages_Auctioneer_View$bookBidTable, softBidderLimit, language, _p105.currency, modelBackend, _p106, _p105.item, _p104.bookBids)),
 															_1: {
 																ctor: '::',
 																_0: A2(
@@ -80679,7 +81208,7 @@ var _Gizra$circuit_bid$Pages_Auctioneer_View$viewSaleInfo = F8(
 																	},
 																	{
 																		ctor: '::',
-																		_0: A6(_Gizra$circuit_bid$Pages_Auctioneer_View$viewOrGroups, language, _p104.currency, modelBackend, _p105, item, _p103.bookBids),
+																		_0: A6(_Gizra$circuit_bid$Pages_Auctioneer_View$viewOrGroups, language, _p105.currency, modelBackend, _p106, item, _p104.bookBids),
 																		_1: {ctor: '[]'}
 																	}),
 																_1: {ctor: '[]'}
@@ -80701,7 +81230,7 @@ var _Gizra$circuit_bid$Pages_Auctioneer_View$viewSaleInfo = F8(
 																	A2(_Gizra$circuit_bid$Translate$translateString, language, _Gizra$circuit_bid$Translate$Bids),
 																	A3(
 																		_Gizra$circuit_bid$Sale_View$showMaybeItemTuple,
-																		_p104,
+																		_p105,
 																		items,
 																		A5(
 																			_Gizra$circuit_bid$Pages_Clerk_Utils$viewItemBidsList,
@@ -80709,13 +81238,13 @@ var _Gizra$circuit_bid$Pages_Auctioneer_View$viewSaleInfo = F8(
 																			_eeue56$elm_all_dict$EveryDict$empty,
 																			language,
 																			modelBackend,
-																			{ctor: '_Tuple2', _0: _p105, _1: _p104}))),
+																			{ctor: '_Tuple2', _0: _p106, _1: _p105}))),
 																_1: {
 																	ctor: '::',
 																	_0: A2(
 																		_Gizra$circuit_bid$Pages_Auctioneer_View$wrapAuctioneerCard,
 																		A2(_Gizra$circuit_bid$Translate$translateString, language, _Gizra$circuit_bid$Translate$Closed),
-																		A8(_Gizra$circuit_bid$Pages_Clerk_Utils$closedItems, softBidderLimit, language, _p104.currency, modelBackend, _p105, items, _p104.item, model.editableBidderIds)),
+																		A8(_Gizra$circuit_bid$Pages_Clerk_Utils$closedItems, softBidderLimit, language, _p105.currency, modelBackend, _p106, items, _p105.item, model.editableBidderIds)),
 																	_1: {ctor: '[]'}
 																}
 															}),
@@ -80736,11 +81265,11 @@ var _Gizra$circuit_bid$Pages_Auctioneer_View$viewSaleInfo = F8(
 										},
 										{
 											ctor: '::',
-											_0: _elm_lang$core$List$isEmpty(_p103.callRequests) ? _Gizra$circuit_bid$Utils_Html$emptyNode : A3(
+											_0: _elm_lang$core$List$isEmpty(_p104.callRequests) ? _Gizra$circuit_bid$Utils_Html$emptyNode : A3(
 												_Gizra$circuit_bid$Pages_Auctioneer_View$wrapAuctioneerCardWith,
 												'call-card',
 												A2(_Gizra$circuit_bid$Translate$translateString, language, _Gizra$circuit_bid$Translate$CallRequests),
-												A6(_Gizra$circuit_bid$Pages_Auctioneer_View$callRequestTable, softBidderLimit, language, _p104.currency, modelBackend, _p105, _p103.callRequests)),
+												A6(_Gizra$circuit_bid$Pages_Auctioneer_View$callRequestTable, softBidderLimit, language, _p105.currency, modelBackend, _p106, _p104.callRequests)),
 											_1: {
 												ctor: '::',
 												_0: creditRequests,
@@ -80749,7 +81278,7 @@ var _Gizra$circuit_bid$Pages_Auctioneer_View$viewSaleInfo = F8(
 													_0: messagesCard,
 													_1: {
 														ctor: '::',
-														_0: A7(_Gizra$circuit_bid$Pages_Auctioneer_View$auctioneerBroadcastCard, currentDate, softBidderLimit, language, _p104.currency, modelBackend, _p105, model.connectedUsersSearch),
+														_0: A7(_Gizra$circuit_bid$Pages_Auctioneer_View$auctioneerBroadcastCard, currentDate, softBidderLimit, language, _p105.currency, modelBackend, _p106, model.connectedUsersSearch),
 														_1: {ctor: '[]'}
 													}
 												}
@@ -80766,7 +81295,7 @@ var _Gizra$circuit_bid$Pages_Auctioneer_View$viewSaleInfo = F8(
 											},
 											{
 												ctor: '::',
-												_0: A6(_Gizra$circuit_bid$Pages_Auctioneer_View$viewOrGroups, language, _p104.currency, modelBackend, _p105, item, _p103.bookBids),
+												_0: A6(_Gizra$circuit_bid$Pages_Auctioneer_View$viewOrGroups, language, _p105.currency, modelBackend, _p106, item, _p104.bookBids),
 												_1: {ctor: '[]'}
 											}),
 										_1: {ctor: '[]'}
@@ -80800,9 +81329,9 @@ var _Gizra$circuit_bid$Pages_Auctioneer_View$viewSaleInfo = F8(
 		}
 	});
 var _Gizra$circuit_bid$Pages_Auctioneer_View$view = F7(
-	function (config, date, language, user, modelBackend, model, _p106) {
-		var _p107 = _p106;
-		var _p108 = _p107._1;
+	function (config, date, language, user, modelBackend, model, _p107) {
+		var _p108 = _p107;
+		var _p109 = _p108._1;
 		var softBidderLimit = config.siteConfig.softBidderLimit;
 		return A2(
 			_Gizra$circuit_bid$Utils_Html$showMaybe,
@@ -80814,8 +81343,8 @@ var _Gizra$circuit_bid$Pages_Auctioneer_View$view = F7(
 				user,
 				modelBackend,
 				model,
-				{ctor: '_Tuple2', _0: _p107._0, _1: _p108}),
-			A2(_Gizra$elm_dictlist$EveryDictList$get, _p108.item, model.item.items));
+				{ctor: '_Tuple2', _0: _p108._0, _1: _p109}),
+			A2(_Gizra$elm_dictlist$EveryDictList$get, _p109.item, model.item.items));
 	});
 
 var _Gizra$circuit_bid$Pages_Clerk_View$queuedRequestStateToString = function (state) {
@@ -82777,7 +83306,7 @@ var _Gizra$circuit_bid$Pages_Clerk_View$setAutoClerkStatus = F4(
 	});
 var _Gizra$circuit_bid$Pages_Clerk_View$selectCurrentItem = F7(
 	function (language, saleBeingUpdated, itemBeingUpdated, saleUuid, maybeCurrentInputValue, currentItemId, items) {
-		var currentItemIsLoaded = A2(_Gizra$elm_dictlist$EveryDictList$member, currentItemId, items);
+		var currentItemIsLoaded = _elm_lang$core$Native_Utils.eq(currentItemId, _Gizra$circuit_bid$Backend_Entities$noItemId) || A2(_Gizra$elm_dictlist$EveryDictList$member, currentItemId, items);
 		var lotInputValue = A2(_elm_lang$core$Maybe$withDefault, '', maybeCurrentInputValue);
 		var isLoading = saleBeingUpdated;
 		var maybeItem = A2(
@@ -86333,7 +86862,33 @@ var _Gizra$circuit_bid$Pages_Clerk_View$clerkSaleView = F7(
 		var saleBeingUpdated = _Gizra$circuit_bid$QueuedRequest_Utils$queuedRequestLoading(model.queuedSaleUpdateRequestState);
 		var itemBeingUpdated = _krisajenkins$remotedata$RemoteData$isLoading(model.itemChangeRequest) || _Gizra$circuit_bid$QueuedRequest_Utils$queuedRequestLoading(model.queuedItemUpdateRequestState);
 		var items = model.item.items;
-		var clerkLeftCol = A3(
+		var clerkLeftCol = _elm_lang$core$Native_Utils.eq(_p156.item, _Gizra$circuit_bid$Backend_Entities$noItemId) ? A2(
+			_elm_lang$html$Html$aside,
+			{
+				ctor: '::',
+				_0: _elm_lang$html$Html_Attributes$class('clerk-left-col'),
+				_1: {ctor: '[]'}
+			},
+			{
+				ctor: '::',
+				_0: A2(
+					_elm_lang$html$Html$div,
+					{
+						ctor: '::',
+						_0: _elm_lang$html$Html_Attributes$class('alert alert-warning no-active-lot'),
+						_1: {ctor: '[]'}
+					},
+					{
+						ctor: '::',
+						_0: _elm_lang$html$Html$text('No active lot. Enter a lot number below to set it.'),
+						_1: {ctor: '[]'}
+					}),
+				_1: {
+					ctor: '::',
+					_0: A7(_Gizra$circuit_bid$Pages_Clerk_View$clerkLeftNavCard, _p157, _p156, items, saleBeingUpdated, itemBeingUpdated, _p156.item, model),
+					_1: {ctor: '[]'}
+				}
+			}) : A3(
 			_Gizra$circuit_bid$Sale_View$showMaybeItemTuple,
 			_p156,
 			items,
@@ -92254,7 +92809,7 @@ var _Gizra$circuit_bid$Pages_ClerkV1_View$hasPreviousLot = F2(
 	});
 var _Gizra$circuit_bid$Pages_ClerkV1_View$selectCurrentItem = F7(
 	function (language, saleBeingUpdated, itemBeingUpdated, saleUuid, maybeCurrentInputValue, currentItemId, items) {
-		var currentItemIsLoaded = A2(_Gizra$elm_dictlist$EveryDictList$member, currentItemId, items);
+		var currentItemIsLoaded = _elm_lang$core$Native_Utils.eq(currentItemId, _Gizra$circuit_bid$Backend_Entities$noItemId) || A2(_Gizra$elm_dictlist$EveryDictList$member, currentItemId, items);
 		var lotInputValue = function () {
 			var _p82 = {
 				ctor: '_Tuple2',
@@ -99717,7 +100272,33 @@ var _Gizra$circuit_bid$Pages_Sale_View$viewBidderChatCard = F2(
 				_0: _elm_lang$html$Html_Attributes$class('pchat-list'),
 				_1: {ctor: '[]'}
 			},
-			bubbles);
+			A2(
+				_elm_lang$core$Basics_ops['++'],
+				A2(_elm_lang$core$List$take, 3, bubbles),
+				function () {
+					var _p98 = A2(_elm_lang$core$List$drop, 3, bubbles);
+					if (_p98.ctor === '[]') {
+						return {ctor: '[]'};
+					} else {
+						return {
+							ctor: '::',
+							_0: {
+								ctor: '_Tuple2',
+								_0: 'older',
+								_1: A3(
+									_elm_lang$html$Html_Keyed$node,
+									'div',
+									{
+										ctor: '::',
+										_0: _elm_lang$html$Html_Attributes$class('pchat-older'),
+										_1: {ctor: '[]'}
+									},
+									_p98)
+							},
+							_1: {ctor: '[]'}
+						};
+					}
+				}()));
 		return A2(
 			_elm_lang$html$Html$div,
 			{
@@ -99829,7 +100410,7 @@ var _Gizra$circuit_bid$Pages_Sale_View$viewBidderChatCard = F2(
 										_0: _elm_lang$html$Html_Attributes$class('msg-ta'),
 										_1: {
 											ctor: '::',
-											_0: _elm_lang$html$Html_Attributes$rows(2),
+											_0: _elm_lang$html$Html_Attributes$rows(1),
 											_1: {
 												ctor: '::',
 												_0: _elm_lang$html$Html_Events$onInput(_Gizra$circuit_bid$Pages_Sale_Model$SetPrivateMessageInput),
@@ -99913,9 +100494,9 @@ var _Gizra$circuit_bid$Pages_Sale_View$viewBidderChatCard = F2(
 			});
 	});
 var _Gizra$circuit_bid$Pages_Sale_View$sidebar = F7(
-	function (language, user, modelBackend, _p98, itemsDict, maybeMessages, model) {
-		var _p99 = _p98;
-		var _p100 = _p99._1;
+	function (language, user, modelBackend, _p99, itemsDict, maybeMessages, model) {
+		var _p100 = _p99;
+		var _p101 = _p100._1;
 		var videoFrame = function (streamname) {
 			return A3(
 				_elm_lang$html$Html$node,
@@ -99927,7 +100508,7 @@ var _Gizra$circuit_bid$Pages_Sale_View$sidebar = F7(
 				},
 				{ctor: '[]'});
 		};
-		var maybeVideoFrame = A2(_Gizra$circuit_bid$Utils_Html$showMaybe, videoFrame, _p100.videoStream);
+		var maybeVideoFrame = A2(_Gizra$circuit_bid$Utils_Html$showMaybe, videoFrame, _p101.videoStream);
 		var currentIndex = A2(
 			_elm_lang$core$Maybe$withDefault,
 			0,
@@ -99937,7 +100518,7 @@ var _Gizra$circuit_bid$Pages_Sale_View$sidebar = F7(
 					function (x, y) {
 						return x + y;
 					})(1),
-				A2(_Gizra$elm_dictlist$EveryDictList$indexOfKey, _p100.item, itemsDict)));
+				A2(_Gizra$elm_dictlist$EveryDictList$indexOfKey, _p101.item, itemsDict)));
 		var numberOfItems = _Gizra$elm_dictlist$EveryDictList$size(itemsDict);
 		var progressPct = _elm_lang$core$Native_Utils.eq(numberOfItems, 0) ? 0 : ((_elm_lang$core$Basics$toFloat(currentIndex) / _elm_lang$core$Basics$toFloat(numberOfItems)) * 100);
 		var progressBar = A2(
@@ -100069,7 +100650,7 @@ var _Gizra$circuit_bid$Pages_Sale_View$sidebar = F7(
 								language,
 								user,
 								modelBackend,
-								{ctor: '_Tuple2', _0: _p99._0, _1: _p100},
+								{ctor: '_Tuple2', _0: _p100._0, _1: _p101},
 								itemsDict),
 							maybeMessages),
 						_1: {
@@ -100086,10 +100667,10 @@ var _Gizra$circuit_bid$Pages_Sale_View$sidebar = F7(
 	});
 var _Gizra$circuit_bid$Pages_Sale_View$viewBrowserWarning = F2(
 	function (language, maybeBrowserInfo) {
-		var _p101 = maybeBrowserInfo;
-		if (_p101.ctor === 'Just') {
-			var _p102 = _p101._0;
-			return _p102.isOld ? A2(
+		var _p102 = maybeBrowserInfo;
+		if (_p102.ctor === 'Just') {
+			var _p103 = _p102._0;
+			return _p103.isOld ? A2(
 				_elm_lang$html$Html$div,
 				{
 					ctor: '::',
@@ -100120,7 +100701,7 @@ var _Gizra$circuit_bid$Pages_Sale_View$viewBrowserWarning = F2(
 								_0: A2(
 									_Gizra$circuit_bid$Translate$translateText,
 									language,
-									A2(_Gizra$circuit_bid$Translate$BrowserOutdatedWarning, _p102.name, _p102.version)),
+									A2(_Gizra$circuit_bid$Translate$BrowserOutdatedWarning, _p103.name, _p103.version)),
 								_1: {ctor: '[]'}
 							}
 						}),
@@ -100137,25 +100718,25 @@ var _Gizra$circuit_bid$Pages_Sale_View$saleView = function (currentDate) {
 				return function (user) {
 					return function (modelBackend) {
 						return function (liveFeed) {
-							return function (_p103) {
+							return function (_p104) {
 								return function (model) {
 									return function (maybePublicMessages) {
-										var _p104 = _p103;
-										var _p107 = _p104._0;
-										var _p106 = _p104._1;
+										var _p105 = _p104;
+										var _p108 = _p105._0;
+										var _p107 = _p105._1;
 										var items = model.item.items;
 										var currentCalculated = A2(
 											_elm_lang$core$Maybe$andThen,
-											function (_p105) {
+											function (_p106) {
 												return _krisajenkins$remotedata$RemoteData$toMaybe(
 													function (_) {
 														return _.calculated;
-													}(_p105));
+													}(_p106));
 											},
 											A2(
 												_elm_lang$core$Maybe$map,
 												_elm_lang$core$Tuple$second,
-												A2(_Gizra$circuit_bid$Utils_EveryDictList$getKeyValuePair, _p106.item, items)));
+												A2(_Gizra$circuit_bid$Utils_EveryDictList$getKeyValuePair, _p107.item, items)));
 										var nextBidAmount = A2(
 											_elm_lang$core$Maybe$map,
 											function (calculated) {
@@ -100192,8 +100773,8 @@ var _Gizra$circuit_bid$Pages_Sale_View$saleView = function (currentDate) {
 													modelBackend,
 													liveFeed,
 													model,
-													{ctor: '_Tuple2', _0: _p107, _1: _p106}),
-												A2(_Gizra$circuit_bid$Utils_EveryDictList$getKeyValuePair, _p106.item, items),
+													{ctor: '_Tuple2', _0: _p108, _1: _p107}),
+												A2(_Gizra$circuit_bid$Utils_EveryDictList$getKeyValuePair, _p107.item, items),
 												currentCalculated));
 										var noPersonalLimit = config.siteConfig.noPersonalLimit;
 										var softBidderLimit = config.siteConfig.softBidderLimit;
@@ -100241,7 +100822,7 @@ var _Gizra$circuit_bid$Pages_Sale_View$saleView = function (currentDate) {
 																		nextBidAmount,
 																		language,
 																		user,
-																		{ctor: '_Tuple2', _0: _p107, _1: _p106},
+																		{ctor: '_Tuple2', _0: _p108, _1: _p107},
 																		modelBackend),
 																	_1: {
 																		ctor: '::',
@@ -100249,7 +100830,7 @@ var _Gizra$circuit_bid$Pages_Sale_View$saleView = function (currentDate) {
 																			_Gizra$circuit_bid$Pages_Sale_View$viewLowCreditBlock,
 																			language,
 																			user,
-																			{ctor: '_Tuple2', _0: _p107, _1: _p106},
+																			{ctor: '_Tuple2', _0: _p108, _1: _p107},
 																			modelBackend),
 																		_1: {
 																			ctor: '::',
@@ -100270,7 +100851,7 @@ var _Gizra$circuit_bid$Pages_Sale_View$saleView = function (currentDate) {
 																							language,
 																							user,
 																							modelBackend,
-																							{ctor: '_Tuple2', _0: _p107, _1: _p106},
+																							{ctor: '_Tuple2', _0: _p108, _1: _p107},
 																							items,
 																							maybePublicMessages,
 																							model),
@@ -100278,7 +100859,7 @@ var _Gizra$circuit_bid$Pages_Sale_View$saleView = function (currentDate) {
 																					})),
 																			_1: {
 																				ctor: '::',
-																				_0: A4(_Gizra$circuit_bid$Pages_Sale_View$carousel, language, model, _p106, items),
+																				_0: A4(_Gizra$circuit_bid$Pages_Sale_View$carousel, language, model, _p107, items),
 																				_1: {
 																					ctor: '::',
 																					_0: A2(
@@ -100293,14 +100874,14 @@ var _Gizra$circuit_bid$Pages_Sale_View$saleView = function (currentDate) {
 																							_0: A2(
 																								_Gizra$circuit_bid$Utils_Html$showIf,
 																								_Gizra$circuit_bid$User_Utils$isAuthenticated(user),
-																								A7(_Gizra$circuit_bid$Pages_Sale_View$bidHistory, language, config, _p106, user, modelBackend, _p107, items)),
+																								A7(_Gizra$circuit_bid$Pages_Sale_View$bidHistory, language, config, _p107, user, modelBackend, _p108, items)),
 																							_1: {
 																								ctor: '::',
 																								_0: A5(
 																									_Gizra$circuit_bid$Pages_Sale_View$myCredit,
 																									noPersonalLimit,
 																									language,
-																									{ctor: '_Tuple2', _0: _p107, _1: _p106},
+																									{ctor: '_Tuple2', _0: _p108, _1: _p107},
 																									user,
 																									modelBackend),
 																								_1: {ctor: '[]'}
@@ -100330,7 +100911,7 @@ var _Gizra$circuit_bid$Pages_Sale_View$saleView = function (currentDate) {
 																											},
 																											{ctor: '[]'});
 																									},
-																									_p106.videoStream),
+																									_p107.videoStream),
 																								_1: {ctor: '[]'}
 																							}),
 																						_1: {ctor: '[]'}
@@ -100372,8 +100953,8 @@ var _Gizra$circuit_bid$Pages_Sale_View$view = function (currentDate) {
 							return function (isSalePage) {
 								return function (liveFeed) {
 									return function (model) {
-										var _p108 = model.sale;
-										switch (_p108.ctor) {
+										var _p109 = model.sale;
+										switch (_p109.ctor) {
 											case 'NotAsked':
 												return A2(
 													_elm_lang$html$Html$div,
@@ -100411,7 +100992,7 @@ var _Gizra$circuit_bid$Pages_Sale_View$view = function (currentDate) {
 													{ctor: '[]'},
 													{
 														ctor: '::',
-														_0: A2(_Gizra$circuit_bid$Utils_WebData$viewError, language, _p108._0),
+														_0: A2(_Gizra$circuit_bid$Utils_WebData$viewError, language, _p109._0),
 														_1: {
 															ctor: '::',
 															_0: A2(
@@ -100435,12 +101016,12 @@ var _Gizra$circuit_bid$Pages_Sale_View$view = function (currentDate) {
 														}
 													});
 											default:
-												var _p109 = _p108._0;
+												var _p110 = _p109._0;
 												return A2(
 													_Gizra$circuit_bid$Utils_Html$showIf,
-													A2(_elm_lang$core$List$member, language, _p109.languages),
+													A2(_elm_lang$core$List$member, language, _p110.languages),
 													isSalePage ? _Gizra$circuit_bid$Pages_Sale_View$saleView(currentDate)(parentBaseUrl)(config)(language)(user)(modelBackend)(liveFeed)(
-														{ctor: '_Tuple2', _0: saleUuid, _1: _p109})(model)(
+														{ctor: '_Tuple2', _0: saleUuid, _1: _p110})(model)(
 														_krisajenkins$remotedata$RemoteData$toMaybe(model.publicMessages)) : A2(
 														_elm_lang$html$Html$div,
 														{ctor: '[]'},
@@ -100454,7 +101035,7 @@ var _Gizra$circuit_bid$Pages_Sale_View$view = function (currentDate) {
 																language,
 																user,
 																modelBackend,
-																{ctor: '_Tuple2', _0: saleUuid, _1: _p109},
+																{ctor: '_Tuple2', _0: saleUuid, _1: _p110},
 																model,
 																_krisajenkins$remotedata$RemoteData$toMaybe(model.publicMessages)),
 															_1: {
@@ -100465,7 +101046,7 @@ var _Gizra$circuit_bid$Pages_Sale_View$view = function (currentDate) {
 																	A2(
 																		_Gizra$circuit_bid$Pages_Sale_View$debugWrapper,
 																		model,
-																		A2(_Gizra$circuit_bid$Pages_Sale_View$currentCalculatedOf, _p109, model))),
+																		A2(_Gizra$circuit_bid$Pages_Sale_View$currentCalculatedOf, _p110, model))),
 																_1: {ctor: '[]'}
 															}
 														}));
@@ -104226,83 +104807,18 @@ var _Gizra$circuit_bid$App_View$appFooter = F2(
 				}
 			});
 	});
-var _Gizra$circuit_bid$App_View$roomThemeToggle = function (theme) {
-	var isActive = _elm_lang$core$Native_Utils.eq(theme, _Gizra$circuit_bid$App_Model$Dark);
-	var _p1 = function () {
-		var _p2 = theme;
-		if (_p2.ctor === 'Light') {
-			return {ctor: '_Tuple2', _0: _Gizra$circuit_bid$App_Model$Dark, _1: 'Switch to dark theme'};
-		} else {
-			return {ctor: '_Tuple2', _0: _Gizra$circuit_bid$App_Model$Light, _1: 'Switch to light theme'};
-		}
-	}();
-	var nextTheme = _p1._0;
-	var ariaLabel = _p1._1;
-	return A2(
-		_elm_lang$html$Html$span,
-		{
-			ctor: '::',
-			_0: _elm_lang$html$Html_Attributes$class('room-theme-toggle'),
-			_1: {ctor: '[]'}
-		},
-		{
-			ctor: '::',
-			_0: A2(
-				_elm_lang$html$Html$a,
-				{
-					ctor: '::',
-					_0: _elm_lang$html$Html_Attributes$classList(
-						{
-							ctor: '::',
-							_0: {ctor: '_Tuple2', _0: 'theme-toggle-btn', _1: true},
-							_1: {
-								ctor: '::',
-								_0: {ctor: '_Tuple2', _0: 'is-active', _1: isActive},
-								_1: {ctor: '[]'}
-							}
-						}),
-					_1: {
-						ctor: '::',
-						_0: _elm_lang$html$Html_Events$onClick(
-							_Gizra$circuit_bid$App_Model$SetTheme(nextTheme)),
-						_1: {
-							ctor: '::',
-							_0: A2(_elm_lang$html$Html_Attributes$attribute, 'aria-label', ariaLabel),
-							_1: {
-								ctor: '::',
-								_0: _elm_lang$html$Html_Attributes$title(ariaLabel),
-								_1: {ctor: '[]'}
-							}
-						}
-					}
-				},
-				{
-					ctor: '::',
-					_0: A2(
-						_elm_lang$html$Html$i,
-						{
-							ctor: '::',
-							_0: _elm_lang$html$Html_Attributes$class('fa fa-moon-o'),
-							_1: {ctor: '[]'}
-						},
-						{ctor: '[]'}),
-					_1: {ctor: '[]'}
-				}),
-			_1: {ctor: '[]'}
-		});
-};
 var _Gizra$circuit_bid$App_View$viewBidderLimitToggle = function (display) {
-	var _p3 = function () {
-		var _p4 = display;
-		if (_p4.ctor === 'LimitAlways') {
+	var _p1 = function () {
+		var _p2 = display;
+		if (_p2.ctor === 'LimitAlways') {
 			return {ctor: '_Tuple3', _0: _Gizra$circuit_bid$Backend_BidderInfo_Model$LimitFromHalfUsed, _1: 'Credit left: always', _2: 'The credit each bidder has left is always shown. Click to show it only once half of the credit is used.'};
 		} else {
 			return {ctor: '_Tuple3', _0: _Gizra$circuit_bid$Backend_BidderInfo_Model$LimitAlways, _1: 'Credit left: 50%+', _2: 'The credit each bidder has left is shown once half of the credit is used. Click to always show it.'};
 		}
 	}();
-	var next = _p3._0;
-	var label = _p3._1;
-	var hint = _p3._2;
+	var next = _p1._0;
+	var label = _p1._1;
+	var hint = _p1._2;
 	return A2(
 		_elm_lang$html$Html$span,
 		{
@@ -104360,71 +104876,212 @@ var _Gizra$circuit_bid$App_View$viewBidderLimitToggle = function (display) {
 			_1: {ctor: '[]'}
 		});
 };
-var _Gizra$circuit_bid$App_View$viewThemeToggle = function (theme) {
-	var isActive = _elm_lang$core$Native_Utils.eq(theme, _Gizra$circuit_bid$App_Model$Dark);
-	var _p5 = function () {
-		var _p6 = theme;
-		if (_p6.ctor === 'Light') {
-			return {ctor: '_Tuple2', _0: _Gizra$circuit_bid$App_Model$Dark, _1: 'Switch to dark theme'};
-		} else {
-			return {ctor: '_Tuple2', _0: _Gizra$circuit_bid$App_Model$Light, _1: 'Switch to light theme'};
-		}
-	}();
-	var nextTheme = _p5._0;
-	var ariaLabel = _p5._1;
+var _Gizra$circuit_bid$App_View$themeSwatch = function (theme) {
 	return A2(
 		_elm_lang$html$Html$span,
 		{
 			ctor: '::',
-			_0: _elm_lang$html$Html_Attributes$class('theme-toggle'),
+			_0: _elm_lang$html$Html_Attributes$class(
+				A2(
+					_elm_lang$core$Basics_ops['++'],
+					'ts-swatch ts-',
+					_Gizra$circuit_bid$App_Model$themeToString(theme))),
 			_1: {ctor: '[]'}
 		},
-		{
-			ctor: '::',
-			_0: A2(
-				_elm_lang$html$Html$a,
-				{
+		{ctor: '[]'});
+};
+var _Gizra$circuit_bid$App_View$themeMenuItem = F2(
+	function (selected, theme) {
+		return A2(
+			_elm_lang$html$Html$div,
+			{
+				ctor: '::',
+				_0: _elm_lang$html$Html_Attributes$classList(
+					{
+						ctor: '::',
+						_0: {ctor: '_Tuple2', _0: 'ts-item', _1: true},
+						_1: {
+							ctor: '::',
+							_0: {
+								ctor: '_Tuple2',
+								_0: 'active',
+								_1: _elm_lang$core$Native_Utils.eq(theme, selected)
+							},
+							_1: {ctor: '[]'}
+						}
+					}),
+				_1: {
 					ctor: '::',
-					_0: _elm_lang$html$Html_Attributes$classList(
+					_0: _elm_lang$html$Html_Events$onClick(
+						_Gizra$circuit_bid$App_Model$SetTheme(theme)),
+					_1: {ctor: '[]'}
+				}
+			},
+			{
+				ctor: '::',
+				_0: _Gizra$circuit_bid$App_View$themeSwatch(theme),
+				_1: {
+					ctor: '::',
+					_0: A2(
+						_elm_lang$html$Html$span,
 						{
 							ctor: '::',
-							_0: {ctor: '_Tuple2', _0: 'theme-toggle-btn', _1: true},
+							_0: _elm_lang$html$Html_Attributes$class('ts-label'),
+							_1: {ctor: '[]'}
+						},
+						{
+							ctor: '::',
+							_0: _elm_lang$html$Html$text(
+								_Gizra$circuit_bid$App_Model$themeLabel(theme)),
+							_1: {ctor: '[]'}
+						}),
+					_1: {
+						ctor: '::',
+						_0: A2(
+							_Gizra$circuit_bid$Utils_Html$showIf,
+							_elm_lang$core$Native_Utils.eq(theme, selected),
+							A2(
+								_elm_lang$html$Html$i,
+								{
+									ctor: '::',
+									_0: _elm_lang$html$Html_Attributes$class('fa fa-check'),
+									_1: {ctor: '[]'}
+								},
+								{ctor: '[]'})),
+						_1: {ctor: '[]'}
+					}
+				}
+			});
+	});
+var _Gizra$circuit_bid$App_View$viewThemeMenu = F2(
+	function (theme, menuOpen) {
+		return A2(
+			_elm_lang$html$Html$div,
+			{
+				ctor: '::',
+				_0: _elm_lang$html$Html_Attributes$classList(
+					{
+						ctor: '::',
+						_0: {ctor: '_Tuple2', _0: 'theme-select', _1: true},
+						_1: {
+							ctor: '::',
+							_0: {ctor: '_Tuple2', _0: 'open', _1: menuOpen},
+							_1: {ctor: '[]'}
+						}
+					}),
+				_1: {ctor: '[]'}
+			},
+			{
+				ctor: '::',
+				_0: A2(
+					_Gizra$circuit_bid$Utils_Html$showIf,
+					menuOpen,
+					A2(
+						_elm_lang$html$Html$div,
+						{
+							ctor: '::',
+							_0: _elm_lang$html$Html_Attributes$class('ts-backdrop'),
 							_1: {
 								ctor: '::',
-								_0: {ctor: '_Tuple2', _0: 'is-active', _1: isActive},
+								_0: _elm_lang$html$Html_Events$onClick(_Gizra$circuit_bid$App_Model$ToggleThemeMenu),
 								_1: {ctor: '[]'}
+							}
+						},
+						{ctor: '[]'})),
+				_1: {
+					ctor: '::',
+					_0: A2(
+						_elm_lang$html$Html$div,
+						{
+							ctor: '::',
+							_0: _elm_lang$html$Html_Attributes$class('ts-trigger'),
+							_1: {
+								ctor: '::',
+								_0: _elm_lang$html$Html_Events$onClick(_Gizra$circuit_bid$App_Model$ToggleThemeMenu),
+								_1: {
+									ctor: '::',
+									_0: _elm_lang$html$Html_Attributes$title('Color scheme'),
+									_1: {ctor: '[]'}
+								}
+							}
+						},
+						{
+							ctor: '::',
+							_0: _Gizra$circuit_bid$App_View$themeSwatch(theme),
+							_1: {
+								ctor: '::',
+								_0: A2(
+									_elm_lang$html$Html$span,
+									{
+										ctor: '::',
+										_0: _elm_lang$html$Html_Attributes$class('ts-label'),
+										_1: {ctor: '[]'}
+									},
+									{
+										ctor: '::',
+										_0: _elm_lang$html$Html$text(
+											_Gizra$circuit_bid$App_Model$themeLabel(theme)),
+										_1: {ctor: '[]'}
+									}),
+								_1: {
+									ctor: '::',
+									_0: A2(
+										_elm_lang$html$Html$i,
+										{
+											ctor: '::',
+											_0: _elm_lang$html$Html_Attributes$class('fa fa-chevron-down ts-chev'),
+											_1: {ctor: '[]'}
+										},
+										{ctor: '[]'}),
+									_1: {ctor: '[]'}
+								}
 							}
 						}),
 					_1: {
 						ctor: '::',
-						_0: _elm_lang$html$Html_Events$onClick(
-							_Gizra$circuit_bid$App_Model$SetTheme(nextTheme)),
+						_0: A2(
+							_Gizra$circuit_bid$Utils_Html$showIf,
+							menuOpen,
+							A2(
+								_elm_lang$html$Html$div,
+								{
+									ctor: '::',
+									_0: _elm_lang$html$Html_Attributes$class('ts-menu'),
+									_1: {ctor: '[]'}
+								},
+								A2(
+									_elm_lang$core$List$map,
+									_Gizra$circuit_bid$App_View$themeMenuItem(theme),
+									_Gizra$circuit_bid$App_Model$allThemes))),
+						_1: {ctor: '[]'}
+					}
+				}
+			});
+	});
+var _Gizra$circuit_bid$App_View$roomThemeMenu = F2(
+	function (theme, menuOpen) {
+		return A2(
+			_elm_lang$html$Html$div,
+			{
+				ctor: '::',
+				_0: _elm_lang$html$Html_Attributes$classList(
+					{
+						ctor: '::',
+						_0: {ctor: '_Tuple2', _0: 'room-theme-toggle', _1: true},
 						_1: {
 							ctor: '::',
-							_0: A2(_elm_lang$html$Html_Attributes$attribute, 'aria-label', ariaLabel),
-							_1: {
-								ctor: '::',
-								_0: _elm_lang$html$Html_Attributes$title(ariaLabel),
-								_1: {ctor: '[]'}
-							}
-						}
-					}
-				},
-				{
-					ctor: '::',
-					_0: A2(
-						_elm_lang$html$Html$i,
-						{
-							ctor: '::',
-							_0: _elm_lang$html$Html_Attributes$class('fa fa-moon-o'),
+							_0: {ctor: '_Tuple2', _0: 'open', _1: menuOpen},
 							_1: {ctor: '[]'}
-						},
-						{ctor: '[]'}),
-					_1: {ctor: '[]'}
-				}),
-			_1: {ctor: '[]'}
-		});
-};
+						}
+					}),
+				_1: {ctor: '[]'}
+			},
+			{
+				ctor: '::',
+				_0: A2(_Gizra$circuit_bid$App_View$viewThemeMenu, theme, menuOpen),
+				_1: {ctor: '[]'}
+			});
+	});
 var _Gizra$circuit_bid$App_View$viewLanguages = F3(
 	function (selectedLanguage, languages, activePage) {
 		return (_elm_lang$core$Native_Utils.cmp(
@@ -104491,19 +105148,19 @@ var _Gizra$circuit_bid$App_View$viewLanguages = F3(
 var _Gizra$circuit_bid$App_View$viewWelcomeMessage = F5(
 	function (language, siteName, user, modelBackend, maybeSale) {
 		var context = function () {
-			var _p7 = maybeSale;
-			if (_p7.ctor === 'Just') {
+			var _p3 = maybeSale;
+			if (_p3.ctor === 'Just') {
 				return A2(
 					_elm_lang$core$Basics_ops['++'],
 					siteName,
-					A2(_elm_lang$core$Basics_ops['++'], ' - ', _p7._0.label));
+					A2(_elm_lang$core$Basics_ops['++'], ' - ', _p3._0.label));
 			} else {
 				return siteName;
 			}
 		}();
-		var _p8 = {ctor: '_Tuple2', _0: user, _1: maybeSale};
-		if ((_p8.ctor === '_Tuple2') && (_p8._0.ctor === 'Authenticated')) {
-			if (_p8._1.ctor === 'Just') {
+		var _p4 = {ctor: '_Tuple2', _0: user, _1: maybeSale};
+		if ((_p4.ctor === '_Tuple2') && (_p4._0.ctor === 'Authenticated')) {
+			if (_p4._1.ctor === 'Just') {
 				return A3(
 					_elm_community$maybe_extra$Maybe_Extra$unwrap,
 					_elm_lang$html$Html$text('Bidder info not loaded correctly, please refresh.'),
@@ -104525,13 +105182,13 @@ var _Gizra$circuit_bid$App_View$viewWelcomeMessage = F5(
 											' #',
 											_elm_lang$core$Basics$toString(bidderNumber))))));
 					},
-					A3(_Gizra$circuit_bid$User_Utils$getWebsiteBidderInfo, user, modelBackend, _p8._1._0.uuid));
+					A3(_Gizra$circuit_bid$User_Utils$getWebsiteBidderInfo, user, modelBackend, _p4._1._0.uuid));
 			} else {
 				return _elm_lang$html$Html$text(
 					A2(
 						_elm_lang$core$Basics_ops['++'],
 						context,
-						A2(_elm_lang$core$Basics_ops['++'], ' · ', _p8._0._0.name)));
+						A2(_elm_lang$core$Basics_ops['++'], ' · ', _p4._0._0.name)));
 			}
 		} else {
 			return A2(
@@ -104568,12 +105225,12 @@ var _Gizra$circuit_bid$App_View$roomTopBar = F4(
 							_1: {ctor: '[]'}
 						});
 				}(
-					function (_p9) {
-						var _p10 = _p9;
+					function (_p5) {
+						var _p6 = _p5;
 						return A2(
 							_elm_lang$core$Basics_ops['++'],
-							_p10.siteLabel,
-							A2(_elm_lang$core$Basics_ops['++'], ' - ', _p10.label));
+							_p6.siteLabel,
+							A2(_elm_lang$core$Basics_ops['++'], ' - ', _p6.label));
 					}(sale));
 			},
 			maybeSale);
@@ -104645,8 +105302,8 @@ var _Gizra$circuit_bid$App_View$clerkLoginPrompt = F2(
 var _Gizra$circuit_bid$App_View$viewMainContent = F2(
 	function (config, model) {
 		var wrapWithMainContent = function () {
-			var _p11 = model.activePage;
-			switch (_p11.ctor) {
+			var _p7 = model.activePage;
+			switch (_p7.ctor) {
 				case 'SaleRoom':
 					return false;
 				case 'SaleRoomV1':
@@ -104656,8 +105313,8 @@ var _Gizra$circuit_bid$App_View$viewMainContent = F2(
 			}
 		}();
 		var wrapWithContainer = function () {
-			var _p12 = model.activePage;
-			switch (_p12.ctor) {
+			var _p8 = model.activePage;
+			switch (_p8.ctor) {
 				case 'Sale':
 					return true;
 				case 'SaleV1':
@@ -104667,11 +105324,11 @@ var _Gizra$circuit_bid$App_View$viewMainContent = F2(
 			}
 		}();
 		var content = function () {
-			var _p13 = model.user;
-			if (_p13.ctor === 'Just') {
-				var _p15 = _p13._0;
-				var _p14 = model.activePage;
-				switch (_p14.ctor) {
+			var _p9 = model.user;
+			if (_p9.ctor === 'Just') {
+				var _p11 = _p9._0;
+				var _p10 = model.activePage;
+				switch (_p10.ctor) {
 					case 'AccessDenied':
 						return A2(
 							_elm_lang$html$Html$div,
@@ -104702,23 +105359,23 @@ var _Gizra$circuit_bid$App_View$viewMainContent = F2(
 						return A2(
 							_elm_lang$html$Html$map,
 							_Gizra$circuit_bid$App_Model$MsgPagesSale,
-							_Gizra$circuit_bid$Pages_Sale_View$view(model.currentDate)(model.parentBaseUrl)(config)(model.language)(_p15)(model.backend)(_p14._0)(true)(
+							_Gizra$circuit_bid$Pages_Sale_View$view(model.currentDate)(model.parentBaseUrl)(config)(model.language)(_p11)(model.backend)(_p10._0)(true)(
 								_Gizra$circuit_bid$Pusher_Health_Model$liveFeedState(model.health))(model.pageSale));
 					case 'SaleClerk':
-						return _Gizra$circuit_bid$User_Utils$isAnonymous(_p15) ? A2(_Gizra$circuit_bid$App_View$clerkLoginPrompt, model.language, true) : A2(
+						return _Gizra$circuit_bid$User_Utils$isAnonymous(_p11) ? A2(_Gizra$circuit_bid$App_View$clerkLoginPrompt, model.language, true) : A2(
 							_elm_lang$html$Html$map,
 							_Gizra$circuit_bid$App_Model$MsgPagesClerk,
-							A8(_Gizra$circuit_bid$Pages_Clerk_View$view, config, model.currentDate, model.language, _p15, model.backend, _p14._0, true, model.pageClerk));
+							A8(_Gizra$circuit_bid$Pages_Clerk_View$view, config, model.currentDate, model.language, _p11, model.backend, _p10._0, true, model.pageClerk));
 					case 'SaleRoom':
 						return A2(
 							_elm_lang$html$Html$map,
 							_Gizra$circuit_bid$App_Model$MsgPagesSale,
-							_Gizra$circuit_bid$Pages_Sale_View$view(model.currentDate)(model.parentBaseUrl)(config)(model.language)(_Gizra$circuit_bid$User_Model$Anonymous)(model.backend)(_p14._0)(false)(_Gizra$circuit_bid$Pusher_Health_Model$Live)(model.pageSale));
+							_Gizra$circuit_bid$Pages_Sale_View$view(model.currentDate)(model.parentBaseUrl)(config)(model.language)(_Gizra$circuit_bid$User_Model$Anonymous)(model.backend)(_p10._0)(false)(_Gizra$circuit_bid$Pusher_Health_Model$Live)(model.pageSale));
 					case 'SaleAuctioneer':
-						return _Gizra$circuit_bid$User_Utils$isAnonymous(_p15) ? A2(_Gizra$circuit_bid$App_View$clerkLoginPrompt, model.language, false) : A2(
+						return _Gizra$circuit_bid$User_Utils$isAnonymous(_p11) ? A2(_Gizra$circuit_bid$App_View$clerkLoginPrompt, model.language, false) : A2(
 							_elm_lang$html$Html$map,
 							_Gizra$circuit_bid$App_Model$MsgPagesClerk,
-							A8(_Gizra$circuit_bid$Pages_Clerk_View$view, config, model.currentDate, model.language, _p15, model.backend, _p14._0, false, model.pageClerk));
+							A8(_Gizra$circuit_bid$Pages_Clerk_View$view, config, model.currentDate, model.language, _p11, model.backend, _p10._0, false, model.pageClerk));
 					case 'SaleV1':
 						return A2(
 							_elm_lang$html$Html$div,
@@ -104732,11 +105389,11 @@ var _Gizra$circuit_bid$App_View$viewMainContent = F2(
 								_0: A2(
 									_elm_lang$html$Html$map,
 									_Gizra$circuit_bid$App_Model$MsgPagesSale,
-									A9(_Gizra$circuit_bid$Pages_SaleV1_View$view, model.currentDate, model.parentBaseUrl, config, model.language, _p15, model.backend, _p14._0, true, model.pageSale)),
+									A9(_Gizra$circuit_bid$Pages_SaleV1_View$view, model.currentDate, model.parentBaseUrl, config, model.language, _p11, model.backend, _p10._0, true, model.pageSale)),
 								_1: {ctor: '[]'}
 							});
 					case 'SaleClerkV1':
-						return _Gizra$circuit_bid$User_Utils$isAnonymous(_p15) ? A2(_Gizra$circuit_bid$App_View$clerkLoginPrompt, model.language, true) : A2(
+						return _Gizra$circuit_bid$User_Utils$isAnonymous(_p11) ? A2(_Gizra$circuit_bid$App_View$clerkLoginPrompt, model.language, true) : A2(
 							_elm_lang$html$Html$div,
 							{
 								ctor: '::',
@@ -104748,7 +105405,7 @@ var _Gizra$circuit_bid$App_View$viewMainContent = F2(
 								_0: A2(
 									_elm_lang$html$Html$map,
 									_Gizra$circuit_bid$App_Model$MsgPagesClerk,
-									A8(_Gizra$circuit_bid$Pages_ClerkV1_View$view, config, model.currentDate, model.language, _p15, model.backend, _p14._0, true, model.pageClerk)),
+									A8(_Gizra$circuit_bid$Pages_ClerkV1_View$view, config, model.currentDate, model.language, _p11, model.backend, _p10._0, true, model.pageClerk)),
 								_1: {ctor: '[]'}
 							});
 					case 'SaleRoomV1':
@@ -104764,11 +105421,11 @@ var _Gizra$circuit_bid$App_View$viewMainContent = F2(
 								_0: A2(
 									_elm_lang$html$Html$map,
 									_Gizra$circuit_bid$App_Model$MsgPagesSale,
-									A9(_Gizra$circuit_bid$Pages_SaleV1_View$view, model.currentDate, model.parentBaseUrl, config, model.language, _Gizra$circuit_bid$User_Model$Anonymous, model.backend, _p14._0, false, model.pageSale)),
+									A9(_Gizra$circuit_bid$Pages_SaleV1_View$view, model.currentDate, model.parentBaseUrl, config, model.language, _Gizra$circuit_bid$User_Model$Anonymous, model.backend, _p10._0, false, model.pageSale)),
 								_1: {ctor: '[]'}
 							});
 					default:
-						return _Gizra$circuit_bid$User_Utils$isAnonymous(_p15) ? A2(_Gizra$circuit_bid$App_View$clerkLoginPrompt, model.language, false) : A2(
+						return _Gizra$circuit_bid$User_Utils$isAnonymous(_p11) ? A2(_Gizra$circuit_bid$App_View$clerkLoginPrompt, model.language, false) : A2(
 							_elm_lang$html$Html$div,
 							{
 								ctor: '::',
@@ -104780,13 +105437,13 @@ var _Gizra$circuit_bid$App_View$viewMainContent = F2(
 								_0: A2(
 									_elm_lang$html$Html$map,
 									_Gizra$circuit_bid$App_Model$MsgPagesClerk,
-									A8(_Gizra$circuit_bid$Pages_ClerkV1_View$view, config, model.currentDate, model.language, _p15, model.backend, _p14._0, false, model.pageClerk)),
+									A8(_Gizra$circuit_bid$Pages_ClerkV1_View$view, config, model.currentDate, model.language, _p11, model.backend, _p10._0, false, model.pageClerk)),
 								_1: {ctor: '[]'}
 							});
 				}
 			} else {
-				var _p16 = model.login.status;
-				if (_p16.ctor === 'Failure') {
+				var _p12 = model.login.status;
+				if (_p12.ctor === 'Failure') {
 					return _Gizra$circuit_bid$Config_View$error;
 				} else {
 					return A2(
@@ -104811,12 +105468,12 @@ var _Gizra$circuit_bid$App_View$viewMainContent = F2(
 		return {ctor: '_Tuple2', _0: content, _1: loadCssCmd};
 	});
 var _Gizra$circuit_bid$App_View$viewCompactLoginForm = F4(
-	function (language, _p17, siteShortName, backOfficeUrl) {
-		var _p18 = _p17;
-		var _p20 = _p18.status;
-		var _p19 = _p18.loginForm;
-		var hasError = _krisajenkins$remotedata$RemoteData$isFailure(_p20);
-		var isLoading = _krisajenkins$remotedata$RemoteData$isLoading(_p20);
+	function (language, _p13, siteShortName, backOfficeUrl) {
+		var _p14 = _p13;
+		var _p16 = _p14.status;
+		var _p15 = _p14.loginForm;
+		var hasError = _krisajenkins$remotedata$RemoteData$isFailure(_p16);
+		var isLoading = _krisajenkins$remotedata$RemoteData$isLoading(_p16);
 		return A2(
 			_elm_lang$html$Html$form,
 			{
@@ -104863,7 +105520,7 @@ var _Gizra$circuit_bid$App_View$viewCompactLoginForm = F4(
 									A2(_Gizra$circuit_bid$Translate$translateString, language, _Gizra$circuit_bid$Translate$UsernameEmail)),
 								_1: {
 									ctor: '::',
-									_0: _elm_lang$html$Html_Attributes$value(_p19.name),
+									_0: _elm_lang$html$Html_Attributes$value(_p15.name),
 									_1: {
 										ctor: '::',
 										_0: _elm_lang$html$Html_Events$onInput(_Gizra$circuit_bid$Login_Model$SetName),
@@ -104894,7 +105551,7 @@ var _Gizra$circuit_bid$App_View$viewCompactLoginForm = F4(
 										A2(_Gizra$circuit_bid$Translate$translateString, language, _Gizra$circuit_bid$Translate$Password)),
 									_1: {
 										ctor: '::',
-										_0: _elm_lang$html$Html_Attributes$value(_p19.pass),
+										_0: _elm_lang$html$Html_Attributes$value(_p15.pass),
 										_1: {
 											ctor: '::',
 											_0: _elm_lang$html$Html_Events$onInput(_Gizra$circuit_bid$Login_Model$SetPassword),
@@ -104980,129 +105637,193 @@ var _Gizra$circuit_bid$App_View$topBar = function (config) {
 	return function (availableLanguages) {
 		return function (language) {
 			return function (theme) {
-				return function (offline) {
-					return function (health) {
-						return function (showHealth) {
-							return function (maybeUser) {
-								return function (loginModel) {
-									return function (siteShortName) {
-										return function (modelBackend) {
-											return function (maybeSale) {
-												return function (selectedCurrency) {
-													return function (currencyMenuOpen) {
-														return function (activePage) {
-															return function (pageAfterLogout) {
-																var saleSiteShortName = A2(
-																	_elm_lang$core$Maybe$withDefault,
-																	siteShortName,
-																	A2(
-																		_elm_lang$core$Maybe$map,
-																		function (_) {
-																			return _.siteShortName;
-																		},
-																		maybeSale));
-																var backOfficeUrl = A3(
-																	_Gizra$circuit_bid$Config_Utils$withLanguagePrefix,
-																	config.siteConfig.defaultLanguage,
-																	language,
-																	A2(
+				return function (themeMenuOpen) {
+					return function (offline) {
+						return function (health) {
+							return function (showHealth) {
+								return function (maybeUser) {
+									return function (loginModel) {
+										return function (siteShortName) {
+											return function (modelBackend) {
+												return function (maybeSale) {
+													return function (selectedCurrency) {
+														return function (currencyMenuOpen) {
+															return function (activePage) {
+																return function (pageAfterLogout) {
+																	var saleSiteShortName = A2(
 																		_elm_lang$core$Maybe$withDefault,
-																		'',
+																		siteShortName,
 																		A2(
 																			_elm_lang$core$Maybe$map,
 																			function (_) {
-																				return _.siteBackofficeUrl;
+																				return _.siteShortName;
 																			},
-																			maybeSale)));
-																var siteName = config.siteConfig.label;
-																var limitToggle = _Gizra$circuit_bid$App_Utils$isClerkPage(activePage) ? _Gizra$circuit_bid$App_View$viewBidderLimitToggle(modelBackend.bidderLimitDisplay) : _Gizra$circuit_bid$Utils_Html$emptyNode;
-																var themeToggle = _Gizra$circuit_bid$App_View$viewThemeToggle(theme);
-																var languages = A3(_Gizra$circuit_bid$App_View$viewLanguages, language, availableLanguages, activePage);
-																var currencySelect = function () {
-																	var _p21 = {ctor: '_Tuple2', _0: activePage, _1: maybeSale};
-																	if (((_p21.ctor === '_Tuple2') && (_p21._0.ctor === 'Sale')) && (_p21._1.ctor === 'Just')) {
-																		return A3(_Gizra$circuit_bid$App_View$viewCurrencySelect, selectedCurrency, currencyMenuOpen, _p21._1._0);
-																	} else {
-																		return _Gizra$circuit_bid$Utils_Html$emptyNode;
-																	}
-																}();
-																var healthNotice = showHealth ? A2(
-																	_elm_lang$html$Html$map,
-																	_Gizra$circuit_bid$App_Model$MsgHealth,
-																	_Gizra$circuit_bid$Pusher_Health_View$notice(health)) : (_Gizra$circuit_bid$App_Utils$isBidderPage(activePage) ? A2(_Gizra$circuit_bid$Pusher_Health_View$bidderNotice, language, health) : _Gizra$circuit_bid$Utils_Html$emptyNode);
-																var connection = showHealth ? A2(
-																	_elm_lang$html$Html$map,
-																	_Gizra$circuit_bid$App_Model$MsgHealth,
-																	_Gizra$circuit_bid$Pusher_Health_View$pill(health)) : A4(
-																	_Gizra$circuit_bid$Pusher_Health_View$liveFeedIndicator,
-																	language,
-																	offline,
-																	_Gizra$circuit_bid$Pusher_Health_Model$liveFeedState(health),
-																	health);
-																var content = function () {
-																	var _p22 = maybeUser;
-																	if ((_p22.ctor === 'Just') && (_p22._0.ctor === 'Authenticated')) {
-																		var user = A2(_elm_lang$core$Maybe$withDefault, _Gizra$circuit_bid$User_Model$Anonymous, maybeUser);
-																		return {
-																			ctor: '::',
-																			_0: A2(
-																				_elm_lang$html$Html$div,
-																				{
-																					ctor: '::',
-																					_0: _elm_lang$html$Html_Attributes$class('welcome'),
-																					_1: {ctor: '[]'}
+																			maybeSale));
+																	var backOfficeUrl = A3(
+																		_Gizra$circuit_bid$Config_Utils$withLanguagePrefix,
+																		config.siteConfig.defaultLanguage,
+																		language,
+																		A2(
+																			_elm_lang$core$Maybe$withDefault,
+																			'',
+																			A2(
+																				_elm_lang$core$Maybe$map,
+																				function (_) {
+																					return _.siteBackofficeUrl;
 																				},
-																				{
-																					ctor: '::',
-																					_0: A5(_Gizra$circuit_bid$App_View$viewWelcomeMessage, language, siteName, user, modelBackend, maybeSale),
-																					_1: {ctor: '[]'}
-																				}),
-																			_1: {
+																				maybeSale)));
+																	var siteName = config.siteConfig.label;
+																	var limitToggle = _Gizra$circuit_bid$App_Utils$isClerkPage(activePage) ? _Gizra$circuit_bid$App_View$viewBidderLimitToggle(modelBackend.bidderLimitDisplay) : _Gizra$circuit_bid$Utils_Html$emptyNode;
+																	var themeMenu = A2(_Gizra$circuit_bid$App_View$viewThemeMenu, theme, themeMenuOpen);
+																	var languages = A3(_Gizra$circuit_bid$App_View$viewLanguages, language, availableLanguages, activePage);
+																	var currencySelect = function () {
+																		var _p17 = {ctor: '_Tuple2', _0: activePage, _1: maybeSale};
+																		if (((_p17.ctor === '_Tuple2') && (_p17._0.ctor === 'Sale')) && (_p17._1.ctor === 'Just')) {
+																			return A3(_Gizra$circuit_bid$App_View$viewCurrencySelect, selectedCurrency, currencyMenuOpen, _p17._1._0);
+																		} else {
+																			return _Gizra$circuit_bid$Utils_Html$emptyNode;
+																		}
+																	}();
+																	var healthNotice = showHealth ? A2(
+																		_elm_lang$html$Html$map,
+																		_Gizra$circuit_bid$App_Model$MsgHealth,
+																		_Gizra$circuit_bid$Pusher_Health_View$notice(health)) : (_Gizra$circuit_bid$App_Utils$isBidderPage(activePage) ? A2(_Gizra$circuit_bid$Pusher_Health_View$bidderNotice, language, health) : _Gizra$circuit_bid$Utils_Html$emptyNode);
+																	var connection = showHealth ? A2(
+																		_elm_lang$html$Html$map,
+																		_Gizra$circuit_bid$App_Model$MsgHealth,
+																		_Gizra$circuit_bid$Pusher_Health_View$pill(health)) : A4(
+																		_Gizra$circuit_bid$Pusher_Health_View$liveFeedIndicator,
+																		language,
+																		offline,
+																		_Gizra$circuit_bid$Pusher_Health_Model$liveFeedState(health),
+																		health);
+																	var content = function () {
+																		var _p18 = maybeUser;
+																		if ((_p18.ctor === 'Just') && (_p18._0.ctor === 'Authenticated')) {
+																			var user = A2(_elm_lang$core$Maybe$withDefault, _Gizra$circuit_bid$User_Model$Anonymous, maybeUser);
+																			return {
 																				ctor: '::',
-																				_0: healthNotice,
+																				_0: A2(
+																					_elm_lang$html$Html$div,
+																					{
+																						ctor: '::',
+																						_0: _elm_lang$html$Html_Attributes$class('welcome'),
+																						_1: {ctor: '[]'}
+																					},
+																					{
+																						ctor: '::',
+																						_0: A5(_Gizra$circuit_bid$App_View$viewWelcomeMessage, language, siteName, user, modelBackend, maybeSale),
+																						_1: {ctor: '[]'}
+																					}),
+																				_1: {
+																					ctor: '::',
+																					_0: healthNotice,
+																					_1: {
+																						ctor: '::',
+																						_0: A2(
+																							_elm_lang$html$Html$div,
+																							{
+																								ctor: '::',
+																								_0: _elm_lang$html$Html_Attributes$class('top-controls'),
+																								_1: {ctor: '[]'}
+																							},
+																							{
+																								ctor: '::',
+																								_0: currencySelect,
+																								_1: {
+																									ctor: '::',
+																									_0: connection,
+																									_1: {
+																										ctor: '::',
+																										_0: languages,
+																										_1: {
+																											ctor: '::',
+																											_0: themeMenu,
+																											_1: {
+																												ctor: '::',
+																												_0: limitToggle,
+																												_1: {
+																													ctor: '::',
+																													_0: A2(
+																														_elm_lang$html$Html$a,
+																														{
+																															ctor: '::',
+																															_0: _elm_lang$html$Html_Attributes$class('log-out'),
+																															_1: {
+																																ctor: '::',
+																																_0: _elm_lang$html$Html_Events$onClick(
+																																	_Gizra$circuit_bid$App_Model$Logout(pageAfterLogout)),
+																																_1: {ctor: '[]'}
+																															}
+																														},
+																														{
+																															ctor: '::',
+																															_0: A2(_Gizra$circuit_bid$Translate$translateText, language, _Gizra$circuit_bid$Translate$SignOut),
+																															_1: {ctor: '[]'}
+																														}),
+																													_1: {ctor: '[]'}
+																												}
+																											}
+																										}
+																									}
+																								}
+																							}),
+																						_1: {ctor: '[]'}
+																					}
+																				}
+																			};
+																		} else {
+																			var loginFormOrEmpty = _elm_lang$core$String$isEmpty(saleSiteShortName) ? _Gizra$circuit_bid$Utils_Html$emptyNode : A2(
+																				_elm_lang$html$Html$map,
+																				_Gizra$circuit_bid$App_Model$MsgLogin,
+																				A4(_Gizra$circuit_bid$App_View$viewCompactLoginForm, language, loginModel, saleSiteShortName, backOfficeUrl));
+																			return {
+																				ctor: '::',
+																				_0: A2(
+																					_elm_lang$html$Html$div,
+																					{
+																						ctor: '::',
+																						_0: _elm_lang$html$Html_Attributes$class('welcome'),
+																						_1: {ctor: '[]'}
+																					},
+																					{
+																						ctor: '::',
+																						_0: A5(
+																							_Gizra$circuit_bid$App_View$viewWelcomeMessage,
+																							language,
+																							siteName,
+																							A2(_elm_lang$core$Maybe$withDefault, _Gizra$circuit_bid$User_Model$Anonymous, maybeUser),
+																							modelBackend,
+																							maybeSale),
+																						_1: {ctor: '[]'}
+																					}),
 																				_1: {
 																					ctor: '::',
 																					_0: A2(
 																						_elm_lang$html$Html$div,
 																						{
 																							ctor: '::',
-																							_0: _elm_lang$html$Html_Attributes$class('top-controls'),
+																							_0: _elm_lang$html$Html_Attributes$class('top-login'),
 																							_1: {ctor: '[]'}
 																						},
 																						{
 																							ctor: '::',
-																							_0: currencySelect,
+																							_0: loginFormOrEmpty,
 																							_1: {
 																								ctor: '::',
-																								_0: connection,
+																								_0: currencySelect,
 																								_1: {
 																									ctor: '::',
-																									_0: languages,
+																									_0: connection,
 																									_1: {
 																										ctor: '::',
-																										_0: themeToggle,
+																										_0: languages,
 																										_1: {
 																											ctor: '::',
-																											_0: limitToggle,
+																											_0: themeMenu,
 																											_1: {
 																												ctor: '::',
-																												_0: A2(
-																													_elm_lang$html$Html$a,
-																													{
-																														ctor: '::',
-																														_0: _elm_lang$html$Html_Attributes$class('log-out'),
-																														_1: {
-																															ctor: '::',
-																															_0: _elm_lang$html$Html_Events$onClick(
-																																_Gizra$circuit_bid$App_Model$Logout(pageAfterLogout)),
-																															_1: {ctor: '[]'}
-																														}
-																													},
-																													{
-																														ctor: '::',
-																														_0: A2(_Gizra$circuit_bid$Translate$translateText, language, _Gizra$circuit_bid$Translate$SignOut),
-																														_1: {ctor: '[]'}
-																													}),
+																												_0: limitToggle,
 																												_1: {ctor: '[]'}
 																											}
 																										}
@@ -105112,80 +105833,18 @@ var _Gizra$circuit_bid$App_View$topBar = function (config) {
 																						}),
 																					_1: {ctor: '[]'}
 																				}
-																			}
-																		};
-																	} else {
-																		var loginFormOrEmpty = _elm_lang$core$String$isEmpty(saleSiteShortName) ? _Gizra$circuit_bid$Utils_Html$emptyNode : A2(
-																			_elm_lang$html$Html$map,
-																			_Gizra$circuit_bid$App_Model$MsgLogin,
-																			A4(_Gizra$circuit_bid$App_View$viewCompactLoginForm, language, loginModel, saleSiteShortName, backOfficeUrl));
-																		return {
+																			};
+																		}
+																	}();
+																	return A2(
+																		_elm_lang$html$Html$div,
+																		{
 																			ctor: '::',
-																			_0: A2(
-																				_elm_lang$html$Html$div,
-																				{
-																					ctor: '::',
-																					_0: _elm_lang$html$Html_Attributes$class('welcome'),
-																					_1: {ctor: '[]'}
-																				},
-																				{
-																					ctor: '::',
-																					_0: A5(
-																						_Gizra$circuit_bid$App_View$viewWelcomeMessage,
-																						language,
-																						siteName,
-																						A2(_elm_lang$core$Maybe$withDefault, _Gizra$circuit_bid$User_Model$Anonymous, maybeUser),
-																						modelBackend,
-																						maybeSale),
-																					_1: {ctor: '[]'}
-																				}),
-																			_1: {
-																				ctor: '::',
-																				_0: A2(
-																					_elm_lang$html$Html$div,
-																					{
-																						ctor: '::',
-																						_0: _elm_lang$html$Html_Attributes$class('top-login'),
-																						_1: {ctor: '[]'}
-																					},
-																					{
-																						ctor: '::',
-																						_0: loginFormOrEmpty,
-																						_1: {
-																							ctor: '::',
-																							_0: currencySelect,
-																							_1: {
-																								ctor: '::',
-																								_0: connection,
-																								_1: {
-																									ctor: '::',
-																									_0: languages,
-																									_1: {
-																										ctor: '::',
-																										_0: themeToggle,
-																										_1: {
-																											ctor: '::',
-																											_0: limitToggle,
-																											_1: {ctor: '[]'}
-																										}
-																									}
-																								}
-																							}
-																						}
-																					}),
-																				_1: {ctor: '[]'}
-																			}
-																		};
-																	}
-																}();
-																return A2(
-																	_elm_lang$html$Html$div,
-																	{
-																		ctor: '::',
-																		_0: _elm_lang$html$Html_Attributes$class('top-welcome'),
-																		_1: {ctor: '[]'}
-																	},
-																	content);
+																			_0: _elm_lang$html$Html_Attributes$class('top-welcome'),
+																			_1: {ctor: '[]'}
+																		},
+																		content);
+																};
 															};
 														};
 													};
@@ -105205,12 +105864,12 @@ var _Gizra$circuit_bid$App_View$topBar = function (config) {
 var _Gizra$circuit_bid$App_View$pusherDebugLog = function (entries) {
 	var number = F2(
 		function (label, maybeN) {
-			var _p23 = maybeN;
-			if (_p23.ctor === 'Just') {
+			var _p19 = maybeN;
+			if (_p19.ctor === 'Just') {
 				return A2(
 					_elm_lang$core$Basics_ops['++'],
 					label,
-					_elm_lang$core$Basics$toString(_p23._0));
+					_elm_lang$core$Basics$toString(_p19._0));
 			} else {
 				return A2(_elm_lang$core$Basics_ops['++'], label, '-');
 			}
@@ -105506,12 +106165,12 @@ var _Gizra$circuit_bid$App_View$pusherDebugLog = function (entries) {
 var _Gizra$circuit_bid$App_View$appKeyboardDecoder = function (model) {
 	return A2(
 		_elm_lang$core$Json_Decode$andThen,
-		function (_p24) {
-			var _p25 = _p24;
-			var _p29 = _p25._2;
+		function (_p20) {
+			var _p21 = _p20;
+			var _p25 = _p21._2;
 			var isInFormField = A2(
 				_elm_lang$core$List$member,
-				_p25._0,
+				_p21._0,
 				{
 					ctor: '::',
 					_0: 'INPUT',
@@ -105529,22 +106188,22 @@ var _Gizra$circuit_bid$App_View$appKeyboardDecoder = function (model) {
 				if (!isInFormField) {
 					return false;
 				} else {
-					var _p26 = _p29.keyCode;
-					switch (_p26.ctor) {
+					var _p22 = _p25.keyCode;
+					switch (_p22.ctor) {
 						case 'Right':
 							return false;
 						case 'Left':
 							return false;
 						case 'Spacebar':
-							return !_elm_lang$core$Native_Utils.eq(_p25._1, 'opening-price-input');
+							return !_elm_lang$core$Native_Utils.eq(_p21._1, 'opening-price-input');
 						default:
 							return true;
 					}
 				}
 			}();
 			var isOwnedKey = function () {
-				var _p27 = _p29.keyCode;
-				switch (_p27.ctor) {
+				var _p23 = _p25.keyCode;
+				switch (_p23.ctor) {
 					case 'Spacebar':
 						return true;
 					case 'Up':
@@ -105562,9 +106221,9 @@ var _Gizra$circuit_bid$App_View$appKeyboardDecoder = function (model) {
 			if ((!isOwnedKey) || skipForFormField) {
 				return _elm_lang$core$Json_Decode$fail('ignored: not an owned shortcut key');
 			} else {
-				var _p28 = A2(_Gizra$circuit_bid$App_Utils$dispatchKeyboardEvent, model, _p29);
-				if (_p28.ctor === 'Just') {
-					return _elm_lang$core$Json_Decode$succeed(_p28._0);
+				var _p24 = A2(_Gizra$circuit_bid$App_Utils$dispatchKeyboardEvent, model, _p25);
+				if (_p24.ctor === 'Just') {
+					return _elm_lang$core$Json_Decode$succeed(_p24._0);
 				} else {
 					return _elm_lang$core$Json_Decode$fail('ignored: not on a shortcut-aware page');
 				}
@@ -105612,15 +106271,15 @@ var _Gizra$circuit_bid$App_View$appKeyboardDecoder = function (model) {
 			_Gizra$elm_keyboard_event$Keyboard_Event$decodeKeyboardEvent));
 };
 var _Gizra$circuit_bid$App_View$view = function (model) {
-	var _p30 = _Gizra$circuit_bid$App_Utils$configForSale(model);
-	switch (_p30.ctor) {
+	var _p26 = _Gizra$circuit_bid$App_Utils$configForSale(model);
+	switch (_p26.ctor) {
 		case 'Failure':
 			return {ctor: '_Tuple2', _0: _Gizra$circuit_bid$Config_View$error, _1: _elm_lang$core$Platform_Cmd$none};
 		case 'Success':
-			var _p33 = _p30._0;
-			var _p31 = A2(_Gizra$circuit_bid$App_View$viewMainContent, _p33, model);
-			var mainContent = _p31._0;
-			var mainContentCmd = _p31._1;
+			var _p29 = _p26._0;
+			var _p27 = A2(_Gizra$circuit_bid$App_View$viewMainContent, _p29, model);
+			var mainContent = _p27._0;
+			var mainContentCmd = _p27._1;
 			var footer = _Gizra$circuit_bid$App_View$pageHasAppFooter(model.activePage) ? A2(_Gizra$circuit_bid$App_View$appFooter, model.appVersion, model.currentDate) : _Gizra$circuit_bid$Utils_Html$emptyNode;
 			var roomTools = A2(
 				_elm_lang$html$Html$div,
@@ -105631,7 +106290,7 @@ var _Gizra$circuit_bid$App_View$view = function (model) {
 				},
 				{
 					ctor: '::',
-					_0: _Gizra$circuit_bid$App_View$roomThemeToggle(model.theme),
+					_0: A2(_Gizra$circuit_bid$App_View$roomThemeMenu, model.theme, model.themeMenuOpen),
 					_1: {
 						ctor: '::',
 						_0: A2(
@@ -105643,7 +106302,7 @@ var _Gizra$circuit_bid$App_View$view = function (model) {
 				});
 			var debugErrors = A2(
 				_Gizra$circuit_bid$Utils_Html$showIf,
-				_p33.debug,
+				_p29.debug,
 				A2(_Gizra$circuit_bid$Error_View$view, _Gizra$circuit_bid$Translate$English, model.errors));
 			var page = A2(_Gizra$circuit_bid$App_Utils$pageAfterLogout, model.activePage, model.siteShortName);
 			var maybeSale = _Gizra$circuit_bid$App_Utils$currentSale(model);
@@ -105657,14 +106316,14 @@ var _Gizra$circuit_bid$App_View$view = function (model) {
 					},
 					maybeSale));
 			var header = function () {
-				var _p32 = model.activePage;
-				switch (_p32.ctor) {
+				var _p28 = model.activePage;
+				switch (_p28.ctor) {
 					case 'SaleRoom':
 						return roomTools;
 					case 'SaleRoomV1':
 						return roomTools;
 					default:
-						return _Gizra$circuit_bid$App_View$topBar(_p33)(availableLanguages)(model.language)(model.theme)(model.offline)(model.health)(
+						return _Gizra$circuit_bid$App_View$topBar(_p29)(availableLanguages)(model.language)(model.theme)(model.themeMenuOpen)(model.offline)(model.health)(
 							_Gizra$circuit_bid$App_Utils$isHealthPage(model.activePage))(model.user)(model.login)(model.siteShortName)(model.backend)(maybeSale)(model.pageSale.selectedCurrency)(model.pageSale.currencyMenuOpen)(model.activePage)(page);
 				}
 			}();
@@ -105728,7 +106387,7 @@ var _Gizra$circuit_bid$App_View$view = function (model) {
 									ctor: '::',
 									_0: A2(
 										_Gizra$circuit_bid$Utils_Html$showIf,
-										_p33.debug && _Gizra$circuit_bid$App_Utils$isSalePage(model.activePage),
+										_p29.debug && _Gizra$circuit_bid$App_Utils$isSalePage(model.activePage),
 										_Gizra$circuit_bid$App_View$pusherDebugLog(model.pusherLog)),
 									_1: {
 										ctor: '::',
