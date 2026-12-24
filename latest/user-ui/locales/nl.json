@@ -66,7 +66,7 @@
     "notShipped": "Nog niet verzonden",
     "deliveryStatus": {
       "sent_via_post_mail": "Verzonden",
-      "received": "Ontvangen"
+      "received": "Afgeleverd"
     },
     "hideTransactions": "Transacties verbergen",
     "pdfUpdating": "PDF wordt bijgewerkt…"
@@ -117,6 +117,8 @@
     "payButton": "Nu betalen",
     "processingButton": "Verwerken...",
     "paymentSuccessful": "Betaling geslaagd!",
+    "paymentOnHold": "Betaling in behandeling",
+    "paymentOnHoldInfo": "Uw betaling wordt gecontroleerd. De factuur blijft openstaan totdat de betaling is goedgekeurd. Betaal deze niet opnieuw.",
     "paymentFailed": "Betaling mislukt!",
     "transactionId": "Transactie-ID",
     "card": "Kaart",

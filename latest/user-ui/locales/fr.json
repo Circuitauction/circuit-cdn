@@ -66,7 +66,7 @@
     "notShipped": "Pas encore expédié",
     "deliveryStatus": {
       "sent_via_post_mail": "Expédié",
-      "received": "Reçu"
+      "received": "Livré"
     },
     "hideTransactions": "Masquer les transactions",
     "pdfUpdating": "Mise à jour du PDF…"
@@ -117,6 +117,8 @@
     "payButton": "Payer maintenant",
     "processingButton": "Traitement en cours...",
     "paymentSuccessful": "Paiement réussi !",
+    "paymentOnHold": "Paiement en attente",
+    "paymentOnHoldInfo": "Votre paiement est en cours de vérification. La facture reste ouverte jusqu'à l'approbation du paiement. Merci de ne pas la payer à nouveau.",
     "paymentFailed": "Paiement échoué !",
     "transactionId": "ID de transaction",
     "card": "Carte",

@@ -66,7 +66,7 @@
     "notShipped": "尚未发货",
     "deliveryStatus": {
       "sent_via_post_mail": "已寄出",
-      "received": "已签收"
+      "received": "已送达"
     },
     "hideTransactions": "隐藏交易",
     "pdfUpdating": "正在更新 PDF…"
@@ -117,6 +117,8 @@
     "payButton": "立即支付",
     "processingButton": "处理中...",
     "paymentSuccessful": "支付成功！",
+    "paymentOnHold": "付款待审核",
+    "paymentOnHoldInfo": "您的付款正在审核中。在付款获批之前，账单仍为未付状态。请勿重复付款。",
     "paymentFailed": "支付失败！",
     "transactionId": "交易ID",
     "card": "卡片",

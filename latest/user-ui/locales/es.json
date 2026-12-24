@@ -66,7 +66,7 @@
     "notShipped": "Aún no enviado",
     "deliveryStatus": {
       "sent_via_post_mail": "Enviado",
-      "received": "Recibido"
+      "received": "Entregado"
     },
     "hideTransactions": "Ocultar transacciones",
     "pdfUpdating": "Actualizando el PDF…"
@@ -117,6 +117,8 @@
     "payButton": "Pagar ahora",
     "processingButton": "Procesando...",
     "paymentSuccessful": "¡Pago realizado correctamente!",
+    "paymentOnHold": "Pago en revisión",
+    "paymentOnHoldInfo": "Su pago está siendo revisado. La factura seguirá pendiente hasta que se apruebe el pago. Por favor, no vuelva a pagarla.",
     "paymentFailed": "¡El pago ha fallado!",
     "transactionId": "ID de transacción",
     "card": "Tarjeta",

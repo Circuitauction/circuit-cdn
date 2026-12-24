@@ -65,8 +65,8 @@
     "noShipmentInfo": "No shipment information available.",
     "notShipped": "Not shipped yet",
     "deliveryStatus": {
-      "sent_via_post_mail": "Out of the door",
-      "received": "Received"
+      "sent_via_post_mail": "Shipped",
+      "received": "Delivered"
     },
     "hideTransactions": "Hide Transactions",
     "pdfUpdating": "Updating the PDF…"
@@ -117,6 +117,8 @@
     "payButton": "Pay Now",
     "processingButton": "Processing...",
     "paymentSuccessful": "Payment Successful!",
+    "paymentOnHold": "Payment on hold",
+    "paymentOnHoldInfo": "Your payment is being reviewed. The invoice stays open until the payment is approved. Please do not pay it again.",
     "paymentFailed": "Payment Failed!",
     "transactionId": "Transaction ID",
     "card": "Card",

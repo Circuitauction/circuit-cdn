@@ -117,6 +117,8 @@
     "payButton": "Jetzt bezahlen",
     "processingButton": "Verarbeitung läuft...",
     "paymentSuccessful": "Zahlung erfolgreich!",
+    "paymentOnHold": "Zahlung in Prüfung",
+    "paymentOnHoldInfo": "Ihre Zahlung wird geprüft. Die Rechnung bleibt offen, bis die Zahlung genehmigt ist. Bitte zahlen Sie nicht noch einmal.",
     "paymentFailed": "Zahlung fehlgeschlagen!",
     "transactionId": "Transaktions-ID",
     "card": "Karte",
